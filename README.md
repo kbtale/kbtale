@@ -1,9 +1,3 @@
-<!-- COOL-BADGES:START {"theme":"clay","colorMode":"light","placement":"top"} -->
-<p align="center">
-  <img src="./badges.svg" alt="GitHub Achievement Badges" />
-</p>
-<!-- COOL-BADGES:END -->
-
 <div align="right">
   <a href="https://www.linkedin.com/in/carlos-alejandro-bolivar" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/>
@@ -51,3 +45,9 @@ I design software, manage servers, and I'm currently finishing my studies in Sys
   <img height="190" src="https://github-readme-stats-bice-mu-80.vercel.app/api/top-langs/?username=kbtale&layout=compact&theme=cobalt&hide_border=true&size_weight=0&count_weight=1&langs_count=10&custom_title=By%20Repo%20Count&hide=html,css" alt="By Repo Count"/>
 </a>
 </div>
+
+<!-- COOL-BADGES:START {"theme":"clay","colorMode":"light","placement":"bottom"} -->
+<p align="center">
+  <img src="./badges.svg" alt="GitHub Achievement Badges" />
+</p>
+<!-- COOL-BADGES:END -->
