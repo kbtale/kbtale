@@ -1,3 +1,19 @@
+<!-- COOL-BADGES:START {"theme":"clay","colorMode":"light","placement":"top"} -->
+<!-- These badges correspond to Cool Readme Badges. Visit https://github.com/kbtale/cool-readme-badges for more information. -->
+<p align="center">
+  <a href="https://github.com/kbtale/cool-readme-badges" title="Cool Readme Badges">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kbtale/cool-readme-badges/main/assets/readme-title-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/kbtale/cool-readme-badges/main/assets/readme-title-light.svg" />
+      <img src="https://raw.githubusercontent.com/kbtale/cool-readme-badges/main/assets/readme-title-light.svg" alt="My Awesome Readme Badges" width="320" height="32" />
+    </picture>
+  </a>
+</p>
+<p align="center">
+  <img src="./badges.svg" alt="GitHub Achievement Badges" />
+</p>
+<!-- COOL-BADGES:END -->
+
 <div align="right">
   <a href="https://www.linkedin.com/in/carlos-alejandro-bolivar" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/>
