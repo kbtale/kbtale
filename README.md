@@ -46,7 +46,7 @@ I design software, manage servers, and I'm currently finishing my studies in Sys
 </a>
 </div>
 
-<!-- COOL-BADGES:START {"theme":"clay","colorMode":"light","placement":"bottom"} -->
+<!-- COOL-BADGES:START {"theme":"clay","colorMode":"light","placement":"bottom","columns":4} -->
 <p align="center">
   <img src="./badges.svg" alt="GitHub Achievement Badges" />
 </p>
