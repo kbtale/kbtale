@@ -45,9 +45,3 @@ I design software, manage servers, and I'm currently finishing my studies in Sys
   <img height="190" src="https://github-readme-stats-bice-mu-80.vercel.app/api/top-langs/?username=kbtale&layout=compact&theme=cobalt&hide_border=true&size_weight=0&count_weight=1&langs_count=10&custom_title=By%20Repo%20Count&hide=html,css" alt="By Repo Count"/>
 </a>
 </div>
-
-<!-- COOL-BADGES:START {"theme":"clay","colorMode":"light","placement":"bottom","columns":4} -->
-<p align="center">
-  <img src="./badges.svg" alt="GitHub Achievement Badges" />
-</p>
-<!-- COOL-BADGES:END -->
