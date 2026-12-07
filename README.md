@@ -7,15 +7,12 @@
   </a>
   <img src="https://komarev.com/ghpvc/?username=kbtale&color=blue&style=flat-square&label=Views" alt="Profile Views" />
 </div>
-<h3>Hey, I'm Carlos!</h3>
-A developer based in Latin America with +6 years of experience. I build web, desktop and (from time to time) mobile apps, but I'm also really obsessed with automation and connecting systems. If there's a way to make a workflow more efficient, I'll usually find it.
 
-I design software, manage servers, and I'm currently finishing my studies in Systems Engineering and Business Admin. When I'm not coding, I run a history & science community with over 70k followers.
+Builder based in Latin America. I make web apps, developer tools, and interactive experiments, and spend a lot of time automating workflows and connecting systems.
 
-* **Building:** Web, Mobile, Desktop apps, Extensions, and Libraries.
-* **Managing:** IT Infrastructure, Networking, and Databases.
+Outside of code, I run [La Bestia en la Cueva](https://labestiaenlacueva.com), a history and science community.
 
-<h3>Skills</h3>
+## Skills
 
 <table>
   <tr>
@@ -36,15 +33,17 @@ I design software, manage servers, and I'm currently finishing my studies in Sys
   </tr>
 </table>
 
-<div align="center">
-<h2>My Repo Analytics</h2>
-<a href="https://github.com/kbtale">
-  <img height="190" src="https://github-readme-stats-bice-mu-80.vercel.app/api/top-langs/?username=kbtale&layout=compact&theme=cobalt&hide_border=true&langs_count=10&custom_title=By%20Code%20Size&hide=html,css,powershell" alt="By Code Size"/>
-</a>
-<a href="https://github.com/kbtale">
-  <img height="190" src="https://github-readme-stats-bice-mu-80.vercel.app/api/top-langs/?username=kbtale&layout=compact&theme=cobalt&hide_border=true&size_weight=0&count_weight=1&langs_count=10&custom_title=By%20Repo%20Count&hide=html,css" alt="By Repo Count"/>
-</a>
-</div>
+## Current Projects
+
+- 🏅 **[Cool Readme Badges](https://github.com/kbtale/cool-readme-badges)** - GitHub Action and interactive studio that turns profile stats into custom SVG badge grids ([badges.carlosblog.com](https://badges.carlosblog.com))
+- 🎨 **[GitStamp](https://github.com/kbtale/gitstamp)** - Stamp pixel text, presets, or any logo onto your GitHub contribution graph ([gitstamp.carlosblog.com](https://gitstamp.carlosblog.com))
+- ⚔️ **[Repogee](https://github.com/kbtale/repogee)** - Turn merged pull requests into RPG XP, feats, and unlockable titles for your repository ([repogee.com](https://repogee.com))
+- 🌳 **[Git: The Biggest Project in History](https://github.com/kbtale/git-the-biggest-project-in-history)** - Interactive story to learn Git, from day-one basics to rare recovery commands ([live](https://git-the-biggest-project-in-history.vercel.app))
+- ⚡ **[PowerShell Scripts](https://github.com/kbtale/powershell)** - Interactive directory of 2,260+ PowerShell scripts with parameter builders and one-click copy ([powershell.carlosblog.com](https://powershell.carlosblog.com))
+- 🧠 **[Useless Polymath](https://github.com/kbtale/Useless-Polymath)** - Practice suite for niche technical skills: binary, subnetting, Morse code, NATO phonetics, and the Doomsday Rule ([useless-polymath.carlosblog.com](https://useless-polymath.carlosblog.com))
+- 🕹️ **[FindThaGame](https://github.com/kbtale/findthagame)** - Fuzzy game discovery engine that tracks down forgotten games from partial memories ([findthagame.com](https://findthagame.com))
+- 🌎 **[Awesome Venezuela](https://github.com/kbtale/awesome-venezuela)** - Curated list and searchable directory of open-source projects built by Venezuelan developers ([awesome-venezuela.carlosblog.com](https://awesome-venezuela.carlosblog.com))
+- 🏛️ **[Awesome Architecture Patterns](https://github.com/kbtale/awesome-architecture-patterns)** - Interactive atlas of software architecture patterns from macro topologies to micro-level design ([architecture-patterns.carlosblog.com](https://architecture-patterns.carlosblog.com))
 
 <!-- COOL-BADGES:START {"theme":"clay","colorMode":"light","placement":"bottom"} -->
 <!-- These badges correspond to Cool Readme Badges. Visit https://github.com/kbtale/cool-readme-badges for more information. -->
