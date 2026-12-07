@@ -48,15 +48,15 @@ I design software, manage servers, and I'm currently finishing my studies in Sys
 
 <!-- COOL-BADGES:START {"theme":"clay","colorMode":"light","placement":"bottom"} -->
 <!-- These badges correspond to Cool Readme Badges. Visit https://github.com/kbtale/cool-readme-badges for more information. -->
-<p align="center">
+<h2 align="center">
   <a href="https://github.com/kbtale/cool-readme-badges" title="Cool Readme Badges">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kbtale/cool-readme-badges/main/assets/readme-title-dark.svg" />
       <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/kbtale/cool-readme-badges/main/assets/readme-title-light.svg" />
-      <img src="https://raw.githubusercontent.com/kbtale/cool-readme-badges/main/assets/readme-title-light.svg" alt="My Awesome Readme Badges" width="320" height="32" />
+      <img src="https://raw.githubusercontent.com/kbtale/cool-readme-badges/main/assets/readme-title-light.svg" alt="My Cool Badges" width="210" height="34" />
     </picture>
   </a>
-</p>
+</h2>
 <p align="center">
   <img src="./badges.svg" alt="GitHub Achievement Badges" />
 </p>
