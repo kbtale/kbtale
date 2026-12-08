@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" class="crb-c78xfv" viewBox="0 0 920 524" width="702" height="400">
+<svg xmlns="http://www.w3.org/2000/svg" class="crb-1kmfij" viewBox="0 0 920 524" width="702" height="400">
   
   <style>
-    .crb-c78xfv {
+    .crb-1kmfij {
       --badge-bg: #f2ede4;
       --badge-surface: #ffffff;
       --badge-border: #e5dfd2;
@@ -53,9 +53,9 @@
       --t-obsidian-sheen-b: #4742e6;
       --font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
     }
-    .crb-c78xfv .badge-label { fill: var(--badge-text); font-family: var(--font-family); font-size: 13px; font-weight: 600; }
-    .crb-c78xfv .badge-empty-sub { fill: var(--badge-muted); font-family: var(--font-family); font-size: 11px; font-weight: 400; }
-    .crb-c78xfv .badge-stat { fill: var(--badge-muted); font-family: var(--font-family); font-size: 13.5px; font-weight: 600; font-variant-numeric: tabular-nums; letter-spacing: -0.015em; }
+    .crb-1kmfij .badge-label { fill: var(--badge-text); font-family: var(--font-family); font-size: 13px; font-weight: 600; }
+    .crb-1kmfij .badge-empty-sub { fill: var(--badge-muted); font-family: var(--font-family); font-size: 11px; font-weight: 400; }
+    .crb-1kmfij .badge-stat { fill: var(--badge-muted); font-family: var(--font-family); font-size: 13.5px; font-weight: 600; font-variant-numeric: tabular-nums; letter-spacing: -0.015em; }
     .clay-title { fill: var(--badge-text); font-family: var(--font-family); font-size: 12.5px; font-weight: 700; letter-spacing: -0.01em; }
   
   </style>
@@ -65,87 +65,87 @@
       <desc id="desc-topicTagger">15+ unique GitHub topics across 5+ repos</desc>
       
     <defs>
-      <radialGradient id="crb-c78xfv-topicTagger-tile" cx="30%" cy="22%" r="85%">
+      <radialGradient id="crb-1kmfij-topicTagger-tile" cx="30%" cy="22%" r="85%">
         <stop offset="0%" style="stop-color: var(--badge-surface)" />
         <stop offset="58%" style="stop-color: var(--badge-bg)" />
         <stop offset="100%" style="stop-color: var(--badge-locked-bg)" />
       </radialGradient>
-      <radialGradient id="crb-c78xfv-topicTagger-glow" cx="34%" cy="28%" r="74%">
+      <radialGradient id="crb-1kmfij-topicTagger-glow" cx="34%" cy="28%" r="74%">
         <stop offset="0%" stop-color="#c4b5fd" stop-opacity="0.18" />
         <stop offset="65%" stop-color="#8b5cf6" stop-opacity="0.06" />
         <stop offset="100%" stop-color="#5b21b6" stop-opacity="0" />
       </radialGradient>
-      <linearGradient id="crb-c78xfv-topicTagger-sheen" x1="0%" y1="0%" x2="0%" y2="100%">
+      <linearGradient id="crb-1kmfij-topicTagger-sheen" x1="0%" y1="0%" x2="0%" y2="100%">
         <stop offset="0%" stop-color="#ffffff" stop-opacity="0.34" />
         <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
       </linearGradient>
-      <clipPath id="crb-c78xfv-topicTagger-clip">
+      <clipPath id="crb-1kmfij-topicTagger-clip">
         <rect x="2" y="2" width="136" height="134" rx="34" />
       </clipPath>
       
-    <linearGradient id="crb-c78xfv-topicTagger-tbg" x1="8%" y1="4%" x2="92%" y2="96%">
+    <linearGradient id="crb-1kmfij-topicTagger-tbg" x1="8%" y1="4%" x2="92%" y2="96%">
       <stop offset="0%" style="stop-color: var(--t-obsidian-hi)" />
       <stop offset="50%" style="stop-color: var(--t-obsidian-mid)" />
       <stop offset="100%" style="stop-color: var(--t-obsidian-lo)" />
     </linearGradient>
-    <radialGradient id="crb-c78xfv-topicTagger-trbg" cx="24%" cy="16%" r="90%">
+    <radialGradient id="crb-1kmfij-topicTagger-trbg" cx="24%" cy="16%" r="90%">
       <stop offset="0%" style="stop-color: var(--t-obsidian-hi)" />
       <stop offset="52%" style="stop-color: var(--t-obsidian-mid)" />
       <stop offset="100%" style="stop-color: var(--t-obsidian-lo)" />
     </radialGradient>
-    <linearGradient id="crb-c78xfv-topicTagger-tsheen" x1="0%" y1="0%" x2="100%" y2="100%">
+    <linearGradient id="crb-1kmfij-topicTagger-tsheen" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#ffffff" stop-opacity="0.3" />
       <stop offset="36%" stop-color="#ffffff" stop-opacity="0.04" />
       <stop offset="64%" style="stop-color: var(--t-obsidian-sheen-b)" stop-opacity="0.1" />
       <stop offset="100%" style="stop-color: var(--t-obsidian-deep)" stop-opacity="0.18" />
     </linearGradient>
-    <radialGradient id="crb-c78xfv-topicTagger-obs-aura" cx="20%" cy="16%" r="76%">
+    <radialGradient id="crb-1kmfij-topicTagger-obs-aura" cx="20%" cy="16%" r="76%">
       <stop offset="0%" style="stop-color: var(--t-obsidian-sheen-a)" stop-opacity="0.26" />
       <stop offset="46%" style="stop-color: var(--t-obsidian-tex)" stop-opacity="0.14" />
       <stop offset="100%" style="stop-color: var(--t-obsidian-deep)" stop-opacity="0" />
     </radialGradient>
-    <radialGradient id="crb-c78xfv-topicTagger-obs-indigo" cx="84%" cy="86%" r="72%">
+    <radialGradient id="crb-1kmfij-topicTagger-obs-indigo" cx="84%" cy="86%" r="72%">
       <stop offset="0%" style="stop-color: var(--t-obsidian-sheen-b)" stop-opacity="0.32" />
       <stop offset="52%" style="stop-color: var(--t-obsidian-deep)" stop-opacity="0.18" />
       <stop offset="100%" style="stop-color: var(--t-obsidian-deep)" stop-opacity="0" />
     </radialGradient>
-    <linearGradient id="crb-c78xfv-topicTagger-obs-irid" x1="0%" y1="100%" x2="100%" y2="0%">
+    <linearGradient id="crb-1kmfij-topicTagger-obs-irid" x1="0%" y1="100%" x2="100%" y2="0%">
       <stop offset="0%" style="stop-color: var(--t-obsidian-sheen-b)" stop-opacity="0" />
       <stop offset="26%" style="stop-color: var(--t-obsidian-sheen-b)" stop-opacity="0.24" />
       <stop offset="48%" style="stop-color: var(--t-obsidian-tex)" stop-opacity="0.36" />
       <stop offset="68%" style="stop-color: var(--t-obsidian-sheen-a)" stop-opacity="0.3" />
       <stop offset="100%" style="stop-color: var(--t-obsidian-sheen-a)" stop-opacity="0" />
     </linearGradient>
-    <linearGradient id="crb-c78xfv-topicTagger-obs-plane-hi" x1="0%" y1="0%" x2="100%" y2="100%">
+    <linearGradient id="crb-1kmfij-topicTagger-obs-plane-hi" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#ffffff" stop-opacity="0.28" />
       <stop offset="52%" style="stop-color: var(--t-obsidian-tex)" stop-opacity="0.1" />
       <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
     </linearGradient>
-    <linearGradient id="crb-c78xfv-topicTagger-obs-plane-lo" x1="100%" y1="100%" x2="0%" y2="0%">
+    <linearGradient id="crb-1kmfij-topicTagger-obs-plane-lo" x1="100%" y1="100%" x2="0%" y2="0%">
       <stop offset="0%" style="stop-color: var(--t-obsidian-deep)" stop-opacity="0.54" />
       <stop offset="50%" style="stop-color: var(--t-obsidian-tex)" stop-opacity="0.18" />
       <stop offset="100%" style="stop-color: var(--t-obsidian-deep)" stop-opacity="0" />
     </linearGradient>
-    <linearGradient id="crb-c78xfv-topicTagger-obs-vein" x1="100%" y1="0%" x2="0%" y2="100%">
+    <linearGradient id="crb-1kmfij-topicTagger-obs-vein" x1="100%" y1="0%" x2="0%" y2="100%">
       <stop offset="0%" style="stop-color: var(--t-obsidian-deep)" stop-opacity="0.34" />
       <stop offset="54%" style="stop-color: var(--t-obsidian-sheen-b)" stop-opacity="0.16" />
       <stop offset="100%" style="stop-color: var(--t-obsidian-deep)" stop-opacity="0" />
     </linearGradient>
-    <linearGradient id="crb-c78xfv-topicTagger-obs-edge" x1="0%" y1="0%" x2="100%" y2="100%">
+    <linearGradient id="crb-1kmfij-topicTagger-obs-edge" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#ffffff" stop-opacity="0.68" />
       <stop offset="48%" style="stop-color: var(--t-obsidian-sheen-a)" stop-opacity="0.46" />
       <stop offset="100%" style="stop-color: var(--t-obsidian-sheen-b)" stop-opacity="0.1" />
     </linearGradient>
-    <linearGradient id="crb-c78xfv-topicTagger-obs-rim" x1="0%" y1="0%" x2="100%" y2="0%">
+    <linearGradient id="crb-1kmfij-topicTagger-obs-rim" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#ffffff" stop-opacity="0.42" />
       <stop offset="55%" style="stop-color: var(--t-obsidian-sheen-a)" stop-opacity="0.24" />
       <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
     </linearGradient>
-      <linearGradient id="crb-c78xfv-topicTagger-tg" x1="15%" y1="10%" x2="85%" y2="92%">
+      <linearGradient id="crb-1kmfij-topicTagger-tg" x1="15%" y1="10%" x2="85%" y2="92%">
     <stop offset="0%" stop-color="#ddd6fe" />
     <stop offset="52%" stop-color="#8b5cf6" />
     <stop offset="100%" stop-color="#4c1d95" />
-  </linearGradient><radialGradient id="crb-c78xfv-topicTagger-ey" cx="32%" cy="26%" r="72%">
+  </linearGradient><radialGradient id="crb-1kmfij-topicTagger-ey" cx="32%" cy="26%" r="72%">
     <stop offset="0%" stop-color="#fef08a" />
     <stop offset="55%" stop-color="#f59e0b" />
     <stop offset="100%" stop-color="#b45309" />
@@ -153,31 +153,31 @@
     </defs>
     <rect x="5" y="9" width="130" height="128" rx="34" fill="#090d16" opacity="0.14" />
     <rect x="4" y="6" width="132" height="130" rx="34" fill="#090d16" opacity="0.16" />
-    <rect x="2" y="2" width="136" height="134" rx="34" fill="url(#crb-c78xfv-topicTagger-trbg)" />
+    <rect x="2" y="2" width="136" height="134" rx="34" fill="url(#crb-1kmfij-topicTagger-trbg)" />
     
-    <g clip-path="url(#crb-c78xfv-topicTagger-clip)">
-      <rect x="0" y="0" width="140" height="140" fill="url(#crb-c78xfv-topicTagger-obs-aura)" />
-      <rect x="0" y="0" width="140" height="140" fill="url(#crb-c78xfv-topicTagger-obs-indigo)" />
-      <path d="M-4,-4 L96,-4 C76,26 48,48 16,64 L-4,74 Z" fill="url(#crb-c78xfv-topicTagger-obs-plane-hi)" />
-      <path d="M92,-4 L144,-4 L144,48 C124,32 108,16 92,-4 Z" fill="url(#crb-c78xfv-topicTagger-obs-vein)" />
-      <path d="M144,42 C116,58 92,82 74,114 L54,144 L144,144 Z" fill="url(#crb-c78xfv-topicTagger-obs-plane-lo)" />
-      <path d="M-6,102 C24,86 56,64 84,34 C104,14 122,2 144,-4 L144,28 C120,42 96,62 72,88 C48,112 22,130 -6,144 Z" fill="url(#crb-c78xfv-topicTagger-obs-irid)" />
+    <g clip-path="url(#crb-1kmfij-topicTagger-clip)">
+      <rect x="0" y="0" width="140" height="140" fill="url(#crb-1kmfij-topicTagger-obs-aura)" />
+      <rect x="0" y="0" width="140" height="140" fill="url(#crb-1kmfij-topicTagger-obs-indigo)" />
+      <path d="M-4,-4 L96,-4 C76,26 48,48 16,64 L-4,74 Z" fill="url(#crb-1kmfij-topicTagger-obs-plane-hi)" />
+      <path d="M92,-4 L144,-4 L144,48 C124,32 108,16 92,-4 Z" fill="url(#crb-1kmfij-topicTagger-obs-vein)" />
+      <path d="M144,42 C116,58 92,82 74,114 L54,144 L144,144 Z" fill="url(#crb-1kmfij-topicTagger-obs-plane-lo)" />
+      <path d="M-6,102 C24,86 56,64 84,34 C104,14 122,2 144,-4 L144,28 C120,42 96,62 72,88 C48,112 22,130 -6,144 Z" fill="url(#crb-1kmfij-topicTagger-obs-irid)" />
       <path d="M-4,54 C26,42 54,22 76,-4" fill="none" style="stroke: var(--t-obsidian-deep)" stroke-width="1.8" opacity="0.34" />
-      <path d="M-4,56 C26,44 54,24 78,-4" fill="none" stroke="url(#crb-c78xfv-topicTagger-obs-edge)" stroke-width="1.15" />
+      <path d="M-4,56 C26,44 54,24 78,-4" fill="none" stroke="url(#crb-1kmfij-topicTagger-obs-edge)" stroke-width="1.15" />
       <path d="M-4,66 C28,54 58,34 86,2" fill="none" style="stroke: var(--t-obsidian-deep)" stroke-width="1.1" opacity="0.22" />
       <path d="M-4,67.5 C28,55.5 58,35.5 87.5,3.5" fill="none" stroke="#ffffff" stroke-width="0.6" opacity="0.3" />
       <path d="M-4,79 C26,68 54,50 82,22" fill="none" style="stroke: var(--t-obsidian-tex)" stroke-width="0.55" opacity="0.26" />
       <path d="M50,144 C70,112 96,84 144,52" fill="none" style="stroke: var(--t-obsidian-deep)" stroke-width="2" opacity="0.38" />
-      <path d="M52,144 C72,114 98,86 144,54" fill="none" stroke="url(#crb-c78xfv-topicTagger-obs-edge)" stroke-width="1.1" opacity="0.82" />
+      <path d="M52,144 C72,114 98,86 144,54" fill="none" stroke="url(#crb-1kmfij-topicTagger-obs-edge)" stroke-width="1.1" opacity="0.82" />
       <path d="M67,144 C87,118 110,94 144,69" fill="none" style="stroke: var(--t-obsidian-deep)" stroke-width="1.1" opacity="0.24" />
       <path d="M68.5,144 C88.5,118.5 111.5,95 144,70.5" fill="none" style="stroke: var(--t-obsidian-sheen-a)" stroke-width="0.65" opacity="0.42" />
       <path d="M84,144 C102,124 120,106 144,88" fill="none" stroke="#ffffff" stroke-width="0.55" opacity="0.24" />
-      <path d="M12,3.5 L94,3.5" fill="none" stroke="url(#crb-c78xfv-topicTagger-obs-rim)" stroke-width="1.2" />
-      <rect x="0" y="0" width="140" height="140" fill="url(#crb-c78xfv-topicTagger-tsheen)" opacity="0.46" />
+      <path d="M12,3.5 L94,3.5" fill="none" stroke="url(#crb-1kmfij-topicTagger-obs-rim)" stroke-width="1.2" />
+      <rect x="0" y="0" width="140" height="140" fill="url(#crb-1kmfij-topicTagger-tsheen)" opacity="0.46" />
     </g>
-    <rect x="2" y="2" width="136" height="134" rx="34" fill="url(#crb-c78xfv-topicTagger-glow)" />
-    <g clip-path="url(#crb-c78xfv-topicTagger-clip)">
-      <ellipse cx="52" cy="18" rx="44" ry="14" fill="url(#crb-c78xfv-topicTagger-sheen)" />
+    <rect x="2" y="2" width="136" height="134" rx="34" fill="url(#crb-1kmfij-topicTagger-glow)" />
+    <g clip-path="url(#crb-1kmfij-topicTagger-clip)">
+      <ellipse cx="52" cy="18" rx="44" ry="14" fill="url(#crb-1kmfij-topicTagger-sheen)" />
       <rect x="0" y="0" width="140" height="138" rx="36" fill="none" stroke="#ffffff" stroke-width="14" opacity="0.09" transform="translate(5, 5)" />
       <rect x="0" y="0" width="140" height="138" rx="36" fill="none" stroke="#ffffff" stroke-width="6" opacity="0.18" transform="translate(3, 3)" />
       <rect x="0" y="0" width="140" height="138" rx="36" fill="none" stroke="#ffffff" stroke-width="2.5" opacity="0.34" transform="translate(2, 2)" />
@@ -186,7 +186,7 @@
       <rect x="0" y="0" width="140" height="138" rx="36" fill="none" stroke="#090d16" stroke-width="3" opacity="0.18" transform="translate(-1, -2)" />
     </g>
     <rect x="2.5" y="2.5" width="135" height="133" rx="33.5" fill="none" style="stroke: var(--t-obsidian-border)" stroke-width="1.6" opacity="0.72" />
-    <g transform="translate(25, 8) scale(1.12)"><path d="M16 39L39 16h24v24L40 63a6 6 0 0 1-8.5 0L16 47.5a6 6 0 0 1 0-8.5Z" transform="translate(3,5)" fill="#090d16" opacity="0.28"/><path d="M16 39L39 16h24v24L40 63a6 6 0 0 1-8.5 0L16 47.5a6 6 0 0 1 0-8.5Z" fill="url(#crb-c78xfv-topicTagger-tg)"/><circle cx="52" cy="27" r="4.8" fill="url(#crb-c78xfv-topicTagger-ey)"/><path d="M31 39h14M28 47h14M36 33l-4 19M43 33l-4 19" fill="none" stroke="#ffffff" stroke-width="3.2" stroke-linecap="round"/></g>
+    <g transform="translate(25, 8) scale(1.12)"><path d="M16 39L39 16h24v24L40 63a6 6 0 0 1-8.5 0L16 47.5a6 6 0 0 1 0-8.5Z" transform="translate(3,5)" fill="#090d16" opacity="0.28"/><path d="M16 39L39 16h24v24L40 63a6 6 0 0 1-8.5 0L16 47.5a6 6 0 0 1 0-8.5Z" fill="url(#crb-1kmfij-topicTagger-tg)"/><circle cx="52" cy="27" r="4.8" fill="url(#crb-1kmfij-topicTagger-ey)"/><path d="M31 39h14M28 47h14M36 33l-4 19M43 33l-4 19" fill="none" stroke="#ffffff" stroke-width="3.2" stroke-linecap="round"/></g>
     <text x="70" y="120" text-anchor="middle" class="clay-title" style="fill: var(--t-obsidian-text)">Topic Tagger</text>
       <text x="70" y="158" text-anchor="middle" class="badge-stat">198 topics</text>
     </g>
@@ -195,41 +195,41 @@
       <desc id="desc-mergeMaster">50+ merged PRs</desc>
       
     <defs>
-      <radialGradient id="crb-c78xfv-mergeMaster-tile" cx="30%" cy="22%" r="85%">
+      <radialGradient id="crb-1kmfij-mergeMaster-tile" cx="30%" cy="22%" r="85%">
         <stop offset="0%" style="stop-color: var(--badge-surface)" />
         <stop offset="58%" style="stop-color: var(--badge-bg)" />
         <stop offset="100%" style="stop-color: var(--badge-locked-bg)" />
       </radialGradient>
-      <radialGradient id="crb-c78xfv-mergeMaster-glow" cx="34%" cy="28%" r="74%">
+      <radialGradient id="crb-1kmfij-mergeMaster-glow" cx="34%" cy="28%" r="74%">
         <stop offset="0%" stop-color="#7dd3fc" stop-opacity="0.18" />
         <stop offset="65%" stop-color="#38bdf8" stop-opacity="0.06" />
         <stop offset="100%" stop-color="#0369a1" stop-opacity="0" />
       </radialGradient>
-      <linearGradient id="crb-c78xfv-mergeMaster-sheen" x1="0%" y1="0%" x2="0%" y2="100%">
+      <linearGradient id="crb-1kmfij-mergeMaster-sheen" x1="0%" y1="0%" x2="0%" y2="100%">
         <stop offset="0%" stop-color="#ffffff" stop-opacity="0.34" />
         <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
       </linearGradient>
-      <clipPath id="crb-c78xfv-mergeMaster-clip">
+      <clipPath id="crb-1kmfij-mergeMaster-clip">
         <rect x="2" y="2" width="136" height="134" rx="34" />
       </clipPath>
       
-    <linearGradient id="crb-c78xfv-mergeMaster-tbg" x1="8%" y1="4%" x2="92%" y2="96%">
+    <linearGradient id="crb-1kmfij-mergeMaster-tbg" x1="8%" y1="4%" x2="92%" y2="96%">
       <stop offset="0%" style="stop-color: var(--t-gold-hi)" />
       <stop offset="50%" style="stop-color: var(--t-gold-mid)" />
       <stop offset="100%" style="stop-color: var(--t-gold-lo)" />
     </linearGradient>
-    <radialGradient id="crb-c78xfv-mergeMaster-trbg" cx="24%" cy="16%" r="90%">
+    <radialGradient id="crb-1kmfij-mergeMaster-trbg" cx="24%" cy="16%" r="90%">
       <stop offset="0%" style="stop-color: var(--t-gold-hi)" />
       <stop offset="52%" style="stop-color: var(--t-gold-mid)" />
       <stop offset="100%" style="stop-color: var(--t-gold-lo)" />
     </radialGradient>
-    <linearGradient id="crb-c78xfv-mergeMaster-tsheen" x1="0%" y1="0%" x2="100%" y2="100%">
+    <linearGradient id="crb-1kmfij-mergeMaster-tsheen" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#ffffff" stop-opacity="0.3" />
       <stop offset="36%" stop-color="#ffffff" stop-opacity="0.04" />
       <stop offset="64%" style="stop-color: var(--t-gold-sheen-b)" stop-opacity="0.1" />
       <stop offset="100%" style="stop-color: var(--t-gold-deep)" stop-opacity="0.18" />
     </linearGradient>
-    <linearGradient id="crb-c78xfv-mergeMaster-tbullion" x1="0%" y1="6%" x2="100%" y2="94%">
+    <linearGradient id="crb-1kmfij-mergeMaster-tbullion" x1="0%" y1="6%" x2="100%" y2="94%">
       <stop offset="0%" style="stop-color: var(--t-gold-sheen-a)" stop-opacity="0.1" />
       <stop offset="22%" style="stop-color: var(--t-gold-sheen-a)" stop-opacity="0.42" />
       <stop offset="40%" style="stop-color: var(--t-gold-deep)" stop-opacity="0.13" />
@@ -237,27 +237,27 @@
       <stop offset="80%" style="stop-color: var(--t-gold-sheen-b)" stop-opacity="0.12" />
       <stop offset="100%" style="stop-color: var(--t-gold-deep)" stop-opacity="0.18" />
     </linearGradient>
-    <radialGradient id="crb-c78xfv-mergeMaster-tcore" cx="46%" cy="32%" r="58%">
+    <radialGradient id="crb-1kmfij-mergeMaster-tcore" cx="46%" cy="32%" r="58%">
       <stop offset="0%" style="stop-color: var(--t-gold-sheen-a)" stop-opacity="0.3" />
       <stop offset="100%" style="stop-color: var(--t-gold-sheen-a)" stop-opacity="0" />
     </radialGradient>
-    <pattern id="crb-c78xfv-mergeMaster-ttex" width="16" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(24)">
+    <pattern id="crb-1kmfij-mergeMaster-ttex" width="16" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(24)">
       <line x1="0" y1="1.8" x2="16" y2="1.8" style="stroke: var(--t-gold-tex)" stroke-width="0.5" opacity="0.12" />
       <line x1="0" y1="4.4" x2="16" y2="4.4" stroke="#ffffff" stroke-width="0.45" opacity="0.18" />
     </pattern>
-      <linearGradient id="crb-c78xfv-mergeMaster-stem" x1="15%" y1="10%" x2="85%" y2="92%">
+      <linearGradient id="crb-1kmfij-mergeMaster-stem" x1="15%" y1="10%" x2="85%" y2="92%">
     <stop offset="0%" stop-color="#bae6fd" />
     <stop offset="52%" stop-color="#38bdf8" />
     <stop offset="100%" stop-color="#0369a1" />
-  </linearGradient><radialGradient id="crb-c78xfv-mergeMaster-n1" cx="32%" cy="26%" r="72%">
+  </linearGradient><radialGradient id="crb-1kmfij-mergeMaster-n1" cx="32%" cy="26%" r="72%">
     <stop offset="0%" stop-color="#fef08a" />
     <stop offset="55%" stop-color="#f59e0b" />
     <stop offset="100%" stop-color="#b45309" />
-  </radialGradient><radialGradient id="crb-c78xfv-mergeMaster-n2" cx="32%" cy="26%" r="72%">
+  </radialGradient><radialGradient id="crb-1kmfij-mergeMaster-n2" cx="32%" cy="26%" r="72%">
     <stop offset="0%" stop-color="#a7f3d0" />
     <stop offset="55%" stop-color="#10b981" />
     <stop offset="100%" stop-color="#047857" />
-  </radialGradient><radialGradient id="crb-c78xfv-mergeMaster-n3" cx="32%" cy="26%" r="72%">
+  </radialGradient><radialGradient id="crb-1kmfij-mergeMaster-n3" cx="32%" cy="26%" r="72%">
     <stop offset="0%" stop-color="#bae6fd" />
     <stop offset="55%" stop-color="#38bdf8" />
     <stop offset="100%" stop-color="#0369a1" />
@@ -265,19 +265,19 @@
     </defs>
     <rect x="5" y="9" width="130" height="128" rx="34" fill="#090d16" opacity="0.14" />
     <rect x="4" y="6" width="132" height="130" rx="34" fill="#090d16" opacity="0.16" />
-    <rect x="2" y="2" width="136" height="134" rx="34" fill="url(#crb-c78xfv-mergeMaster-trbg)" />
+    <rect x="2" y="2" width="136" height="134" rx="34" fill="url(#crb-1kmfij-mergeMaster-trbg)" />
     
-    <g clip-path="url(#crb-c78xfv-mergeMaster-clip)">
-      <rect x="0" y="0" width="140" height="140" fill="url(#crb-c78xfv-mergeMaster-ttex)" />
-      <rect x="0" y="0" width="140" height="140" fill="url(#crb-c78xfv-mergeMaster-tcore)" />
-      <rect x="0" y="0" width="140" height="140" fill="url(#crb-c78xfv-mergeMaster-tbullion)" />
+    <g clip-path="url(#crb-1kmfij-mergeMaster-clip)">
+      <rect x="0" y="0" width="140" height="140" fill="url(#crb-1kmfij-mergeMaster-ttex)" />
+      <rect x="0" y="0" width="140" height="140" fill="url(#crb-1kmfij-mergeMaster-tcore)" />
+      <rect x="0" y="0" width="140" height="140" fill="url(#crb-1kmfij-mergeMaster-tbullion)" />
       <path d="M-16,96 L96,-16 L124,-16 L12,96 Z" fill="#ffffff" opacity="0.2" />
       <path d="M36,144 L144,36 L156,36 L48,144 Z" fill="#ffffff" opacity="0.11" />
       <path d="M10,4 C44,1.5 84,1.5 126,5" fill="none" stroke="#ffffff" stroke-width="1" opacity="0.34" />
     </g>
-    <rect x="2" y="2" width="136" height="134" rx="34" fill="url(#crb-c78xfv-mergeMaster-glow)" />
-    <g clip-path="url(#crb-c78xfv-mergeMaster-clip)">
-      <ellipse cx="52" cy="18" rx="44" ry="14" fill="url(#crb-c78xfv-mergeMaster-sheen)" />
+    <rect x="2" y="2" width="136" height="134" rx="34" fill="url(#crb-1kmfij-mergeMaster-glow)" />
+    <g clip-path="url(#crb-1kmfij-mergeMaster-clip)">
+      <ellipse cx="52" cy="18" rx="44" ry="14" fill="url(#crb-1kmfij-mergeMaster-sheen)" />
       <rect x="0" y="0" width="140" height="138" rx="36" fill="none" stroke="#ffffff" stroke-width="14" opacity="0.09" transform="translate(5, 5)" />
       <rect x="0" y="0" width="140" height="138" rx="36" fill="none" stroke="#ffffff" stroke-width="6" opacity="0.18" transform="translate(3, 3)" />
       <rect x="0" y="0" width="140" height="138" rx="36" fill="none" stroke="#ffffff" stroke-width="2.5" opacity="0.34" transform="translate(2, 2)" />
@@ -286,7 +286,7 @@
       <rect x="0" y="0" width="140" height="138" rx="36" fill="none" stroke="#090d16" stroke-width="3" opacity="0.18" transform="translate(-1, -2)" />
     </g>
     <rect x="2.5" y="2.5" width="135" height="133" rx="33.5" fill="none" style="stroke: var(--t-gold-border)" stroke-width="1.6" opacity="0.72" />
-    <g transform="translate(25, 8) scale(1.12)"><g transform="translate(2,4)" opacity="0.25" fill="none" stroke="#090d16" stroke-width="8" stroke-linecap="round"><path d="M26 22v36"/><path d="M26 30c0 12 10 22 28 22"/></g><path d="M26 22v36" fill="none" stroke="url(#crb-c78xfv-mergeMaster-stem)" stroke-width="8" stroke-linecap="round"/><path d="M26 30c0 12 10 22 28 22" fill="none" stroke="url(#crb-c78xfv-mergeMaster-stem)" stroke-width="8" stroke-linecap="round"/><circle cx="26" cy="21" r="9.5" fill="url(#crb-c78xfv-mergeMaster-n1)"/><circle cx="26" cy="59" r="9.5" fill="url(#crb-c78xfv-mergeMaster-n3)"/><circle cx="55" cy="52" r="9.5" fill="url(#crb-c78xfv-mergeMaster-n2)"/><circle cx="23" cy="18" r="2.6" fill="#ffffff" opacity="0.72"/><circle cx="23" cy="56" r="2.6" fill="#ffffff" opacity="0.72"/><circle cx="52" cy="49" r="2.6" fill="#ffffff" opacity="0.72"/></g>
+    <g transform="translate(25, 8) scale(1.12)"><g transform="translate(2,4)" opacity="0.25" fill="none" stroke="#090d16" stroke-width="8" stroke-linecap="round"><path d="M26 22v36"/><path d="M26 30c0 12 10 22 28 22"/></g><path d="M26 22v36" fill="none" stroke="url(#crb-1kmfij-mergeMaster-stem)" stroke-width="8" stroke-linecap="round"/><path d="M26 30c0 12 10 22 28 22" fill="none" stroke="url(#crb-1kmfij-mergeMaster-stem)" stroke-width="8" stroke-linecap="round"/><circle cx="26" cy="21" r="9.5" fill="url(#crb-1kmfij-mergeMaster-n1)"/><circle cx="26" cy="59" r="9.5" fill="url(#crb-1kmfij-mergeMaster-n3)"/><circle cx="55" cy="52" r="9.5" fill="url(#crb-1kmfij-mergeMaster-n2)"/><circle cx="23" cy="18" r="2.6" fill="#ffffff" opacity="0.72"/><circle cx="23" cy="56" r="2.6" fill="#ffffff" opacity="0.72"/><circle cx="52" cy="49" r="2.6" fill="#ffffff" opacity="0.72"/></g>
     <text x="70" y="120" text-anchor="middle" class="clay-title" style="fill: var(--t-gold-text)">Merge Master</text>
       <text x="70" y="158" text-anchor="middle" class="badge-stat">793 merged PRs</text>
     </g>
@@ -295,41 +295,41 @@
       <desc id="desc-archivist">Maintain 5+ archived repos</desc>
       
     <defs>
-      <radialGradient id="crb-c78xfv-archivist-tile" cx="30%" cy="22%" r="85%">
+      <radialGradient id="crb-1kmfij-archivist-tile" cx="30%" cy="22%" r="85%">
         <stop offset="0%" style="stop-color: var(--badge-surface)" />
         <stop offset="58%" style="stop-color: var(--badge-bg)" />
         <stop offset="100%" style="stop-color: var(--badge-locked-bg)" />
       </radialGradient>
-      <radialGradient id="crb-c78xfv-archivist-glow" cx="34%" cy="28%" r="74%">
+      <radialGradient id="crb-1kmfij-archivist-glow" cx="34%" cy="28%" r="74%">
         <stop offset="0%" stop-color="#fcd34d" stop-opacity="0.18" />
         <stop offset="65%" stop-color="#d97706" stop-opacity="0.06" />
         <stop offset="100%" stop-color="#92400e" stop-opacity="0" />
       </radialGradient>
-      <linearGradient id="crb-c78xfv-archivist-sheen" x1="0%" y1="0%" x2="0%" y2="100%">
+      <linearGradient id="crb-1kmfij-archivist-sheen" x1="0%" y1="0%" x2="0%" y2="100%">
         <stop offset="0%" stop-color="#ffffff" stop-opacity="0.34" />
         <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
       </linearGradient>
-      <clipPath id="crb-c78xfv-archivist-clip">
+      <clipPath id="crb-1kmfij-archivist-clip">
         <rect x="2" y="2" width="136" height="134" rx="34" />
       </clipPath>
       
-    <linearGradient id="crb-c78xfv-archivist-tbg" x1="8%" y1="4%" x2="92%" y2="96%">
+    <linearGradient id="crb-1kmfij-archivist-tbg" x1="8%" y1="4%" x2="92%" y2="96%">
       <stop offset="0%" style="stop-color: var(--t-silver-hi)" />
       <stop offset="50%" style="stop-color: var(--t-silver-mid)" />
       <stop offset="100%" style="stop-color: var(--t-silver-lo)" />
     </linearGradient>
-    <radialGradient id="crb-c78xfv-archivist-trbg" cx="24%" cy="16%" r="90%">
+    <radialGradient id="crb-1kmfij-archivist-trbg" cx="24%" cy="16%" r="90%">
       <stop offset="0%" style="stop-color: var(--t-silver-hi)" />
       <stop offset="52%" style="stop-color: var(--t-silver-mid)" />
       <stop offset="100%" style="stop-color: var(--t-silver-lo)" />
     </radialGradient>
-    <linearGradient id="crb-c78xfv-archivist-tsheen" x1="0%" y1="0%" x2="100%" y2="100%">
+    <linearGradient id="crb-1kmfij-archivist-tsheen" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#ffffff" stop-opacity="0.3" />
       <stop offset="36%" stop-color="#ffffff" stop-opacity="0.04" />
       <stop offset="64%" style="stop-color: var(--t-silver-sheen-b)" stop-opacity="0.1" />
       <stop offset="100%" style="stop-color: var(--t-silver-deep)" stop-opacity="0.18" />
     </linearGradient>
-    <linearGradient id="crb-c78xfv-archivist-tluster" x1="0%" y1="14%" x2="100%" y2="86%">
+    <linearGradient id="crb-1kmfij-archivist-tluster" x1="0%" y1="14%" x2="100%" y2="86%">
       <stop offset="0%" stop-color="#ffffff" stop-opacity="0.06" />
       <stop offset="24%" stop-color="#ffffff" stop-opacity="0.38" />
       <stop offset="42%" style="stop-color: var(--t-silver-deep)" stop-opacity="0.14" />
@@ -337,19 +337,19 @@
       <stop offset="82%" style="stop-color: var(--t-silver-sheen-b)" stop-opacity="0.1" />
       <stop offset="100%" style="stop-color: var(--t-silver-deep)" stop-opacity="0.16" />
     </linearGradient>
-    <pattern id="crb-c78xfv-archivist-ttex" width="20" height="4" patternUnits="userSpaceOnUse" patternTransform="rotate(-14)">
+    <pattern id="crb-1kmfij-archivist-ttex" width="20" height="4" patternUnits="userSpaceOnUse" patternTransform="rotate(-14)">
       <line x1="0" y1="1" x2="20" y2="1" style="stroke: var(--t-silver-tex)" stroke-width="0.5" opacity="0.14" />
       <line x1="0" y1="2.8" x2="20" y2="2.8" stroke="#ffffff" stroke-width="0.45" opacity="0.22" />
     </pattern>
-      <linearGradient id="crb-c78xfv-archivist-box" x1="15%" y1="10%" x2="85%" y2="92%">
+      <linearGradient id="crb-1kmfij-archivist-box" x1="15%" y1="10%" x2="85%" y2="92%">
     <stop offset="0%" stop-color="#fde68a" />
     <stop offset="52%" stop-color="#d97706" />
     <stop offset="100%" stop-color="#78350f" />
-  </linearGradient><linearGradient id="crb-c78xfv-archivist-lid" x1="15%" y1="10%" x2="85%" y2="92%">
+  </linearGradient><linearGradient id="crb-1kmfij-archivist-lid" x1="15%" y1="10%" x2="85%" y2="92%">
     <stop offset="0%" stop-color="#fef3c7" />
     <stop offset="52%" stop-color="#f59e0b" />
     <stop offset="100%" stop-color="#b45309" />
-  </linearGradient><linearGradient id="crb-c78xfv-archivist-tag" x1="15%" y1="10%" x2="85%" y2="92%">
+  </linearGradient><linearGradient id="crb-1kmfij-archivist-tag" x1="15%" y1="10%" x2="85%" y2="92%">
     <stop offset="0%" stop-color="#ffffff" />
     <stop offset="52%" stop-color="#f8fafc" />
     <stop offset="100%" stop-color="#cbd5e1" />
@@ -357,18 +357,18 @@
     </defs>
     <rect x="5" y="9" width="130" height="128" rx="34" fill="#090d16" opacity="0.14" />
     <rect x="4" y="6" width="132" height="130" rx="34" fill="#090d16" opacity="0.16" />
-    <rect x="2" y="2" width="136" height="134" rx="34" fill="url(#crb-c78xfv-archivist-trbg)" />
+    <rect x="2" y="2" width="136" height="134" rx="34" fill="url(#crb-1kmfij-archivist-trbg)" />
     
-    <g clip-path="url(#crb-c78xfv-archivist-clip)">
-      <rect x="0" y="0" width="140" height="140" fill="url(#crb-c78xfv-archivist-ttex)" />
-      <rect x="0" y="0" width="140" height="140" fill="url(#crb-c78xfv-archivist-tluster)" />
+    <g clip-path="url(#crb-1kmfij-archivist-clip)">
+      <rect x="0" y="0" width="140" height="140" fill="url(#crb-1kmfij-archivist-ttex)" />
+      <rect x="0" y="0" width="140" height="140" fill="url(#crb-1kmfij-archivist-tluster)" />
       <path d="M-14,84 L84,-14 L108,-14 L10,84 Z" fill="#ffffff" opacity="0.24" />
       <path d="M46,144 L144,46 L156,46 L58,144 Z" fill="#ffffff" opacity="0.12" />
       <path d="M8,16 C40,6 82,4 132,12" fill="none" stroke="#ffffff" stroke-width="0.8" opacity="0.32" />
     </g>
-    <rect x="2" y="2" width="136" height="134" rx="34" fill="url(#crb-c78xfv-archivist-glow)" />
-    <g clip-path="url(#crb-c78xfv-archivist-clip)">
-      <ellipse cx="52" cy="18" rx="44" ry="14" fill="url(#crb-c78xfv-archivist-sheen)" />
+    <rect x="2" y="2" width="136" height="134" rx="34" fill="url(#crb-1kmfij-archivist-glow)" />
+    <g clip-path="url(#crb-1kmfij-archivist-clip)">
+      <ellipse cx="52" cy="18" rx="44" ry="14" fill="url(#crb-1kmfij-archivist-sheen)" />
       <rect x="0" y="0" width="140" height="138" rx="36" fill="none" stroke="#ffffff" stroke-width="14" opacity="0.09" transform="translate(5, 5)" />
       <rect x="0" y="0" width="140" height="138" rx="36" fill="none" stroke="#ffffff" stroke-width="6" opacity="0.18" transform="translate(3, 3)" />
       <rect x="0" y="0" width="140" height="138" rx="36" fill="none" stroke="#ffffff" stroke-width="2.5" opacity="0.34" transform="translate(2, 2)" />
@@ -377,7 +377,7 @@
       <rect x="0" y="0" width="140" height="138" rx="36" fill="none" stroke="#090d16" stroke-width="3" opacity="0.18" transform="translate(-1, -2)" />
     </g>
     <rect x="2.5" y="2.5" width="135" height="133" rx="33.5" fill="none" style="stroke: var(--t-silver-border)" stroke-width="1.6" opacity="0.72" />
-    <g transform="translate(25, 8) scale(1.12)"><g transform="translate(3,5)" opacity="0.28" fill="#090d16"><rect x="16" y="28" width="48" height="36" rx="10"/><rect x="12" y="17" width="56" height="15" rx="7"/></g><rect x="16" y="28" width="48" height="36" rx="10" fill="url(#crb-c78xfv-archivist-box)"/><rect x="12" y="17" width="56" height="15" rx="7" fill="url(#crb-c78xfv-archivist-lid)"/><path d="M20 21h28" stroke="#ffffff" stroke-width="2.6" stroke-linecap="round" opacity="0.65"/><rect x="28" y="40" width="24" height="11" rx="5.5" fill="url(#crb-c78xfv-archivist-tag)"/><rect x="33" y="44" width="14" height="3" rx="1.5" fill="#92400e" opacity="0.55"/></g>
+    <g transform="translate(25, 8) scale(1.12)"><g transform="translate(3,5)" opacity="0.28" fill="#090d16"><rect x="16" y="28" width="48" height="36" rx="10"/><rect x="12" y="17" width="56" height="15" rx="7"/></g><rect x="16" y="28" width="48" height="36" rx="10" fill="url(#crb-1kmfij-archivist-box)"/><rect x="12" y="17" width="56" height="15" rx="7" fill="url(#crb-1kmfij-archivist-lid)"/><path d="M20 21h28" stroke="#ffffff" stroke-width="2.6" stroke-linecap="round" opacity="0.65"/><rect x="28" y="40" width="24" height="11" rx="5.5" fill="url(#crb-1kmfij-archivist-tag)"/><rect x="33" y="44" width="14" height="3" rx="1.5" fill="#92400e" opacity="0.55"/></g>
     <text x="70" y="120" text-anchor="middle" class="clay-title" style="fill: var(--t-silver-text)">Archivist</text>
       <text x="70" y="158" text-anchor="middle" class="badge-stat">34 archived repos</text>
     </g>
@@ -386,41 +386,41 @@
       <desc id="desc-nightOwl">20%+ commits between 00:00 and 05:00</desc>
       
     <defs>
-      <radialGradient id="crb-c78xfv-nightOwl-tile" cx="30%" cy="22%" r="85%">
+      <radialGradient id="crb-1kmfij-nightOwl-tile" cx="30%" cy="22%" r="85%">
         <stop offset="0%" style="stop-color: var(--badge-surface)" />
         <stop offset="58%" style="stop-color: var(--badge-bg)" />
         <stop offset="100%" style="stop-color: var(--badge-locked-bg)" />
       </radialGradient>
-      <radialGradient id="crb-c78xfv-nightOwl-glow" cx="34%" cy="28%" r="74%">
+      <radialGradient id="crb-1kmfij-nightOwl-glow" cx="34%" cy="28%" r="74%">
         <stop offset="0%" stop-color="#93c5fd" stop-opacity="0.18" />
         <stop offset="65%" stop-color="#3b82f6" stop-opacity="0.06" />
         <stop offset="100%" stop-color="#1d4ed8" stop-opacity="0" />
       </radialGradient>
-      <linearGradient id="crb-c78xfv-nightOwl-sheen" x1="0%" y1="0%" x2="0%" y2="100%">
+      <linearGradient id="crb-1kmfij-nightOwl-sheen" x1="0%" y1="0%" x2="0%" y2="100%">
         <stop offset="0%" stop-color="#ffffff" stop-opacity="0.34" />
         <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
       </linearGradient>
-      <clipPath id="crb-c78xfv-nightOwl-clip">
+      <clipPath id="crb-1kmfij-nightOwl-clip">
         <rect x="2" y="2" width="136" height="134" rx="34" />
       </clipPath>
       
-    <linearGradient id="crb-c78xfv-nightOwl-tbg" x1="8%" y1="4%" x2="92%" y2="96%">
+    <linearGradient id="crb-1kmfij-nightOwl-tbg" x1="8%" y1="4%" x2="92%" y2="96%">
       <stop offset="0%" style="stop-color: var(--t-silver-hi)" />
       <stop offset="50%" style="stop-color: var(--t-silver-mid)" />
       <stop offset="100%" style="stop-color: var(--t-silver-lo)" />
     </linearGradient>
-    <radialGradient id="crb-c78xfv-nightOwl-trbg" cx="24%" cy="16%" r="90%">
+    <radialGradient id="crb-1kmfij-nightOwl-trbg" cx="24%" cy="16%" r="90%">
       <stop offset="0%" style="stop-color: var(--t-silver-hi)" />
       <stop offset="52%" style="stop-color: var(--t-silver-mid)" />
       <stop offset="100%" style="stop-color: var(--t-silver-lo)" />
     </radialGradient>
-    <linearGradient id="crb-c78xfv-nightOwl-tsheen" x1="0%" y1="0%" x2="100%" y2="100%">
+    <linearGradient id="crb-1kmfij-nightOwl-tsheen" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#ffffff" stop-opacity="0.3" />
       <stop offset="36%" stop-color="#ffffff" stop-opacity="0.04" />
       <stop offset="64%" style="stop-color: var(--t-silver-sheen-b)" stop-opacity="0.1" />
       <stop offset="100%" style="stop-color: var(--t-silver-deep)" stop-opacity="0.18" />
     </linearGradient>
-    <linearGradient id="crb-c78xfv-nightOwl-tluster" x1="0%" y1="14%" x2="100%" y2="86%">
+    <linearGradient id="crb-1kmfij-nightOwl-tluster" x1="0%" y1="14%" x2="100%" y2="86%">
       <stop offset="0%" stop-color="#ffffff" stop-opacity="0.06" />
       <stop offset="24%" stop-color="#ffffff" stop-opacity="0.38" />
       <stop offset="42%" style="stop-color: var(--t-silver-deep)" stop-opacity="0.14" />
@@ -428,15 +428,15 @@
       <stop offset="82%" style="stop-color: var(--t-silver-sheen-b)" stop-opacity="0.1" />
       <stop offset="100%" style="stop-color: var(--t-silver-deep)" stop-opacity="0.16" />
     </linearGradient>
-    <pattern id="crb-c78xfv-nightOwl-ttex" width="20" height="4" patternUnits="userSpaceOnUse" patternTransform="rotate(-14)">
+    <pattern id="crb-1kmfij-nightOwl-ttex" width="20" height="4" patternUnits="userSpaceOnUse" patternTransform="rotate(-14)">
       <line x1="0" y1="1" x2="20" y2="1" style="stroke: var(--t-silver-tex)" stroke-width="0.5" opacity="0.14" />
       <line x1="0" y1="2.8" x2="20" y2="2.8" stroke="#ffffff" stroke-width="0.45" opacity="0.22" />
     </pattern>
-      <radialGradient id="crb-c78xfv-nightOwl-moon" cx="32%" cy="26%" r="72%">
+      <radialGradient id="crb-1kmfij-nightOwl-moon" cx="32%" cy="26%" r="72%">
     <stop offset="0%" stop-color="#fef08a" />
     <stop offset="55%" stop-color="#f59e0b" />
     <stop offset="100%" stop-color="#9a3412" />
-  </radialGradient><radialGradient id="crb-c78xfv-nightOwl-star" cx="32%" cy="26%" r="72%">
+  </radialGradient><radialGradient id="crb-1kmfij-nightOwl-star" cx="32%" cy="26%" r="72%">
     <stop offset="0%" stop-color="#fef9c3" />
     <stop offset="55%" stop-color="#f59e0b" />
     <stop offset="100%" stop-color="#b45309" />
@@ -444,18 +444,18 @@
     </defs>
     <rect x="5" y="9" width="130" height="128" rx="34" fill="#090d16" opacity="0.14" />
     <rect x="4" y="6" width="132" height="130" rx="34" fill="#090d16" opacity="0.16" />
-    <rect x="2" y="2" width="136" height="134" rx="34" fill="url(#crb-c78xfv-nightOwl-trbg)" />
+    <rect x="2" y="2" width="136" height="134" rx="34" fill="url(#crb-1kmfij-nightOwl-trbg)" />
     
-    <g clip-path="url(#crb-c78xfv-nightOwl-clip)">
-      <rect x="0" y="0" width="140" height="140" fill="url(#crb-c78xfv-nightOwl-ttex)" />
-      <rect x="0" y="0" width="140" height="140" fill="url(#crb-c78xfv-nightOwl-tluster)" />
+    <g clip-path="url(#crb-1kmfij-nightOwl-clip)">
+      <rect x="0" y="0" width="140" height="140" fill="url(#crb-1kmfij-nightOwl-ttex)" />
+      <rect x="0" y="0" width="140" height="140" fill="url(#crb-1kmfij-nightOwl-tluster)" />
       <path d="M-14,84 L84,-14 L108,-14 L10,84 Z" fill="#ffffff" opacity="0.24" />
       <path d="M46,144 L144,46 L156,46 L58,144 Z" fill="#ffffff" opacity="0.12" />
       <path d="M8,16 C40,6 82,4 132,12" fill="none" stroke="#ffffff" stroke-width="0.8" opacity="0.32" />
     </g>
-    <rect x="2" y="2" width="136" height="134" rx="34" fill="url(#crb-c78xfv-nightOwl-glow)" />
-    <g clip-path="url(#crb-c78xfv-nightOwl-clip)">
-      <ellipse cx="52" cy="18" rx="44" ry="14" fill="url(#crb-c78xfv-nightOwl-sheen)" />
+    <rect x="2" y="2" width="136" height="134" rx="34" fill="url(#crb-1kmfij-nightOwl-glow)" />
+    <g clip-path="url(#crb-1kmfij-nightOwl-clip)">
+      <ellipse cx="52" cy="18" rx="44" ry="14" fill="url(#crb-1kmfij-nightOwl-sheen)" />
       <rect x="0" y="0" width="140" height="138" rx="36" fill="none" stroke="#ffffff" stroke-width="14" opacity="0.09" transform="translate(5, 5)" />
       <rect x="0" y="0" width="140" height="138" rx="36" fill="none" stroke="#ffffff" stroke-width="6" opacity="0.18" transform="translate(3, 3)" />
       <rect x="0" y="0" width="140" height="138" rx="36" fill="none" stroke="#ffffff" stroke-width="2.5" opacity="0.34" transform="translate(2, 2)" />
@@ -464,74 +464,74 @@
       <rect x="0" y="0" width="140" height="138" rx="36" fill="none" stroke="#090d16" stroke-width="3" opacity="0.18" transform="translate(-1, -2)" />
     </g>
     <rect x="2.5" y="2.5" width="135" height="133" rx="33.5" fill="none" style="stroke: var(--t-silver-border)" stroke-width="1.6" opacity="0.72" />
-    <g transform="translate(25, 8) scale(1.12)"><path d="M46 14a25 25 0 1 0 18 41 17 17 0 1 1-18-41Z" transform="translate(3,5)" fill="#090d16" opacity="0.26"/><path d="M46 14a25 25 0 1 0 18 41 17 17 0 1 1-18-41Z" fill="url(#crb-c78xfv-nightOwl-moon)" stroke="url(#crb-c78xfv-nightOwl-moon)" stroke-width="3.5" stroke-linejoin="round"/><path d="M29 24c-5 7-6 15-4 22" fill="none" stroke="#ffffff" stroke-width="3.6" stroke-linecap="round" opacity="0.62"/><polygon points="56,17 58.8,23.5 65.8,24.2 60.4,28.8 62,35.6 56,32 50,35.6 51.6,28.8 46.2,24.2 53.2,23.5" transform="translate(2,3)" fill="#090d16" opacity="0.22"/><polygon points="56,17 58.8,23.5 65.8,24.2 60.4,28.8 62,35.6 56,32 50,35.6 51.6,28.8 46.2,24.2 53.2,23.5" fill="url(#crb-c78xfv-nightOwl-star)" stroke="url(#crb-c78xfv-nightOwl-star)" stroke-width="2.5" stroke-linejoin="round"/></g>
+    <g transform="translate(25, 8) scale(1.12)"><path d="M46 14a25 25 0 1 0 18 41 17 17 0 1 1-18-41Z" transform="translate(3,5)" fill="#090d16" opacity="0.26"/><path d="M46 14a25 25 0 1 0 18 41 17 17 0 1 1-18-41Z" fill="url(#crb-1kmfij-nightOwl-moon)" stroke="url(#crb-1kmfij-nightOwl-moon)" stroke-width="3.5" stroke-linejoin="round"/><path d="M29 24c-5 7-6 15-4 22" fill="none" stroke="#ffffff" stroke-width="3.6" stroke-linecap="round" opacity="0.62"/><polygon points="56,17 58.8,23.5 65.8,24.2 60.4,28.8 62,35.6 56,32 50,35.6 51.6,28.8 46.2,24.2 53.2,23.5" transform="translate(2,3)" fill="#090d16" opacity="0.22"/><polygon points="56,17 58.8,23.5 65.8,24.2 60.4,28.8 62,35.6 56,32 50,35.6 51.6,28.8 46.2,24.2 53.2,23.5" fill="url(#crb-1kmfij-nightOwl-star)" stroke="url(#crb-1kmfij-nightOwl-star)" stroke-width="2.5" stroke-linejoin="round"/></g>
     <text x="70" y="120" text-anchor="middle" class="clay-title" style="fill: var(--t-silver-text)">Night Owl</text>
-      <text x="70" y="158" text-anchor="middle" class="badge-stat">54% after midnight</text>
+      <text x="70" y="158" text-anchor="middle" class="badge-stat">58% after midnight</text>
     </g>
     <g transform="translate(624, 0)" role="img" aria-labelledby="title-stargazer desc-stargazer">
       <title id="title-stargazer">Stargazer</title>
       <desc id="desc-stargazer">Starred 100+ repositories</desc>
       
     <defs>
-      <radialGradient id="crb-c78xfv-stargazer-tile" cx="30%" cy="22%" r="85%">
+      <radialGradient id="crb-1kmfij-stargazer-tile" cx="30%" cy="22%" r="85%">
         <stop offset="0%" style="stop-color: var(--badge-surface)" />
         <stop offset="58%" style="stop-color: var(--badge-bg)" />
         <stop offset="100%" style="stop-color: var(--badge-locked-bg)" />
       </radialGradient>
-      <radialGradient id="crb-c78xfv-stargazer-glow" cx="34%" cy="28%" r="74%">
+      <radialGradient id="crb-1kmfij-stargazer-glow" cx="34%" cy="28%" r="74%">
         <stop offset="0%" stop-color="#93c5fd" stop-opacity="0.18" />
         <stop offset="65%" stop-color="#6366f1" stop-opacity="0.06" />
         <stop offset="100%" stop-color="#312e81" stop-opacity="0" />
       </radialGradient>
-      <linearGradient id="crb-c78xfv-stargazer-sheen" x1="0%" y1="0%" x2="0%" y2="100%">
+      <linearGradient id="crb-1kmfij-stargazer-sheen" x1="0%" y1="0%" x2="0%" y2="100%">
         <stop offset="0%" stop-color="#ffffff" stop-opacity="0.34" />
         <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
       </linearGradient>
-      <clipPath id="crb-c78xfv-stargazer-clip">
+      <clipPath id="crb-1kmfij-stargazer-clip">
         <rect x="2" y="2" width="136" height="134" rx="34" />
       </clipPath>
       
-    <linearGradient id="crb-c78xfv-stargazer-tbg" x1="8%" y1="4%" x2="92%" y2="96%">
+    <linearGradient id="crb-1kmfij-stargazer-tbg" x1="8%" y1="4%" x2="92%" y2="96%">
       <stop offset="0%" style="stop-color: var(--t-bronze-hi)" />
       <stop offset="50%" style="stop-color: var(--t-bronze-mid)" />
       <stop offset="100%" style="stop-color: var(--t-bronze-lo)" />
     </linearGradient>
-    <radialGradient id="crb-c78xfv-stargazer-trbg" cx="24%" cy="16%" r="90%">
+    <radialGradient id="crb-1kmfij-stargazer-trbg" cx="24%" cy="16%" r="90%">
       <stop offset="0%" style="stop-color: var(--t-bronze-hi)" />
       <stop offset="52%" style="stop-color: var(--t-bronze-mid)" />
       <stop offset="100%" style="stop-color: var(--t-bronze-lo)" />
     </radialGradient>
-    <linearGradient id="crb-c78xfv-stargazer-tsheen" x1="0%" y1="0%" x2="100%" y2="100%">
+    <linearGradient id="crb-1kmfij-stargazer-tsheen" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#ffffff" stop-opacity="0.3" />
       <stop offset="36%" stop-color="#ffffff" stop-opacity="0.04" />
       <stop offset="64%" style="stop-color: var(--t-bronze-sheen-b)" stop-opacity="0.1" />
       <stop offset="100%" style="stop-color: var(--t-bronze-deep)" stop-opacity="0.18" />
     </linearGradient>
-    <linearGradient id="crb-c78xfv-stargazer-tforge" x1="0%" y1="12%" x2="100%" y2="88%">
+    <linearGradient id="crb-1kmfij-stargazer-tforge" x1="0%" y1="12%" x2="100%" y2="88%">
       <stop offset="0%" style="stop-color: var(--t-bronze-sheen-a)" stop-opacity="0.28" />
       <stop offset="34%" style="stop-color: var(--t-bronze-sheen-b)" stop-opacity="0.08" />
       <stop offset="52%" style="stop-color: var(--t-bronze-deep)" stop-opacity="0.12" />
       <stop offset="76%" style="stop-color: var(--t-bronze-sheen-a)" stop-opacity="0.18" />
       <stop offset="100%" style="stop-color: var(--t-bronze-deep)" stop-opacity="0.22" />
     </linearGradient>
-    <radialGradient id="crb-c78xfv-stargazer-tpatina" cx="22%" cy="18%" r="76%">
+    <radialGradient id="crb-1kmfij-stargazer-tpatina" cx="22%" cy="18%" r="76%">
       <stop offset="0%" style="stop-color: var(--t-bronze-sheen-a)" stop-opacity="0.3" />
       <stop offset="56%" style="stop-color: var(--t-bronze-sheen-b)" stop-opacity="0.06" />
       <stop offset="100%" style="stop-color: var(--t-bronze-deep)" stop-opacity="0.18" />
     </radialGradient>
-    <pattern id="crb-c78xfv-stargazer-ttex" width="22" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(-8)">
+    <pattern id="crb-1kmfij-stargazer-ttex" width="22" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(-8)">
       <path d="M0 3 Q11 1.5 22 3" fill="none" style="stroke: var(--t-bronze-tex)" stroke-width="0.6" opacity="0.13" />
       <path d="M0 7.5 Q11 9 22 7.5" fill="none" stroke="#ffffff" stroke-width="0.45" opacity="0.16" />
     </pattern>
-      <linearGradient id="crb-c78xfv-stargazer-tb" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#c7d2fe"/><stop offset="46%" stop-color="#6366f1"/><stop offset="100%" stop-color="#1e1b4b"/></linearGradient><linearGradient id="crb-c78xfv-stargazer-br" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#fef9c3"/><stop offset="48%" stop-color="#f59e0b"/><stop offset="100%" stop-color="#78350f"/></linearGradient><linearGradient id="crb-c78xfv-stargazer-leg" x1="15%" y1="10%" x2="85%" y2="92%">
+      <linearGradient id="crb-1kmfij-stargazer-tb" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#c7d2fe"/><stop offset="46%" stop-color="#6366f1"/><stop offset="100%" stop-color="#1e1b4b"/></linearGradient><linearGradient id="crb-1kmfij-stargazer-br" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#fef9c3"/><stop offset="48%" stop-color="#f59e0b"/><stop offset="100%" stop-color="#78350f"/></linearGradient><linearGradient id="crb-1kmfij-stargazer-leg" x1="15%" y1="10%" x2="85%" y2="92%">
     <stop offset="0%" stop-color="#fde68a" />
     <stop offset="52%" stop-color="#d97706" />
     <stop offset="100%" stop-color="#78350f" />
-  </linearGradient><radialGradient id="crb-c78xfv-stargazer-lens" cx="32%" cy="26%" r="72%">
+  </linearGradient><radialGradient id="crb-1kmfij-stargazer-lens" cx="32%" cy="26%" r="72%">
     <stop offset="0%" stop-color="#bae6fd" />
     <stop offset="55%" stop-color="#0284c7" />
     <stop offset="100%" stop-color="#1e3a8a" />
-  </radialGradient><radialGradient id="crb-c78xfv-stargazer-st" cx="32%" cy="26%" r="72%">
+  </radialGradient><radialGradient id="crb-1kmfij-stargazer-st" cx="32%" cy="26%" r="72%">
     <stop offset="0%" stop-color="#fef9c3" />
     <stop offset="55%" stop-color="#facc15" />
     <stop offset="100%" stop-color="#d97706" />
@@ -539,18 +539,18 @@
     </defs>
     <rect x="5" y="9" width="130" height="128" rx="34" fill="#090d16" opacity="0.14" />
     <rect x="4" y="6" width="132" height="130" rx="34" fill="#090d16" opacity="0.16" />
-    <rect x="2" y="2" width="136" height="134" rx="34" fill="url(#crb-c78xfv-stargazer-trbg)" />
+    <rect x="2" y="2" width="136" height="134" rx="34" fill="url(#crb-1kmfij-stargazer-trbg)" />
     
-    <g clip-path="url(#crb-c78xfv-stargazer-clip)">
-      <rect x="0" y="0" width="140" height="140" fill="url(#crb-c78xfv-stargazer-ttex)" />
-      <rect x="0" y="0" width="140" height="140" fill="url(#crb-c78xfv-stargazer-tpatina)" />
-      <rect x="0" y="0" width="140" height="140" fill="url(#crb-c78xfv-stargazer-tforge)" />
+    <g clip-path="url(#crb-1kmfij-stargazer-clip)">
+      <rect x="0" y="0" width="140" height="140" fill="url(#crb-1kmfij-stargazer-ttex)" />
+      <rect x="0" y="0" width="140" height="140" fill="url(#crb-1kmfij-stargazer-tpatina)" />
+      <rect x="0" y="0" width="140" height="140" fill="url(#crb-1kmfij-stargazer-tforge)" />
       <path d="M-4,40 C34,20 74,10 128,4" fill="none" stroke="#ffffff" stroke-width="0.85" opacity="0.28" />
       <path d="M14,136 C56,126 98,112 142,92" fill="none" style="stroke: var(--t-bronze-deep)" stroke-width="1.1" opacity="0.2" />
     </g>
-    <rect x="2" y="2" width="136" height="134" rx="34" fill="url(#crb-c78xfv-stargazer-glow)" />
-    <g clip-path="url(#crb-c78xfv-stargazer-clip)">
-      <ellipse cx="52" cy="18" rx="44" ry="14" fill="url(#crb-c78xfv-stargazer-sheen)" />
+    <rect x="2" y="2" width="136" height="134" rx="34" fill="url(#crb-1kmfij-stargazer-glow)" />
+    <g clip-path="url(#crb-1kmfij-stargazer-clip)">
+      <ellipse cx="52" cy="18" rx="44" ry="14" fill="url(#crb-1kmfij-stargazer-sheen)" />
       <rect x="0" y="0" width="140" height="138" rx="36" fill="none" stroke="#ffffff" stroke-width="14" opacity="0.09" transform="translate(5, 5)" />
       <rect x="0" y="0" width="140" height="138" rx="36" fill="none" stroke="#ffffff" stroke-width="6" opacity="0.18" transform="translate(3, 3)" />
       <rect x="0" y="0" width="140" height="138" rx="36" fill="none" stroke="#ffffff" stroke-width="2.5" opacity="0.34" transform="translate(2, 2)" />
@@ -559,513 +559,74 @@
       <rect x="0" y="0" width="140" height="138" rx="36" fill="none" stroke="#090d16" stroke-width="3" opacity="0.18" transform="translate(-1, -2)" />
     </g>
     <rect x="2.5" y="2.5" width="135" height="133" rx="33.5" fill="none" style="stroke: var(--t-bronze-border)" stroke-width="1.6" opacity="0.72" />
-    <g transform="translate(25, 8) scale(1.12)"><g transform="translate(2.5,4.5)" opacity="0.24"><path d="M31 48L20 67M33 48L44 67M32 48V65" stroke="#090d16" stroke-width="4.4" stroke-linecap="round"/><g transform="translate(32,46) rotate(-38)"><rect x="-22" y="-4" width="12" height="8" rx="2" fill="#090d16"/><path d="M-12-5.4L9-7.4V7.4L-12 5.4Z" fill="#090d16"/><path d="M8.5-7.8L20.5-9.2V9.2L8.5 7.8Z" fill="#090d16"/></g></g><path d="M32 48V65" stroke="#78350f" stroke-width="3.6" stroke-linecap="round"/><path d="M31 48L20 67M33 48L44 67" stroke="url(#crb-c78xfv-stargazer-leg)" stroke-width="4.4" stroke-linecap="round"/><circle cx="32" cy="48" r="4.4" fill="url(#crb-c78xfv-stargazer-leg)"/><g transform="translate(32,46) rotate(-38)"><rect x="-20" y="-3.3" width="9.5" height="6.6" rx="1.6" fill="url(#crb-c78xfv-stargazer-br)"/><rect x="-22.4" y="-4.3" width="4" height="8.6" rx="1.8" fill="#312e81"/><path d="M-12-5.4L9.2-7.3V7.3L-12 5.4Z" fill="url(#crb-c78xfv-stargazer-tb)"/><rect x="-2.8" y="-6.9" width="5.2" height="13.8" rx="1.8" fill="url(#crb-c78xfv-stargazer-br)"/><path d="M8.6-7.7L20.6-9.1V9.1L8.6 7.7Z" fill="url(#crb-c78xfv-stargazer-br)"/><ellipse cx="20.6" cy="0" rx="2.6" ry="8.4" fill="url(#crb-c78xfv-stargazer-lens)" stroke="#fde68a" stroke-width="1"/><path d="M19.8-5.4a5.5 5.5 0 0 1 1.4 3.4" fill="none" stroke="#ffffff" stroke-width="1.5" stroke-linecap="round" opacity="0.82"/><path d="M-9.5-3.6L7.2-5.2M10.4-5.9L18.4-6.9" stroke="#ffffff" stroke-width="1.9" stroke-linecap="round" opacity="0.66"/></g><polygon points="64.5,8.5 67.2,14.4 73.6,15.1 68.8,19.4 70.1,25.7 64.5,22.4 58.9,25.7 60.2,19.4 55.4,15.1 61.8,14.4" transform="translate(1.8,2.8)" fill="#090d16" opacity="0.2"/><polygon points="64.5,8.5 67.2,14.4 73.6,15.1 68.8,19.4 70.1,25.7 64.5,22.4 58.9,25.7 60.2,19.4 55.4,15.1 61.8,14.4" fill="url(#crb-c78xfv-stargazer-st)" stroke="url(#crb-c78xfv-stargazer-st)" stroke-width="2.2" stroke-linejoin="round"/><circle cx="62.8" cy="15.2" r="1.8" fill="#ffffff" opacity="0.65"/><circle cx="48.5" cy="12.5" r="1.7" fill="#fef08a" opacity="0.88"/><circle cx="70.5" cy="31.5" r="1.4" fill="#e0f2fe" opacity="0.78"/></g>
+    <g transform="translate(25, 8) scale(1.12)"><g transform="translate(2.5,4.5)" opacity="0.24"><path d="M31 48L20 67M33 48L44 67M32 48V65" stroke="#090d16" stroke-width="4.4" stroke-linecap="round"/><g transform="translate(32,46) rotate(-38)"><rect x="-22" y="-4" width="12" height="8" rx="2" fill="#090d16"/><path d="M-12-5.4L9-7.4V7.4L-12 5.4Z" fill="#090d16"/><path d="M8.5-7.8L20.5-9.2V9.2L8.5 7.8Z" fill="#090d16"/></g></g><path d="M32 48V65" stroke="#78350f" stroke-width="3.6" stroke-linecap="round"/><path d="M31 48L20 67M33 48L44 67" stroke="url(#crb-1kmfij-stargazer-leg)" stroke-width="4.4" stroke-linecap="round"/><circle cx="32" cy="48" r="4.4" fill="url(#crb-1kmfij-stargazer-leg)"/><g transform="translate(32,46) rotate(-38)"><rect x="-20" y="-3.3" width="9.5" height="6.6" rx="1.6" fill="url(#crb-1kmfij-stargazer-br)"/><rect x="-22.4" y="-4.3" width="4" height="8.6" rx="1.8" fill="#312e81"/><path d="M-12-5.4L9.2-7.3V7.3L-12 5.4Z" fill="url(#crb-1kmfij-stargazer-tb)"/><rect x="-2.8" y="-6.9" width="5.2" height="13.8" rx="1.8" fill="url(#crb-1kmfij-stargazer-br)"/><path d="M8.6-7.7L20.6-9.1V9.1L8.6 7.7Z" fill="url(#crb-1kmfij-stargazer-br)"/><ellipse cx="20.6" cy="0" rx="2.6" ry="8.4" fill="url(#crb-1kmfij-stargazer-lens)" stroke="#fde68a" stroke-width="1"/><path d="M19.8-5.4a5.5 5.5 0 0 1 1.4 3.4" fill="none" stroke="#ffffff" stroke-width="1.5" stroke-linecap="round" opacity="0.82"/><path d="M-9.5-3.6L7.2-5.2M10.4-5.9L18.4-6.9" stroke="#ffffff" stroke-width="1.9" stroke-linecap="round" opacity="0.66"/></g><polygon points="64.5,8.5 67.2,14.4 73.6,15.1 68.8,19.4 70.1,25.7 64.5,22.4 58.9,25.7 60.2,19.4 55.4,15.1 61.8,14.4" transform="translate(1.8,2.8)" fill="#090d16" opacity="0.2"/><polygon points="64.5,8.5 67.2,14.4 73.6,15.1 68.8,19.4 70.1,25.7 64.5,22.4 58.9,25.7 60.2,19.4 55.4,15.1 61.8,14.4" fill="url(#crb-1kmfij-stargazer-st)" stroke="url(#crb-1kmfij-stargazer-st)" stroke-width="2.2" stroke-linejoin="round"/><circle cx="62.8" cy="15.2" r="1.8" fill="#ffffff" opacity="0.65"/><circle cx="48.5" cy="12.5" r="1.7" fill="#fef08a" opacity="0.88"/><circle cx="70.5" cy="31.5" r="1.4" fill="#e0f2fe" opacity="0.78"/></g>
     <text x="70" y="120" text-anchor="middle" class="clay-title" style="fill: var(--t-bronze-text)">Stargazer</text>
       <text x="70" y="158" text-anchor="middle" class="badge-stat">587 starred</text>
     </g>
-    <g transform="translate(780, 0)" role="img" aria-labelledby="title-githubVeteran desc-githubVeteran">
-      <title id="title-githubVeteran">GitHub Veteran</title>
-      <desc id="desc-githubVeteran">5+ years on GitHub</desc>
-      
-    <defs>
-      <radialGradient id="crb-c78xfv-githubVeteran-tile" cx="30%" cy="22%" r="85%">
-        <stop offset="0%" style="stop-color: var(--badge-surface)" />
-        <stop offset="58%" style="stop-color: var(--badge-bg)" />
-        <stop offset="100%" style="stop-color: var(--badge-locked-bg)" />
-      </radialGradient>
-      <radialGradient id="crb-c78xfv-githubVeteran-glow" cx="34%" cy="28%" r="74%">
-        <stop offset="0%" stop-color="#fcd34d" stop-opacity="0.18" />
-        <stop offset="65%" stop-color="#d97706" stop-opacity="0.06" />
-        <stop offset="100%" stop-color="#78350f" stop-opacity="0" />
-      </radialGradient>
-      <linearGradient id="crb-c78xfv-githubVeteran-sheen" x1="0%" y1="0%" x2="0%" y2="100%">
-        <stop offset="0%" stop-color="#ffffff" stop-opacity="0.34" />
-        <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
-      </linearGradient>
-      <clipPath id="crb-c78xfv-githubVeteran-clip">
-        <rect x="2" y="2" width="136" height="134" rx="34" />
-      </clipPath>
-      
-    <linearGradient id="crb-c78xfv-githubVeteran-tbg" x1="8%" y1="4%" x2="92%" y2="96%">
-      <stop offset="0%" style="stop-color: var(--t-bronze-hi)" />
-      <stop offset="50%" style="stop-color: var(--t-bronze-mid)" />
-      <stop offset="100%" style="stop-color: var(--t-bronze-lo)" />
-    </linearGradient>
-    <radialGradient id="crb-c78xfv-githubVeteran-trbg" cx="24%" cy="16%" r="90%">
-      <stop offset="0%" style="stop-color: var(--t-bronze-hi)" />
-      <stop offset="52%" style="stop-color: var(--t-bronze-mid)" />
-      <stop offset="100%" style="stop-color: var(--t-bronze-lo)" />
-    </radialGradient>
-    <linearGradient id="crb-c78xfv-githubVeteran-tsheen" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.3" />
-      <stop offset="36%" stop-color="#ffffff" stop-opacity="0.04" />
-      <stop offset="64%" style="stop-color: var(--t-bronze-sheen-b)" stop-opacity="0.1" />
-      <stop offset="100%" style="stop-color: var(--t-bronze-deep)" stop-opacity="0.18" />
-    </linearGradient>
-    <linearGradient id="crb-c78xfv-githubVeteran-tforge" x1="0%" y1="12%" x2="100%" y2="88%">
-      <stop offset="0%" style="stop-color: var(--t-bronze-sheen-a)" stop-opacity="0.28" />
-      <stop offset="34%" style="stop-color: var(--t-bronze-sheen-b)" stop-opacity="0.08" />
-      <stop offset="52%" style="stop-color: var(--t-bronze-deep)" stop-opacity="0.12" />
-      <stop offset="76%" style="stop-color: var(--t-bronze-sheen-a)" stop-opacity="0.18" />
-      <stop offset="100%" style="stop-color: var(--t-bronze-deep)" stop-opacity="0.22" />
-    </linearGradient>
-    <radialGradient id="crb-c78xfv-githubVeteran-tpatina" cx="22%" cy="18%" r="76%">
-      <stop offset="0%" style="stop-color: var(--t-bronze-sheen-a)" stop-opacity="0.3" />
-      <stop offset="56%" style="stop-color: var(--t-bronze-sheen-b)" stop-opacity="0.06" />
-      <stop offset="100%" style="stop-color: var(--t-bronze-deep)" stop-opacity="0.18" />
-    </radialGradient>
-    <pattern id="crb-c78xfv-githubVeteran-ttex" width="22" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(-8)">
-      <path d="M0 3 Q11 1.5 22 3" fill="none" style="stroke: var(--t-bronze-tex)" stroke-width="0.6" opacity="0.13" />
-      <path d="M0 7.5 Q11 9 22 7.5" fill="none" stroke="#ffffff" stroke-width="0.45" opacity="0.16" />
-    </pattern>
-      <linearGradient id="crb-c78xfv-githubVeteran-rib" x1="15%" y1="10%" x2="85%" y2="92%">
-    <stop offset="0%" stop-color="#fca5a5" />
-    <stop offset="52%" stop-color="#e11d48" />
-    <stop offset="100%" stop-color="#881337" />
-  </linearGradient><radialGradient id="crb-c78xfv-githubVeteran-med" cx="32%" cy="26%" r="72%">
-    <stop offset="0%" stop-color="#fef08a" />
-    <stop offset="55%" stop-color="#f59e0b" />
-    <stop offset="100%" stop-color="#92400e" />
-  </radialGradient><radialGradient id="crb-c78xfv-githubVeteran-in" cx="32%" cy="26%" r="72%">
-    <stop offset="0%" stop-color="#fde68a" />
-    <stop offset="55%" stop-color="#d97706" />
-    <stop offset="100%" stop-color="#78350f" />
-  </radialGradient>
-    </defs>
-    <rect x="5" y="9" width="130" height="128" rx="34" fill="#090d16" opacity="0.14" />
-    <rect x="4" y="6" width="132" height="130" rx="34" fill="#090d16" opacity="0.16" />
-    <rect x="2" y="2" width="136" height="134" rx="34" fill="url(#crb-c78xfv-githubVeteran-trbg)" />
-    
-    <g clip-path="url(#crb-c78xfv-githubVeteran-clip)">
-      <rect x="0" y="0" width="140" height="140" fill="url(#crb-c78xfv-githubVeteran-ttex)" />
-      <rect x="0" y="0" width="140" height="140" fill="url(#crb-c78xfv-githubVeteran-tpatina)" />
-      <rect x="0" y="0" width="140" height="140" fill="url(#crb-c78xfv-githubVeteran-tforge)" />
-      <path d="M-4,40 C34,20 74,10 128,4" fill="none" stroke="#ffffff" stroke-width="0.85" opacity="0.28" />
-      <path d="M14,136 C56,126 98,112 142,92" fill="none" style="stroke: var(--t-bronze-deep)" stroke-width="1.1" opacity="0.2" />
-    </g>
-    <rect x="2" y="2" width="136" height="134" rx="34" fill="url(#crb-c78xfv-githubVeteran-glow)" />
-    <g clip-path="url(#crb-c78xfv-githubVeteran-clip)">
-      <ellipse cx="52" cy="18" rx="44" ry="14" fill="url(#crb-c78xfv-githubVeteran-sheen)" />
-      <rect x="0" y="0" width="140" height="138" rx="36" fill="none" stroke="#ffffff" stroke-width="14" opacity="0.09" transform="translate(5, 5)" />
-      <rect x="0" y="0" width="140" height="138" rx="36" fill="none" stroke="#ffffff" stroke-width="6" opacity="0.18" transform="translate(3, 3)" />
-      <rect x="0" y="0" width="140" height="138" rx="36" fill="none" stroke="#ffffff" stroke-width="2.5" opacity="0.34" transform="translate(2, 2)" />
-      <rect x="0" y="0" width="140" height="138" rx="36" fill="none" stroke="#090d16" stroke-width="16" opacity="0.07" transform="translate(-5, -6)" />
-      <rect x="0" y="0" width="140" height="138" rx="36" fill="none" stroke="#090d16" stroke-width="8" opacity="0.12" transform="translate(-3, -4)" />
-      <rect x="0" y="0" width="140" height="138" rx="36" fill="none" stroke="#090d16" stroke-width="3" opacity="0.18" transform="translate(-1, -2)" />
-    </g>
-    <rect x="2.5" y="2.5" width="135" height="133" rx="33.5" fill="none" style="stroke: var(--t-bronze-border)" stroke-width="1.6" opacity="0.72" />
-    <g transform="translate(25, 8) scale(1.12)"><path d="M26 44l-6 23 11-5 7 7 6-23ZM54 44l6 23-11-5-7 7-6-23Z" transform="translate(2,4)" fill="#090d16" opacity="0.24"/><path d="M26 44l-6 23 11-5 7 7 6-23Z" fill="url(#crb-c78xfv-githubVeteran-rib)"/><path d="M54 44l6 23-11-5-7 7-6-23Z" fill="url(#crb-c78xfv-githubVeteran-rib)"/><circle cx="40" cy="33" r="22" transform="translate(3,5)" fill="#090d16" opacity="0.28"/><circle cx="40" cy="33" r="22" fill="url(#crb-c78xfv-githubVeteran-med)"/><circle cx="40" cy="33" r="16" fill="url(#crb-c78xfv-githubVeteran-in)"/><polygon points="40,21 43.2,28.2 51,29 45.2,34.2 46.8,42 40,38 33.2,42 34.8,34.2 29,29 36.8,28.2" fill="#fffbeb"/><path d="M25 22c4-5 11-8 18-7" fill="none" stroke="#ffffff" stroke-width="2.6" stroke-linecap="round" opacity="0.58"/></g>
-    <text x="70" y="120" text-anchor="middle" class="clay-title" style="fill: var(--t-bronze-text)">GitHub Veteran</text>
-      <text x="70" y="158" text-anchor="middle" class="badge-stat">8y on GitHub</text>
-    </g>
-    <g transform="translate(0, 180)" role="img" aria-labelledby="title-activeFleet desc-activeFleet">
-      <title id="title-activeFleet">Active Fleet</title>
-      <desc id="desc-activeFleet">6+ active repos pushed in the last 60 days</desc>
-      
-    <defs>
-      <radialGradient id="crb-c78xfv-activeFleet-tile" cx="30%" cy="22%" r="85%">
-        <stop offset="0%" style="stop-color: var(--badge-surface)" />
-        <stop offset="58%" style="stop-color: var(--badge-bg)" />
-        <stop offset="100%" style="stop-color: var(--badge-locked-bg)" />
-      </radialGradient>
-      <radialGradient id="crb-c78xfv-activeFleet-glow" cx="34%" cy="28%" r="74%">
-        <stop offset="0%" stop-color="#7dd3fc" stop-opacity="0.18" />
-        <stop offset="65%" stop-color="#0284c7" stop-opacity="0.06" />
-        <stop offset="100%" stop-color="#1e3a8a" stop-opacity="0" />
-      </radialGradient>
-      <linearGradient id="crb-c78xfv-activeFleet-sheen" x1="0%" y1="0%" x2="0%" y2="100%">
-        <stop offset="0%" stop-color="#ffffff" stop-opacity="0.34" />
-        <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
-      </linearGradient>
-      <clipPath id="crb-c78xfv-activeFleet-clip">
-        <rect x="2" y="2" width="136" height="134" rx="34" />
-      </clipPath>
-      
-    <linearGradient id="crb-c78xfv-activeFleet-tbg" x1="8%" y1="4%" x2="92%" y2="96%">
-      <stop offset="0%" style="stop-color: var(--t-bronze-hi)" />
-      <stop offset="50%" style="stop-color: var(--t-bronze-mid)" />
-      <stop offset="100%" style="stop-color: var(--t-bronze-lo)" />
-    </linearGradient>
-    <radialGradient id="crb-c78xfv-activeFleet-trbg" cx="24%" cy="16%" r="90%">
-      <stop offset="0%" style="stop-color: var(--t-bronze-hi)" />
-      <stop offset="52%" style="stop-color: var(--t-bronze-mid)" />
-      <stop offset="100%" style="stop-color: var(--t-bronze-lo)" />
-    </radialGradient>
-    <linearGradient id="crb-c78xfv-activeFleet-tsheen" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.3" />
-      <stop offset="36%" stop-color="#ffffff" stop-opacity="0.04" />
-      <stop offset="64%" style="stop-color: var(--t-bronze-sheen-b)" stop-opacity="0.1" />
-      <stop offset="100%" style="stop-color: var(--t-bronze-deep)" stop-opacity="0.18" />
-    </linearGradient>
-    <linearGradient id="crb-c78xfv-activeFleet-tforge" x1="0%" y1="12%" x2="100%" y2="88%">
-      <stop offset="0%" style="stop-color: var(--t-bronze-sheen-a)" stop-opacity="0.28" />
-      <stop offset="34%" style="stop-color: var(--t-bronze-sheen-b)" stop-opacity="0.08" />
-      <stop offset="52%" style="stop-color: var(--t-bronze-deep)" stop-opacity="0.12" />
-      <stop offset="76%" style="stop-color: var(--t-bronze-sheen-a)" stop-opacity="0.18" />
-      <stop offset="100%" style="stop-color: var(--t-bronze-deep)" stop-opacity="0.22" />
-    </linearGradient>
-    <radialGradient id="crb-c78xfv-activeFleet-tpatina" cx="22%" cy="18%" r="76%">
-      <stop offset="0%" style="stop-color: var(--t-bronze-sheen-a)" stop-opacity="0.3" />
-      <stop offset="56%" style="stop-color: var(--t-bronze-sheen-b)" stop-opacity="0.06" />
-      <stop offset="100%" style="stop-color: var(--t-bronze-deep)" stop-opacity="0.18" />
-    </radialGradient>
-    <pattern id="crb-c78xfv-activeFleet-ttex" width="22" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(-8)">
-      <path d="M0 3 Q11 1.5 22 3" fill="none" style="stroke: var(--t-bronze-tex)" stroke-width="0.6" opacity="0.13" />
-      <path d="M0 7.5 Q11 9 22 7.5" fill="none" stroke="#ffffff" stroke-width="0.45" opacity="0.16" />
-    </pattern>
-      <linearGradient id="crb-c78xfv-activeFleet-p1" x1="15%" y1="10%" x2="85%" y2="92%">
-    <stop offset="0%" stop-color="#bae6fd" />
-    <stop offset="52%" stop-color="#0ea5e9" />
-    <stop offset="100%" stop-color="#1d4ed8" />
-  </linearGradient><linearGradient id="crb-c78xfv-activeFleet-p2" x1="15%" y1="10%" x2="85%" y2="92%">
-    <stop offset="0%" stop-color="#fde68a" />
-    <stop offset="52%" stop-color="#fb923c" />
-    <stop offset="100%" stop-color="#c2410c" />
-  </linearGradient>
-    </defs>
-    <rect x="5" y="9" width="130" height="128" rx="34" fill="#090d16" opacity="0.14" />
-    <rect x="4" y="6" width="132" height="130" rx="34" fill="#090d16" opacity="0.16" />
-    <rect x="2" y="2" width="136" height="134" rx="34" fill="url(#crb-c78xfv-activeFleet-trbg)" />
-    
-    <g clip-path="url(#crb-c78xfv-activeFleet-clip)">
-      <rect x="0" y="0" width="140" height="140" fill="url(#crb-c78xfv-activeFleet-ttex)" />
-      <rect x="0" y="0" width="140" height="140" fill="url(#crb-c78xfv-activeFleet-tpatina)" />
-      <rect x="0" y="0" width="140" height="140" fill="url(#crb-c78xfv-activeFleet-tforge)" />
-      <path d="M-4,40 C34,20 74,10 128,4" fill="none" stroke="#ffffff" stroke-width="0.85" opacity="0.28" />
-      <path d="M14,136 C56,126 98,112 142,92" fill="none" style="stroke: var(--t-bronze-deep)" stroke-width="1.1" opacity="0.2" />
-    </g>
-    <rect x="2" y="2" width="136" height="134" rx="34" fill="url(#crb-c78xfv-activeFleet-glow)" />
-    <g clip-path="url(#crb-c78xfv-activeFleet-clip)">
-      <ellipse cx="52" cy="18" rx="44" ry="14" fill="url(#crb-c78xfv-activeFleet-sheen)" />
-      <rect x="0" y="0" width="140" height="138" rx="36" fill="none" stroke="#ffffff" stroke-width="14" opacity="0.09" transform="translate(5, 5)" />
-      <rect x="0" y="0" width="140" height="138" rx="36" fill="none" stroke="#ffffff" stroke-width="6" opacity="0.18" transform="translate(3, 3)" />
-      <rect x="0" y="0" width="140" height="138" rx="36" fill="none" stroke="#ffffff" stroke-width="2.5" opacity="0.34" transform="translate(2, 2)" />
-      <rect x="0" y="0" width="140" height="138" rx="36" fill="none" stroke="#090d16" stroke-width="16" opacity="0.07" transform="translate(-5, -6)" />
-      <rect x="0" y="0" width="140" height="138" rx="36" fill="none" stroke="#090d16" stroke-width="8" opacity="0.12" transform="translate(-3, -4)" />
-      <rect x="0" y="0" width="140" height="138" rx="36" fill="none" stroke="#090d16" stroke-width="3" opacity="0.18" transform="translate(-1, -2)" />
-    </g>
-    <rect x="2.5" y="2.5" width="135" height="133" rx="33.5" fill="none" style="stroke: var(--t-bronze-border)" stroke-width="1.6" opacity="0.72" />
-    <g transform="translate(25, 8) scale(1.12)"><polygon points="14,44 66,18 48,62 36,48" transform="translate(3,5)" fill="#090d16" opacity="0.28"/><polygon points="14,44 66,18 48,62 36,48" fill="url(#crb-c78xfv-activeFleet-p1)" stroke="url(#crb-c78xfv-activeFleet-p1)" stroke-width="3" stroke-linejoin="round"/><polygon points="36,48 66,18 44,53" fill="#1e3a8a" opacity="0.32"/><polygon points="16,24 38,16 30,30" fill="url(#crb-c78xfv-activeFleet-p2)" stroke="url(#crb-c78xfv-activeFleet-p2)" stroke-width="2" stroke-linejoin="round"/><path d="M24 41l28-14" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round" opacity="0.72"/></g>
-    <text x="70" y="120" text-anchor="middle" class="clay-title" style="fill: var(--t-bronze-text)">Active Fleet</text>
-      <text x="70" y="158" text-anchor="middle" class="badge-stat">14 active repos</text>
-    </g>
-    <g transform="translate(156, 180)" role="img" aria-labelledby="title-liveShipper desc-liveShipper">
-      <title id="title-liveShipper">Live Shipper</title>
-      <desc id="desc-liveShipper">5+ active repos with a live website</desc>
-      
-    <defs>
-      <radialGradient id="crb-c78xfv-liveShipper-tile" cx="30%" cy="22%" r="85%">
-        <stop offset="0%" style="stop-color: var(--badge-surface)" />
-        <stop offset="58%" style="stop-color: var(--badge-bg)" />
-        <stop offset="100%" style="stop-color: var(--badge-locked-bg)" />
-      </radialGradient>
-      <radialGradient id="crb-c78xfv-liveShipper-glow" cx="34%" cy="28%" r="74%">
-        <stop offset="0%" stop-color="#6ee7b7" stop-opacity="0.18" />
-        <stop offset="65%" stop-color="#10b981" stop-opacity="0.06" />
-        <stop offset="100%" stop-color="#047857" stop-opacity="0" />
-      </radialGradient>
-      <linearGradient id="crb-c78xfv-liveShipper-sheen" x1="0%" y1="0%" x2="0%" y2="100%">
-        <stop offset="0%" stop-color="#ffffff" stop-opacity="0.34" />
-        <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
-      </linearGradient>
-      <clipPath id="crb-c78xfv-liveShipper-clip">
-        <rect x="2" y="2" width="136" height="134" rx="34" />
-      </clipPath>
-      
-    <linearGradient id="crb-c78xfv-liveShipper-tbg" x1="8%" y1="4%" x2="92%" y2="96%">
-      <stop offset="0%" style="stop-color: var(--t-bronze-hi)" />
-      <stop offset="50%" style="stop-color: var(--t-bronze-mid)" />
-      <stop offset="100%" style="stop-color: var(--t-bronze-lo)" />
-    </linearGradient>
-    <radialGradient id="crb-c78xfv-liveShipper-trbg" cx="24%" cy="16%" r="90%">
-      <stop offset="0%" style="stop-color: var(--t-bronze-hi)" />
-      <stop offset="52%" style="stop-color: var(--t-bronze-mid)" />
-      <stop offset="100%" style="stop-color: var(--t-bronze-lo)" />
-    </radialGradient>
-    <linearGradient id="crb-c78xfv-liveShipper-tsheen" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.3" />
-      <stop offset="36%" stop-color="#ffffff" stop-opacity="0.04" />
-      <stop offset="64%" style="stop-color: var(--t-bronze-sheen-b)" stop-opacity="0.1" />
-      <stop offset="100%" style="stop-color: var(--t-bronze-deep)" stop-opacity="0.18" />
-    </linearGradient>
-    <linearGradient id="crb-c78xfv-liveShipper-tforge" x1="0%" y1="12%" x2="100%" y2="88%">
-      <stop offset="0%" style="stop-color: var(--t-bronze-sheen-a)" stop-opacity="0.28" />
-      <stop offset="34%" style="stop-color: var(--t-bronze-sheen-b)" stop-opacity="0.08" />
-      <stop offset="52%" style="stop-color: var(--t-bronze-deep)" stop-opacity="0.12" />
-      <stop offset="76%" style="stop-color: var(--t-bronze-sheen-a)" stop-opacity="0.18" />
-      <stop offset="100%" style="stop-color: var(--t-bronze-deep)" stop-opacity="0.22" />
-    </linearGradient>
-    <radialGradient id="crb-c78xfv-liveShipper-tpatina" cx="22%" cy="18%" r="76%">
-      <stop offset="0%" style="stop-color: var(--t-bronze-sheen-a)" stop-opacity="0.3" />
-      <stop offset="56%" style="stop-color: var(--t-bronze-sheen-b)" stop-opacity="0.06" />
-      <stop offset="100%" style="stop-color: var(--t-bronze-deep)" stop-opacity="0.18" />
-    </radialGradient>
-    <pattern id="crb-c78xfv-liveShipper-ttex" width="22" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(-8)">
-      <path d="M0 3 Q11 1.5 22 3" fill="none" style="stroke: var(--t-bronze-tex)" stroke-width="0.6" opacity="0.13" />
-      <path d="M0 7.5 Q11 9 22 7.5" fill="none" stroke="#ffffff" stroke-width="0.45" opacity="0.16" />
-    </pattern>
-      <linearGradient id="crb-c78xfv-liveShipper-win" x1="15%" y1="10%" x2="85%" y2="92%">
-    <stop offset="0%" stop-color="#ffffff" />
-    <stop offset="52%" stop-color="#e2e8f0" />
-    <stop offset="100%" stop-color="#94a3b8" />
-  </linearGradient><linearGradient id="crb-c78xfv-liveShipper-bar" x1="15%" y1="10%" x2="85%" y2="92%">
-    <stop offset="0%" stop-color="#34d399" />
-    <stop offset="52%" stop-color="#059669" />
-    <stop offset="100%" stop-color="#065f46" />
-  </linearGradient><radialGradient id="crb-c78xfv-liveShipper-dot" cx="32%" cy="26%" r="72%">
-    <stop offset="0%" stop-color="#bef264" />
-    <stop offset="55%" stop-color="#22c55e" />
-    <stop offset="100%" stop-color="#15803d" />
-  </radialGradient>
-    </defs>
-    <rect x="5" y="9" width="130" height="128" rx="34" fill="#090d16" opacity="0.14" />
-    <rect x="4" y="6" width="132" height="130" rx="34" fill="#090d16" opacity="0.16" />
-    <rect x="2" y="2" width="136" height="134" rx="34" fill="url(#crb-c78xfv-liveShipper-trbg)" />
-    
-    <g clip-path="url(#crb-c78xfv-liveShipper-clip)">
-      <rect x="0" y="0" width="140" height="140" fill="url(#crb-c78xfv-liveShipper-ttex)" />
-      <rect x="0" y="0" width="140" height="140" fill="url(#crb-c78xfv-liveShipper-tpatina)" />
-      <rect x="0" y="0" width="140" height="140" fill="url(#crb-c78xfv-liveShipper-tforge)" />
-      <path d="M-4,40 C34,20 74,10 128,4" fill="none" stroke="#ffffff" stroke-width="0.85" opacity="0.28" />
-      <path d="M14,136 C56,126 98,112 142,92" fill="none" style="stroke: var(--t-bronze-deep)" stroke-width="1.1" opacity="0.2" />
-    </g>
-    <rect x="2" y="2" width="136" height="134" rx="34" fill="url(#crb-c78xfv-liveShipper-glow)" />
-    <g clip-path="url(#crb-c78xfv-liveShipper-clip)">
-      <ellipse cx="52" cy="18" rx="44" ry="14" fill="url(#crb-c78xfv-liveShipper-sheen)" />
-      <rect x="0" y="0" width="140" height="138" rx="36" fill="none" stroke="#ffffff" stroke-width="14" opacity="0.09" transform="translate(5, 5)" />
-      <rect x="0" y="0" width="140" height="138" rx="36" fill="none" stroke="#ffffff" stroke-width="6" opacity="0.18" transform="translate(3, 3)" />
-      <rect x="0" y="0" width="140" height="138" rx="36" fill="none" stroke="#ffffff" stroke-width="2.5" opacity="0.34" transform="translate(2, 2)" />
-      <rect x="0" y="0" width="140" height="138" rx="36" fill="none" stroke="#090d16" stroke-width="16" opacity="0.07" transform="translate(-5, -6)" />
-      <rect x="0" y="0" width="140" height="138" rx="36" fill="none" stroke="#090d16" stroke-width="8" opacity="0.12" transform="translate(-3, -4)" />
-      <rect x="0" y="0" width="140" height="138" rx="36" fill="none" stroke="#090d16" stroke-width="3" opacity="0.18" transform="translate(-1, -2)" />
-    </g>
-    <rect x="2.5" y="2.5" width="135" height="133" rx="33.5" fill="none" style="stroke: var(--t-bronze-border)" stroke-width="1.6" opacity="0.72" />
-    <g transform="translate(25, 8) scale(1.12)"><rect x="12" y="18" width="56" height="44" rx="10" transform="translate(3,5)" fill="#090d16" opacity="0.26"/><rect x="12" y="18" width="56" height="44" rx="10" fill="url(#crb-c78xfv-liveShipper-win)"/><path d="M12 28a10 10 0 0 1 10-10h36a10 10 0 0 1 10 10v4H12Z" fill="url(#crb-c78xfv-liveShipper-bar)"/><circle cx="21" cy="25" r="2.6" fill="#fef08a"/><circle cx="29" cy="25" r="2.6" fill="#ffffff" opacity="0.8"/><circle cx="34" cy="46" r="8" fill="url(#crb-c78xfv-liveShipper-dot)"/><path d="M47 41h13M47 48h10" stroke="#0f766e" stroke-width="4" stroke-linecap="round"/><path d="M28 41c2-3 5-4 8-3" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" opacity="0.75"/></g>
-    <text x="70" y="120" text-anchor="middle" class="clay-title" style="fill: var(--t-bronze-text)">Live Shipper</text>
-      <text x="70" y="158" text-anchor="middle" class="badge-stat">14 live sites</text>
-    </g>
-    <g transform="translate(312, 180)" role="img" aria-labelledby="title-prolificBuilder desc-prolificBuilder">
-      <title id="title-prolificBuilder">Prolific Builder</title>
-      <desc id="desc-prolificBuilder">25+ original public repositories</desc>
-      
-    <defs>
-      <radialGradient id="crb-c78xfv-prolificBuilder-tile" cx="30%" cy="22%" r="85%">
-        <stop offset="0%" style="stop-color: var(--badge-surface)" />
-        <stop offset="58%" style="stop-color: var(--badge-bg)" />
-        <stop offset="100%" style="stop-color: var(--badge-locked-bg)" />
-      </radialGradient>
-      <radialGradient id="crb-c78xfv-prolificBuilder-glow" cx="34%" cy="28%" r="74%">
-        <stop offset="0%" stop-color="#5eead4" stop-opacity="0.18" />
-        <stop offset="65%" stop-color="#14b8a6" stop-opacity="0.06" />
-        <stop offset="100%" stop-color="#0f766e" stop-opacity="0" />
-      </radialGradient>
-      <linearGradient id="crb-c78xfv-prolificBuilder-sheen" x1="0%" y1="0%" x2="0%" y2="100%">
-        <stop offset="0%" stop-color="#ffffff" stop-opacity="0.34" />
-        <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
-      </linearGradient>
-      <clipPath id="crb-c78xfv-prolificBuilder-clip">
-        <rect x="2" y="2" width="136" height="134" rx="34" />
-      </clipPath>
-      
-    <linearGradient id="crb-c78xfv-prolificBuilder-tbg" x1="8%" y1="4%" x2="92%" y2="96%">
-      <stop offset="0%" style="stop-color: var(--t-bronze-hi)" />
-      <stop offset="50%" style="stop-color: var(--t-bronze-mid)" />
-      <stop offset="100%" style="stop-color: var(--t-bronze-lo)" />
-    </linearGradient>
-    <radialGradient id="crb-c78xfv-prolificBuilder-trbg" cx="24%" cy="16%" r="90%">
-      <stop offset="0%" style="stop-color: var(--t-bronze-hi)" />
-      <stop offset="52%" style="stop-color: var(--t-bronze-mid)" />
-      <stop offset="100%" style="stop-color: var(--t-bronze-lo)" />
-    </radialGradient>
-    <linearGradient id="crb-c78xfv-prolificBuilder-tsheen" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.3" />
-      <stop offset="36%" stop-color="#ffffff" stop-opacity="0.04" />
-      <stop offset="64%" style="stop-color: var(--t-bronze-sheen-b)" stop-opacity="0.1" />
-      <stop offset="100%" style="stop-color: var(--t-bronze-deep)" stop-opacity="0.18" />
-    </linearGradient>
-    <linearGradient id="crb-c78xfv-prolificBuilder-tforge" x1="0%" y1="12%" x2="100%" y2="88%">
-      <stop offset="0%" style="stop-color: var(--t-bronze-sheen-a)" stop-opacity="0.28" />
-      <stop offset="34%" style="stop-color: var(--t-bronze-sheen-b)" stop-opacity="0.08" />
-      <stop offset="52%" style="stop-color: var(--t-bronze-deep)" stop-opacity="0.12" />
-      <stop offset="76%" style="stop-color: var(--t-bronze-sheen-a)" stop-opacity="0.18" />
-      <stop offset="100%" style="stop-color: var(--t-bronze-deep)" stop-opacity="0.22" />
-    </linearGradient>
-    <radialGradient id="crb-c78xfv-prolificBuilder-tpatina" cx="22%" cy="18%" r="76%">
-      <stop offset="0%" style="stop-color: var(--t-bronze-sheen-a)" stop-opacity="0.3" />
-      <stop offset="56%" style="stop-color: var(--t-bronze-sheen-b)" stop-opacity="0.06" />
-      <stop offset="100%" style="stop-color: var(--t-bronze-deep)" stop-opacity="0.18" />
-    </radialGradient>
-    <pattern id="crb-c78xfv-prolificBuilder-ttex" width="22" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(-8)">
-      <path d="M0 3 Q11 1.5 22 3" fill="none" style="stroke: var(--t-bronze-tex)" stroke-width="0.6" opacity="0.13" />
-      <path d="M0 7.5 Q11 9 22 7.5" fill="none" stroke="#ffffff" stroke-width="0.45" opacity="0.16" />
-    </pattern>
-      <linearGradient id="crb-c78xfv-prolificBuilder-b1" x1="15%" y1="10%" x2="85%" y2="92%">
-    <stop offset="0%" stop-color="#fde68a" />
-    <stop offset="52%" stop-color="#f59e0b" />
-    <stop offset="100%" stop-color="#b45309" />
-  </linearGradient><linearGradient id="crb-c78xfv-prolificBuilder-b2" x1="15%" y1="10%" x2="85%" y2="92%">
-    <stop offset="0%" stop-color="#93c5fd" />
-    <stop offset="52%" stop-color="#3b82f6" />
-    <stop offset="100%" stop-color="#1d4ed8" />
-  </linearGradient><linearGradient id="crb-c78xfv-prolificBuilder-b3" x1="15%" y1="10%" x2="85%" y2="92%">
-    <stop offset="0%" stop-color="#6ee7b7" />
-    <stop offset="52%" stop-color="#10b981" />
-    <stop offset="100%" stop-color="#047857" />
-  </linearGradient>
-    </defs>
-    <rect x="5" y="9" width="130" height="128" rx="34" fill="#090d16" opacity="0.14" />
-    <rect x="4" y="6" width="132" height="130" rx="34" fill="#090d16" opacity="0.16" />
-    <rect x="2" y="2" width="136" height="134" rx="34" fill="url(#crb-c78xfv-prolificBuilder-trbg)" />
-    
-    <g clip-path="url(#crb-c78xfv-prolificBuilder-clip)">
-      <rect x="0" y="0" width="140" height="140" fill="url(#crb-c78xfv-prolificBuilder-ttex)" />
-      <rect x="0" y="0" width="140" height="140" fill="url(#crb-c78xfv-prolificBuilder-tpatina)" />
-      <rect x="0" y="0" width="140" height="140" fill="url(#crb-c78xfv-prolificBuilder-tforge)" />
-      <path d="M-4,40 C34,20 74,10 128,4" fill="none" stroke="#ffffff" stroke-width="0.85" opacity="0.28" />
-      <path d="M14,136 C56,126 98,112 142,92" fill="none" style="stroke: var(--t-bronze-deep)" stroke-width="1.1" opacity="0.2" />
-    </g>
-    <rect x="2" y="2" width="136" height="134" rx="34" fill="url(#crb-c78xfv-prolificBuilder-glow)" />
-    <g clip-path="url(#crb-c78xfv-prolificBuilder-clip)">
-      <ellipse cx="52" cy="18" rx="44" ry="14" fill="url(#crb-c78xfv-prolificBuilder-sheen)" />
-      <rect x="0" y="0" width="140" height="138" rx="36" fill="none" stroke="#ffffff" stroke-width="14" opacity="0.09" transform="translate(5, 5)" />
-      <rect x="0" y="0" width="140" height="138" rx="36" fill="none" stroke="#ffffff" stroke-width="6" opacity="0.18" transform="translate(3, 3)" />
-      <rect x="0" y="0" width="140" height="138" rx="36" fill="none" stroke="#ffffff" stroke-width="2.5" opacity="0.34" transform="translate(2, 2)" />
-      <rect x="0" y="0" width="140" height="138" rx="36" fill="none" stroke="#090d16" stroke-width="16" opacity="0.07" transform="translate(-5, -6)" />
-      <rect x="0" y="0" width="140" height="138" rx="36" fill="none" stroke="#090d16" stroke-width="8" opacity="0.12" transform="translate(-3, -4)" />
-      <rect x="0" y="0" width="140" height="138" rx="36" fill="none" stroke="#090d16" stroke-width="3" opacity="0.18" transform="translate(-1, -2)" />
-    </g>
-    <rect x="2.5" y="2.5" width="135" height="133" rx="33.5" fill="none" style="stroke: var(--t-bronze-border)" stroke-width="1.6" opacity="0.72" />
-    <g transform="translate(25, 8) scale(1.12)"><g transform="translate(3,5)" fill="#090d16" opacity="0.26"><rect x="13" y="42" width="25" height="22" rx="6"/><rect x="42" y="42" width="25" height="22" rx="6"/><rect x="27.5" y="16" width="25" height="22" rx="6"/></g><rect x="13" y="42" width="25" height="22" rx="6" fill="url(#crb-c78xfv-prolificBuilder-b1)"/><rect x="42" y="42" width="25" height="22" rx="6" fill="url(#crb-c78xfv-prolificBuilder-b2)"/><rect x="27.5" y="16" width="25" height="22" rx="6" fill="url(#crb-c78xfv-prolificBuilder-b3)"/><rect x="32.5" y="12" width="6" height="5" rx="2" fill="#6ee7b7"/><rect x="41.5" y="12" width="6" height="5" rx="2" fill="#6ee7b7"/><path d="M32 21h14M18 47h13M47 47h13" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round" opacity="0.6"/></g>
-    <text x="70" y="120" text-anchor="middle" class="clay-title" style="fill: var(--t-bronze-text)">Prolific Builder</text>
-      <text x="70" y="158" text-anchor="middle" class="badge-stat">51 public repos</text>
-    </g>
-    <g transform="translate(468, 180)" role="img" aria-labelledby="title-hawkEye desc-hawkEye">
-      <title id="title-hawkEye">Hawk Eye</title>
-      <desc id="desc-hawkEye">50+ PR Reviews</desc>
-      
-    <defs>
-      <radialGradient id="crb-c78xfv-hawkEye-tile" cx="30%" cy="22%" r="85%">
-        <stop offset="0%" style="stop-color: var(--badge-surface)" />
-        <stop offset="58%" style="stop-color: var(--badge-bg)" />
-        <stop offset="100%" style="stop-color: var(--badge-locked-bg)" />
-      </radialGradient>
-      <radialGradient id="crb-c78xfv-hawkEye-glow" cx="34%" cy="28%" r="74%">
-        <stop offset="0%" stop-color="#5eead4" stop-opacity="0.18" />
-        <stop offset="65%" stop-color="#14b8a6" stop-opacity="0.06" />
-        <stop offset="100%" stop-color="#0f766e" stop-opacity="0" />
-      </radialGradient>
-      <linearGradient id="crb-c78xfv-hawkEye-sheen" x1="0%" y1="0%" x2="0%" y2="100%">
-        <stop offset="0%" stop-color="#ffffff" stop-opacity="0.34" />
-        <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
-      </linearGradient>
-      <clipPath id="crb-c78xfv-hawkEye-clip">
-        <rect x="2" y="2" width="136" height="134" rx="34" />
-      </clipPath>
-      
-    <linearGradient id="crb-c78xfv-hawkEye-tbg" x1="8%" y1="4%" x2="92%" y2="96%">
-      <stop offset="0%" style="stop-color: var(--t-bronze-hi)" />
-      <stop offset="50%" style="stop-color: var(--t-bronze-mid)" />
-      <stop offset="100%" style="stop-color: var(--t-bronze-lo)" />
-    </linearGradient>
-    <radialGradient id="crb-c78xfv-hawkEye-trbg" cx="24%" cy="16%" r="90%">
-      <stop offset="0%" style="stop-color: var(--t-bronze-hi)" />
-      <stop offset="52%" style="stop-color: var(--t-bronze-mid)" />
-      <stop offset="100%" style="stop-color: var(--t-bronze-lo)" />
-    </radialGradient>
-    <linearGradient id="crb-c78xfv-hawkEye-tsheen" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.3" />
-      <stop offset="36%" stop-color="#ffffff" stop-opacity="0.04" />
-      <stop offset="64%" style="stop-color: var(--t-bronze-sheen-b)" stop-opacity="0.1" />
-      <stop offset="100%" style="stop-color: var(--t-bronze-deep)" stop-opacity="0.18" />
-    </linearGradient>
-    <linearGradient id="crb-c78xfv-hawkEye-tforge" x1="0%" y1="12%" x2="100%" y2="88%">
-      <stop offset="0%" style="stop-color: var(--t-bronze-sheen-a)" stop-opacity="0.28" />
-      <stop offset="34%" style="stop-color: var(--t-bronze-sheen-b)" stop-opacity="0.08" />
-      <stop offset="52%" style="stop-color: var(--t-bronze-deep)" stop-opacity="0.12" />
-      <stop offset="76%" style="stop-color: var(--t-bronze-sheen-a)" stop-opacity="0.18" />
-      <stop offset="100%" style="stop-color: var(--t-bronze-deep)" stop-opacity="0.22" />
-    </linearGradient>
-    <radialGradient id="crb-c78xfv-hawkEye-tpatina" cx="22%" cy="18%" r="76%">
-      <stop offset="0%" style="stop-color: var(--t-bronze-sheen-a)" stop-opacity="0.3" />
-      <stop offset="56%" style="stop-color: var(--t-bronze-sheen-b)" stop-opacity="0.06" />
-      <stop offset="100%" style="stop-color: var(--t-bronze-deep)" stop-opacity="0.18" />
-    </radialGradient>
-    <pattern id="crb-c78xfv-hawkEye-ttex" width="22" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(-8)">
-      <path d="M0 3 Q11 1.5 22 3" fill="none" style="stroke: var(--t-bronze-tex)" stroke-width="0.6" opacity="0.13" />
-      <path d="M0 7.5 Q11 9 22 7.5" fill="none" stroke="#ffffff" stroke-width="0.45" opacity="0.16" />
-    </pattern>
-      <linearGradient id="crb-c78xfv-hawkEye-rim" x1="15%" y1="10%" x2="85%" y2="92%">
-    <stop offset="0%" stop-color="#99f6e4" />
-    <stop offset="52%" stop-color="#0d9488" />
-    <stop offset="100%" stop-color="#134e4a" />
-  </linearGradient><linearGradient id="crb-c78xfv-hawkEye-sclera" x1="15%" y1="10%" x2="85%" y2="92%">
-    <stop offset="0%" stop-color="#ffffff" />
-    <stop offset="52%" stop-color="#e2ecf8" />
-    <stop offset="100%" stop-color="#9eb6cf" />
-  </linearGradient><radialGradient id="crb-c78xfv-hawkEye-iris" cx="32%" cy="26%" r="72%">
-    <stop offset="0%" stop-color="#99f6e4" />
-    <stop offset="55%" stop-color="#14b8a6" />
-    <stop offset="100%" stop-color="#115e59" />
-  </radialGradient>
-    </defs>
-    <rect x="5" y="9" width="130" height="128" rx="34" fill="#090d16" opacity="0.14" />
-    <rect x="4" y="6" width="132" height="130" rx="34" fill="#090d16" opacity="0.16" />
-    <rect x="2" y="2" width="136" height="134" rx="34" fill="url(#crb-c78xfv-hawkEye-trbg)" />
-    
-    <g clip-path="url(#crb-c78xfv-hawkEye-clip)">
-      <rect x="0" y="0" width="140" height="140" fill="url(#crb-c78xfv-hawkEye-ttex)" />
-      <rect x="0" y="0" width="140" height="140" fill="url(#crb-c78xfv-hawkEye-tpatina)" />
-      <rect x="0" y="0" width="140" height="140" fill="url(#crb-c78xfv-hawkEye-tforge)" />
-      <path d="M-4,40 C34,20 74,10 128,4" fill="none" stroke="#ffffff" stroke-width="0.85" opacity="0.28" />
-      <path d="M14,136 C56,126 98,112 142,92" fill="none" style="stroke: var(--t-bronze-deep)" stroke-width="1.1" opacity="0.2" />
-    </g>
-    <rect x="2" y="2" width="136" height="134" rx="34" fill="url(#crb-c78xfv-hawkEye-glow)" />
-    <g clip-path="url(#crb-c78xfv-hawkEye-clip)">
-      <ellipse cx="52" cy="18" rx="44" ry="14" fill="url(#crb-c78xfv-hawkEye-sheen)" />
-      <rect x="0" y="0" width="140" height="138" rx="36" fill="none" stroke="#ffffff" stroke-width="14" opacity="0.09" transform="translate(5, 5)" />
-      <rect x="0" y="0" width="140" height="138" rx="36" fill="none" stroke="#ffffff" stroke-width="6" opacity="0.18" transform="translate(3, 3)" />
-      <rect x="0" y="0" width="140" height="138" rx="36" fill="none" stroke="#ffffff" stroke-width="2.5" opacity="0.34" transform="translate(2, 2)" />
-      <rect x="0" y="0" width="140" height="138" rx="36" fill="none" stroke="#090d16" stroke-width="16" opacity="0.07" transform="translate(-5, -6)" />
-      <rect x="0" y="0" width="140" height="138" rx="36" fill="none" stroke="#090d16" stroke-width="8" opacity="0.12" transform="translate(-3, -4)" />
-      <rect x="0" y="0" width="140" height="138" rx="36" fill="none" stroke="#090d16" stroke-width="3" opacity="0.18" transform="translate(-1, -2)" />
-    </g>
-    <rect x="2.5" y="2.5" width="135" height="133" rx="33.5" fill="none" style="stroke: var(--t-bronze-border)" stroke-width="1.6" opacity="0.72" />
-    <g transform="translate(25, 8) scale(1.12)"><path d="M8 40C17 23 28 16 40 16s23 7 32 24c-9 17-20 24-32 24S17 57 8 40Z" transform="translate(3,5)" fill="#090d16" opacity="0.28"/><path d="M8 40C17 23 28 16 40 16s23 7 32 24c-9 17-20 24-32 24S17 57 8 40Z" fill="url(#crb-c78xfv-hawkEye-rim)"/><path d="M13 40C20 27 29 21 40 21s20 6 27 19c-7 13-16 19-27 19s-20-6-27-19Z" fill="url(#crb-c78xfv-hawkEye-sclera)"/><circle cx="40" cy="40" r="14" fill="url(#crb-c78xfv-hawkEye-iris)"/><circle cx="40" cy="40" r="7" fill="#0f172a"/><circle cx="43.5" cy="36" r="3.4" fill="#ffffff" opacity="0.92"/><circle cx="36.5" cy="43.5" r="1.4" fill="#ffffff" opacity="0.62"/></g>
-    <text x="70" y="120" text-anchor="middle" class="clay-title" style="fill: var(--t-bronze-text)">Hawk Eye</text>
-      <text x="70" y="158" text-anchor="middle" class="badge-stat">135 PR reviews</text>
-    </g>
-    <g transform="translate(624, 180)" role="img" aria-labelledby="title-weekendWarrior desc-weekendWarrior">
+    <g transform="translate(780, 0)" role="img" aria-labelledby="title-weekendWarrior desc-weekendWarrior">
       <title id="title-weekendWarrior">Weekend Warrior</title>
       <desc id="desc-weekendWarrior">Over 50% commits on weekends</desc>
       
     <defs>
-      <radialGradient id="crb-c78xfv-weekendWarrior-tile" cx="30%" cy="22%" r="85%">
+      <radialGradient id="crb-1kmfij-weekendWarrior-tile" cx="30%" cy="22%" r="85%">
         <stop offset="0%" style="stop-color: var(--badge-surface)" />
         <stop offset="58%" style="stop-color: var(--badge-bg)" />
         <stop offset="100%" style="stop-color: var(--badge-locked-bg)" />
       </radialGradient>
-      <radialGradient id="crb-c78xfv-weekendWarrior-glow" cx="34%" cy="28%" r="74%">
-        <stop offset="0%" stop-color="#fca5a5" stop-opacity="0.28" />
+      <radialGradient id="crb-1kmfij-weekendWarrior-glow" cx="34%" cy="28%" r="74%">
+        <stop offset="0%" stop-color="#fca5a5" stop-opacity="0.18" />
         <stop offset="65%" stop-color="#ef4444" stop-opacity="0.06" />
         <stop offset="100%" stop-color="#b91c1c" stop-opacity="0" />
       </radialGradient>
-      <linearGradient id="crb-c78xfv-weekendWarrior-sheen" x1="0%" y1="0%" x2="0%" y2="100%">
+      <linearGradient id="crb-1kmfij-weekendWarrior-sheen" x1="0%" y1="0%" x2="0%" y2="100%">
         <stop offset="0%" stop-color="#ffffff" stop-opacity="0.34" />
         <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
       </linearGradient>
-      <clipPath id="crb-c78xfv-weekendWarrior-clip">
+      <clipPath id="crb-1kmfij-weekendWarrior-clip">
         <rect x="2" y="2" width="136" height="134" rx="34" />
       </clipPath>
       
-      <linearGradient id="crb-c78xfv-weekendWarrior-shield" x1="15%" y1="10%" x2="85%" y2="92%">
+    <linearGradient id="crb-1kmfij-weekendWarrior-tbg" x1="8%" y1="4%" x2="92%" y2="96%">
+      <stop offset="0%" style="stop-color: var(--t-bronze-hi)" />
+      <stop offset="50%" style="stop-color: var(--t-bronze-mid)" />
+      <stop offset="100%" style="stop-color: var(--t-bronze-lo)" />
+    </linearGradient>
+    <radialGradient id="crb-1kmfij-weekendWarrior-trbg" cx="24%" cy="16%" r="90%">
+      <stop offset="0%" style="stop-color: var(--t-bronze-hi)" />
+      <stop offset="52%" style="stop-color: var(--t-bronze-mid)" />
+      <stop offset="100%" style="stop-color: var(--t-bronze-lo)" />
+    </radialGradient>
+    <linearGradient id="crb-1kmfij-weekendWarrior-tsheen" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.3" />
+      <stop offset="36%" stop-color="#ffffff" stop-opacity="0.04" />
+      <stop offset="64%" style="stop-color: var(--t-bronze-sheen-b)" stop-opacity="0.1" />
+      <stop offset="100%" style="stop-color: var(--t-bronze-deep)" stop-opacity="0.18" />
+    </linearGradient>
+    <linearGradient id="crb-1kmfij-weekendWarrior-tforge" x1="0%" y1="12%" x2="100%" y2="88%">
+      <stop offset="0%" style="stop-color: var(--t-bronze-sheen-a)" stop-opacity="0.28" />
+      <stop offset="34%" style="stop-color: var(--t-bronze-sheen-b)" stop-opacity="0.08" />
+      <stop offset="52%" style="stop-color: var(--t-bronze-deep)" stop-opacity="0.12" />
+      <stop offset="76%" style="stop-color: var(--t-bronze-sheen-a)" stop-opacity="0.18" />
+      <stop offset="100%" style="stop-color: var(--t-bronze-deep)" stop-opacity="0.22" />
+    </linearGradient>
+    <radialGradient id="crb-1kmfij-weekendWarrior-tpatina" cx="22%" cy="18%" r="76%">
+      <stop offset="0%" style="stop-color: var(--t-bronze-sheen-a)" stop-opacity="0.3" />
+      <stop offset="56%" style="stop-color: var(--t-bronze-sheen-b)" stop-opacity="0.06" />
+      <stop offset="100%" style="stop-color: var(--t-bronze-deep)" stop-opacity="0.18" />
+    </radialGradient>
+    <pattern id="crb-1kmfij-weekendWarrior-ttex" width="22" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(-8)">
+      <path d="M0 3 Q11 1.5 22 3" fill="none" style="stroke: var(--t-bronze-tex)" stroke-width="0.6" opacity="0.13" />
+      <path d="M0 7.5 Q11 9 22 7.5" fill="none" stroke="#ffffff" stroke-width="0.45" opacity="0.16" />
+    </pattern>
+      <linearGradient id="crb-1kmfij-weekendWarrior-shield" x1="15%" y1="10%" x2="85%" y2="92%">
     <stop offset="0%" stop-color="#fda4af" />
     <stop offset="52%" stop-color="#ef4444" />
     <stop offset="100%" stop-color="#991b1b" />
-  </linearGradient><linearGradient id="crb-c78xfv-weekendWarrior-rim" x1="15%" y1="10%" x2="85%" y2="92%">
+  </linearGradient><linearGradient id="crb-1kmfij-weekendWarrior-rim" x1="15%" y1="10%" x2="85%" y2="92%">
     <stop offset="0%" stop-color="#fef3c7" />
     <stop offset="52%" stop-color="#f59e0b" />
     <stop offset="100%" stop-color="#b45309" />
-  </linearGradient><radialGradient id="crb-c78xfv-weekendWarrior-chk" cx="32%" cy="26%" r="72%">
+  </linearGradient><radialGradient id="crb-1kmfij-weekendWarrior-chk" cx="32%" cy="26%" r="72%">
     <stop offset="0%" stop-color="#ffffff" />
     <stop offset="55%" stop-color="#fef3c7" />
     <stop offset="100%" stop-color="#fde68a" />
@@ -1073,11 +634,18 @@
     </defs>
     <rect x="5" y="9" width="130" height="128" rx="34" fill="#090d16" opacity="0.14" />
     <rect x="4" y="6" width="132" height="130" rx="34" fill="#090d16" opacity="0.16" />
-    <rect x="2" y="2" width="136" height="134" rx="34" fill="url(#crb-c78xfv-weekendWarrior-tile)" />
+    <rect x="2" y="2" width="136" height="134" rx="34" fill="url(#crb-1kmfij-weekendWarrior-trbg)" />
     
-    <rect x="2" y="2" width="136" height="134" rx="34" fill="url(#crb-c78xfv-weekendWarrior-glow)" />
-    <g clip-path="url(#crb-c78xfv-weekendWarrior-clip)">
-      <ellipse cx="52" cy="18" rx="44" ry="14" fill="url(#crb-c78xfv-weekendWarrior-sheen)" />
+    <g clip-path="url(#crb-1kmfij-weekendWarrior-clip)">
+      <rect x="0" y="0" width="140" height="140" fill="url(#crb-1kmfij-weekendWarrior-ttex)" />
+      <rect x="0" y="0" width="140" height="140" fill="url(#crb-1kmfij-weekendWarrior-tpatina)" />
+      <rect x="0" y="0" width="140" height="140" fill="url(#crb-1kmfij-weekendWarrior-tforge)" />
+      <path d="M-4,40 C34,20 74,10 128,4" fill="none" stroke="#ffffff" stroke-width="0.85" opacity="0.28" />
+      <path d="M14,136 C56,126 98,112 142,92" fill="none" style="stroke: var(--t-bronze-deep)" stroke-width="1.1" opacity="0.2" />
+    </g>
+    <rect x="2" y="2" width="136" height="134" rx="34" fill="url(#crb-1kmfij-weekendWarrior-glow)" />
+    <g clip-path="url(#crb-1kmfij-weekendWarrior-clip)">
+      <ellipse cx="52" cy="18" rx="44" ry="14" fill="url(#crb-1kmfij-weekendWarrior-sheen)" />
       <rect x="0" y="0" width="140" height="138" rx="36" fill="none" stroke="#ffffff" stroke-width="14" opacity="0.09" transform="translate(5, 5)" />
       <rect x="0" y="0" width="140" height="138" rx="36" fill="none" stroke="#ffffff" stroke-width="6" opacity="0.18" transform="translate(3, 3)" />
       <rect x="0" y="0" width="140" height="138" rx="36" fill="none" stroke="#ffffff" stroke-width="2.5" opacity="0.34" transform="translate(2, 2)" />
@@ -1085,43 +653,514 @@
       <rect x="0" y="0" width="140" height="138" rx="36" fill="none" stroke="#090d16" stroke-width="8" opacity="0.12" transform="translate(-3, -4)" />
       <rect x="0" y="0" width="140" height="138" rx="36" fill="none" stroke="#090d16" stroke-width="3" opacity="0.18" transform="translate(-1, -2)" />
     </g>
+    <rect x="2.5" y="2.5" width="135" height="133" rx="33.5" fill="none" style="stroke: var(--t-bronze-border)" stroke-width="1.6" opacity="0.72" />
+    <g transform="translate(25, 8) scale(1.12)"><path d="M40 12l24 9v17c0 16-10 26-24 31-14-5-24-15-24-31V21l24-9Z" transform="translate(3,5)" fill="#090d16" opacity="0.28"/><path d="M40 12l24 9v17c0 16-10 26-24 31-14-5-24-15-24-31V21l24-9Z" fill="url(#crb-1kmfij-weekendWarrior-rim)"/><path d="M40 17l19 7v14c0 13-8 21-19 25-11-4-19-12-19-25V24l19-7Z" fill="url(#crb-1kmfij-weekendWarrior-shield)"/><path d="M25 27c5-2 10-4 15-6" fill="none" stroke="#ffffff" stroke-width="2.8" stroke-linecap="round" opacity="0.5"/><path d="M30 41l7 7 14-15" fill="none" stroke="#090d16" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.22" transform="translate(1,2)"/><path d="M30 41l7 7 14-15" fill="none" stroke="url(#crb-1kmfij-weekendWarrior-chk)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <text x="70" y="120" text-anchor="middle" class="clay-title" style="fill: var(--t-bronze-text)">Weekend Warrior</text>
+      <text x="70" y="158" text-anchor="middle" class="badge-stat">62% on weekends</text>
+    </g>
+    <g transform="translate(0, 180)" role="img" aria-labelledby="title-githubVeteran desc-githubVeteran">
+      <title id="title-githubVeteran">GitHub Veteran</title>
+      <desc id="desc-githubVeteran">5+ years on GitHub</desc>
+      
+    <defs>
+      <radialGradient id="crb-1kmfij-githubVeteran-tile" cx="30%" cy="22%" r="85%">
+        <stop offset="0%" style="stop-color: var(--badge-surface)" />
+        <stop offset="58%" style="stop-color: var(--badge-bg)" />
+        <stop offset="100%" style="stop-color: var(--badge-locked-bg)" />
+      </radialGradient>
+      <radialGradient id="crb-1kmfij-githubVeteran-glow" cx="34%" cy="28%" r="74%">
+        <stop offset="0%" stop-color="#fcd34d" stop-opacity="0.18" />
+        <stop offset="65%" stop-color="#d97706" stop-opacity="0.06" />
+        <stop offset="100%" stop-color="#78350f" stop-opacity="0" />
+      </radialGradient>
+      <linearGradient id="crb-1kmfij-githubVeteran-sheen" x1="0%" y1="0%" x2="0%" y2="100%">
+        <stop offset="0%" stop-color="#ffffff" stop-opacity="0.34" />
+        <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
+      </linearGradient>
+      <clipPath id="crb-1kmfij-githubVeteran-clip">
+        <rect x="2" y="2" width="136" height="134" rx="34" />
+      </clipPath>
+      
+    <linearGradient id="crb-1kmfij-githubVeteran-tbg" x1="8%" y1="4%" x2="92%" y2="96%">
+      <stop offset="0%" style="stop-color: var(--t-bronze-hi)" />
+      <stop offset="50%" style="stop-color: var(--t-bronze-mid)" />
+      <stop offset="100%" style="stop-color: var(--t-bronze-lo)" />
+    </linearGradient>
+    <radialGradient id="crb-1kmfij-githubVeteran-trbg" cx="24%" cy="16%" r="90%">
+      <stop offset="0%" style="stop-color: var(--t-bronze-hi)" />
+      <stop offset="52%" style="stop-color: var(--t-bronze-mid)" />
+      <stop offset="100%" style="stop-color: var(--t-bronze-lo)" />
+    </radialGradient>
+    <linearGradient id="crb-1kmfij-githubVeteran-tsheen" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.3" />
+      <stop offset="36%" stop-color="#ffffff" stop-opacity="0.04" />
+      <stop offset="64%" style="stop-color: var(--t-bronze-sheen-b)" stop-opacity="0.1" />
+      <stop offset="100%" style="stop-color: var(--t-bronze-deep)" stop-opacity="0.18" />
+    </linearGradient>
+    <linearGradient id="crb-1kmfij-githubVeteran-tforge" x1="0%" y1="12%" x2="100%" y2="88%">
+      <stop offset="0%" style="stop-color: var(--t-bronze-sheen-a)" stop-opacity="0.28" />
+      <stop offset="34%" style="stop-color: var(--t-bronze-sheen-b)" stop-opacity="0.08" />
+      <stop offset="52%" style="stop-color: var(--t-bronze-deep)" stop-opacity="0.12" />
+      <stop offset="76%" style="stop-color: var(--t-bronze-sheen-a)" stop-opacity="0.18" />
+      <stop offset="100%" style="stop-color: var(--t-bronze-deep)" stop-opacity="0.22" />
+    </linearGradient>
+    <radialGradient id="crb-1kmfij-githubVeteran-tpatina" cx="22%" cy="18%" r="76%">
+      <stop offset="0%" style="stop-color: var(--t-bronze-sheen-a)" stop-opacity="0.3" />
+      <stop offset="56%" style="stop-color: var(--t-bronze-sheen-b)" stop-opacity="0.06" />
+      <stop offset="100%" style="stop-color: var(--t-bronze-deep)" stop-opacity="0.18" />
+    </radialGradient>
+    <pattern id="crb-1kmfij-githubVeteran-ttex" width="22" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(-8)">
+      <path d="M0 3 Q11 1.5 22 3" fill="none" style="stroke: var(--t-bronze-tex)" stroke-width="0.6" opacity="0.13" />
+      <path d="M0 7.5 Q11 9 22 7.5" fill="none" stroke="#ffffff" stroke-width="0.45" opacity="0.16" />
+    </pattern>
+      <linearGradient id="crb-1kmfij-githubVeteran-rib" x1="15%" y1="10%" x2="85%" y2="92%">
+    <stop offset="0%" stop-color="#fca5a5" />
+    <stop offset="52%" stop-color="#e11d48" />
+    <stop offset="100%" stop-color="#881337" />
+  </linearGradient><radialGradient id="crb-1kmfij-githubVeteran-med" cx="32%" cy="26%" r="72%">
+    <stop offset="0%" stop-color="#fef08a" />
+    <stop offset="55%" stop-color="#f59e0b" />
+    <stop offset="100%" stop-color="#92400e" />
+  </radialGradient><radialGradient id="crb-1kmfij-githubVeteran-in" cx="32%" cy="26%" r="72%">
+    <stop offset="0%" stop-color="#fde68a" />
+    <stop offset="55%" stop-color="#d97706" />
+    <stop offset="100%" stop-color="#78350f" />
+  </radialGradient>
+    </defs>
+    <rect x="5" y="9" width="130" height="128" rx="34" fill="#090d16" opacity="0.14" />
+    <rect x="4" y="6" width="132" height="130" rx="34" fill="#090d16" opacity="0.16" />
+    <rect x="2" y="2" width="136" height="134" rx="34" fill="url(#crb-1kmfij-githubVeteran-trbg)" />
     
-    <g transform="translate(25, 8) scale(1.12)"><path d="M40 12l24 9v17c0 16-10 26-24 31-14-5-24-15-24-31V21l24-9Z" transform="translate(3,5)" fill="#090d16" opacity="0.28"/><path d="M40 12l24 9v17c0 16-10 26-24 31-14-5-24-15-24-31V21l24-9Z" fill="url(#crb-c78xfv-weekendWarrior-rim)"/><path d="M40 17l19 7v14c0 13-8 21-19 25-11-4-19-12-19-25V24l19-7Z" fill="url(#crb-c78xfv-weekendWarrior-shield)"/><path d="M25 27c5-2 10-4 15-6" fill="none" stroke="#ffffff" stroke-width="2.8" stroke-linecap="round" opacity="0.5"/><path d="M30 41l7 7 14-15" fill="none" stroke="#090d16" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.22" transform="translate(1,2)"/><path d="M30 41l7 7 14-15" fill="none" stroke="url(#crb-c78xfv-weekendWarrior-chk)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></g>
-    <text x="70" y="120" text-anchor="middle" class="clay-title">Weekend Warrior</text>
-      <text x="70" y="158" text-anchor="middle" class="badge-stat">58% on weekends</text>
+    <g clip-path="url(#crb-1kmfij-githubVeteran-clip)">
+      <rect x="0" y="0" width="140" height="140" fill="url(#crb-1kmfij-githubVeteran-ttex)" />
+      <rect x="0" y="0" width="140" height="140" fill="url(#crb-1kmfij-githubVeteran-tpatina)" />
+      <rect x="0" y="0" width="140" height="140" fill="url(#crb-1kmfij-githubVeteran-tforge)" />
+      <path d="M-4,40 C34,20 74,10 128,4" fill="none" stroke="#ffffff" stroke-width="0.85" opacity="0.28" />
+      <path d="M14,136 C56,126 98,112 142,92" fill="none" style="stroke: var(--t-bronze-deep)" stroke-width="1.1" opacity="0.2" />
+    </g>
+    <rect x="2" y="2" width="136" height="134" rx="34" fill="url(#crb-1kmfij-githubVeteran-glow)" />
+    <g clip-path="url(#crb-1kmfij-githubVeteran-clip)">
+      <ellipse cx="52" cy="18" rx="44" ry="14" fill="url(#crb-1kmfij-githubVeteran-sheen)" />
+      <rect x="0" y="0" width="140" height="138" rx="36" fill="none" stroke="#ffffff" stroke-width="14" opacity="0.09" transform="translate(5, 5)" />
+      <rect x="0" y="0" width="140" height="138" rx="36" fill="none" stroke="#ffffff" stroke-width="6" opacity="0.18" transform="translate(3, 3)" />
+      <rect x="0" y="0" width="140" height="138" rx="36" fill="none" stroke="#ffffff" stroke-width="2.5" opacity="0.34" transform="translate(2, 2)" />
+      <rect x="0" y="0" width="140" height="138" rx="36" fill="none" stroke="#090d16" stroke-width="16" opacity="0.07" transform="translate(-5, -6)" />
+      <rect x="0" y="0" width="140" height="138" rx="36" fill="none" stroke="#090d16" stroke-width="8" opacity="0.12" transform="translate(-3, -4)" />
+      <rect x="0" y="0" width="140" height="138" rx="36" fill="none" stroke="#090d16" stroke-width="3" opacity="0.18" transform="translate(-1, -2)" />
+    </g>
+    <rect x="2.5" y="2.5" width="135" height="133" rx="33.5" fill="none" style="stroke: var(--t-bronze-border)" stroke-width="1.6" opacity="0.72" />
+    <g transform="translate(25, 8) scale(1.12)"><path d="M26 44l-6 23 11-5 7 7 6-23ZM54 44l6 23-11-5-7 7-6-23Z" transform="translate(2,4)" fill="#090d16" opacity="0.24"/><path d="M26 44l-6 23 11-5 7 7 6-23Z" fill="url(#crb-1kmfij-githubVeteran-rib)"/><path d="M54 44l6 23-11-5-7 7-6-23Z" fill="url(#crb-1kmfij-githubVeteran-rib)"/><circle cx="40" cy="33" r="22" transform="translate(3,5)" fill="#090d16" opacity="0.28"/><circle cx="40" cy="33" r="22" fill="url(#crb-1kmfij-githubVeteran-med)"/><circle cx="40" cy="33" r="16" fill="url(#crb-1kmfij-githubVeteran-in)"/><polygon points="40,21 43.2,28.2 51,29 45.2,34.2 46.8,42 40,38 33.2,42 34.8,34.2 29,29 36.8,28.2" fill="#fffbeb"/><path d="M25 22c4-5 11-8 18-7" fill="none" stroke="#ffffff" stroke-width="2.6" stroke-linecap="round" opacity="0.58"/></g>
+    <text x="70" y="120" text-anchor="middle" class="clay-title" style="fill: var(--t-bronze-text)">GitHub Veteran</text>
+      <text x="70" y="158" text-anchor="middle" class="badge-stat">8y on GitHub</text>
+    </g>
+    <g transform="translate(156, 180)" role="img" aria-labelledby="title-activeFleet desc-activeFleet">
+      <title id="title-activeFleet">Active Fleet</title>
+      <desc id="desc-activeFleet">6+ active repos pushed in the last 60 days</desc>
+      
+    <defs>
+      <radialGradient id="crb-1kmfij-activeFleet-tile" cx="30%" cy="22%" r="85%">
+        <stop offset="0%" style="stop-color: var(--badge-surface)" />
+        <stop offset="58%" style="stop-color: var(--badge-bg)" />
+        <stop offset="100%" style="stop-color: var(--badge-locked-bg)" />
+      </radialGradient>
+      <radialGradient id="crb-1kmfij-activeFleet-glow" cx="34%" cy="28%" r="74%">
+        <stop offset="0%" stop-color="#7dd3fc" stop-opacity="0.18" />
+        <stop offset="65%" stop-color="#0284c7" stop-opacity="0.06" />
+        <stop offset="100%" stop-color="#1e3a8a" stop-opacity="0" />
+      </radialGradient>
+      <linearGradient id="crb-1kmfij-activeFleet-sheen" x1="0%" y1="0%" x2="0%" y2="100%">
+        <stop offset="0%" stop-color="#ffffff" stop-opacity="0.34" />
+        <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
+      </linearGradient>
+      <clipPath id="crb-1kmfij-activeFleet-clip">
+        <rect x="2" y="2" width="136" height="134" rx="34" />
+      </clipPath>
+      
+    <linearGradient id="crb-1kmfij-activeFleet-tbg" x1="8%" y1="4%" x2="92%" y2="96%">
+      <stop offset="0%" style="stop-color: var(--t-bronze-hi)" />
+      <stop offset="50%" style="stop-color: var(--t-bronze-mid)" />
+      <stop offset="100%" style="stop-color: var(--t-bronze-lo)" />
+    </linearGradient>
+    <radialGradient id="crb-1kmfij-activeFleet-trbg" cx="24%" cy="16%" r="90%">
+      <stop offset="0%" style="stop-color: var(--t-bronze-hi)" />
+      <stop offset="52%" style="stop-color: var(--t-bronze-mid)" />
+      <stop offset="100%" style="stop-color: var(--t-bronze-lo)" />
+    </radialGradient>
+    <linearGradient id="crb-1kmfij-activeFleet-tsheen" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.3" />
+      <stop offset="36%" stop-color="#ffffff" stop-opacity="0.04" />
+      <stop offset="64%" style="stop-color: var(--t-bronze-sheen-b)" stop-opacity="0.1" />
+      <stop offset="100%" style="stop-color: var(--t-bronze-deep)" stop-opacity="0.18" />
+    </linearGradient>
+    <linearGradient id="crb-1kmfij-activeFleet-tforge" x1="0%" y1="12%" x2="100%" y2="88%">
+      <stop offset="0%" style="stop-color: var(--t-bronze-sheen-a)" stop-opacity="0.28" />
+      <stop offset="34%" style="stop-color: var(--t-bronze-sheen-b)" stop-opacity="0.08" />
+      <stop offset="52%" style="stop-color: var(--t-bronze-deep)" stop-opacity="0.12" />
+      <stop offset="76%" style="stop-color: var(--t-bronze-sheen-a)" stop-opacity="0.18" />
+      <stop offset="100%" style="stop-color: var(--t-bronze-deep)" stop-opacity="0.22" />
+    </linearGradient>
+    <radialGradient id="crb-1kmfij-activeFleet-tpatina" cx="22%" cy="18%" r="76%">
+      <stop offset="0%" style="stop-color: var(--t-bronze-sheen-a)" stop-opacity="0.3" />
+      <stop offset="56%" style="stop-color: var(--t-bronze-sheen-b)" stop-opacity="0.06" />
+      <stop offset="100%" style="stop-color: var(--t-bronze-deep)" stop-opacity="0.18" />
+    </radialGradient>
+    <pattern id="crb-1kmfij-activeFleet-ttex" width="22" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(-8)">
+      <path d="M0 3 Q11 1.5 22 3" fill="none" style="stroke: var(--t-bronze-tex)" stroke-width="0.6" opacity="0.13" />
+      <path d="M0 7.5 Q11 9 22 7.5" fill="none" stroke="#ffffff" stroke-width="0.45" opacity="0.16" />
+    </pattern>
+      <linearGradient id="crb-1kmfij-activeFleet-p1" x1="15%" y1="10%" x2="85%" y2="92%">
+    <stop offset="0%" stop-color="#bae6fd" />
+    <stop offset="52%" stop-color="#0ea5e9" />
+    <stop offset="100%" stop-color="#1d4ed8" />
+  </linearGradient><linearGradient id="crb-1kmfij-activeFleet-p2" x1="15%" y1="10%" x2="85%" y2="92%">
+    <stop offset="0%" stop-color="#fde68a" />
+    <stop offset="52%" stop-color="#fb923c" />
+    <stop offset="100%" stop-color="#c2410c" />
+  </linearGradient>
+    </defs>
+    <rect x="5" y="9" width="130" height="128" rx="34" fill="#090d16" opacity="0.14" />
+    <rect x="4" y="6" width="132" height="130" rx="34" fill="#090d16" opacity="0.16" />
+    <rect x="2" y="2" width="136" height="134" rx="34" fill="url(#crb-1kmfij-activeFleet-trbg)" />
+    
+    <g clip-path="url(#crb-1kmfij-activeFleet-clip)">
+      <rect x="0" y="0" width="140" height="140" fill="url(#crb-1kmfij-activeFleet-ttex)" />
+      <rect x="0" y="0" width="140" height="140" fill="url(#crb-1kmfij-activeFleet-tpatina)" />
+      <rect x="0" y="0" width="140" height="140" fill="url(#crb-1kmfij-activeFleet-tforge)" />
+      <path d="M-4,40 C34,20 74,10 128,4" fill="none" stroke="#ffffff" stroke-width="0.85" opacity="0.28" />
+      <path d="M14,136 C56,126 98,112 142,92" fill="none" style="stroke: var(--t-bronze-deep)" stroke-width="1.1" opacity="0.2" />
+    </g>
+    <rect x="2" y="2" width="136" height="134" rx="34" fill="url(#crb-1kmfij-activeFleet-glow)" />
+    <g clip-path="url(#crb-1kmfij-activeFleet-clip)">
+      <ellipse cx="52" cy="18" rx="44" ry="14" fill="url(#crb-1kmfij-activeFleet-sheen)" />
+      <rect x="0" y="0" width="140" height="138" rx="36" fill="none" stroke="#ffffff" stroke-width="14" opacity="0.09" transform="translate(5, 5)" />
+      <rect x="0" y="0" width="140" height="138" rx="36" fill="none" stroke="#ffffff" stroke-width="6" opacity="0.18" transform="translate(3, 3)" />
+      <rect x="0" y="0" width="140" height="138" rx="36" fill="none" stroke="#ffffff" stroke-width="2.5" opacity="0.34" transform="translate(2, 2)" />
+      <rect x="0" y="0" width="140" height="138" rx="36" fill="none" stroke="#090d16" stroke-width="16" opacity="0.07" transform="translate(-5, -6)" />
+      <rect x="0" y="0" width="140" height="138" rx="36" fill="none" stroke="#090d16" stroke-width="8" opacity="0.12" transform="translate(-3, -4)" />
+      <rect x="0" y="0" width="140" height="138" rx="36" fill="none" stroke="#090d16" stroke-width="3" opacity="0.18" transform="translate(-1, -2)" />
+    </g>
+    <rect x="2.5" y="2.5" width="135" height="133" rx="33.5" fill="none" style="stroke: var(--t-bronze-border)" stroke-width="1.6" opacity="0.72" />
+    <g transform="translate(25, 8) scale(1.12)"><polygon points="14,44 66,18 48,62 36,48" transform="translate(3,5)" fill="#090d16" opacity="0.28"/><polygon points="14,44 66,18 48,62 36,48" fill="url(#crb-1kmfij-activeFleet-p1)" stroke="url(#crb-1kmfij-activeFleet-p1)" stroke-width="3" stroke-linejoin="round"/><polygon points="36,48 66,18 44,53" fill="#1e3a8a" opacity="0.32"/><polygon points="16,24 38,16 30,30" fill="url(#crb-1kmfij-activeFleet-p2)" stroke="url(#crb-1kmfij-activeFleet-p2)" stroke-width="2" stroke-linejoin="round"/><path d="M24 41l28-14" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round" opacity="0.72"/></g>
+    <text x="70" y="120" text-anchor="middle" class="clay-title" style="fill: var(--t-bronze-text)">Active Fleet</text>
+      <text x="70" y="158" text-anchor="middle" class="badge-stat">14 active repos</text>
+    </g>
+    <g transform="translate(312, 180)" role="img" aria-labelledby="title-liveShipper desc-liveShipper">
+      <title id="title-liveShipper">Live Shipper</title>
+      <desc id="desc-liveShipper">5+ active repos with a live website</desc>
+      
+    <defs>
+      <radialGradient id="crb-1kmfij-liveShipper-tile" cx="30%" cy="22%" r="85%">
+        <stop offset="0%" style="stop-color: var(--badge-surface)" />
+        <stop offset="58%" style="stop-color: var(--badge-bg)" />
+        <stop offset="100%" style="stop-color: var(--badge-locked-bg)" />
+      </radialGradient>
+      <radialGradient id="crb-1kmfij-liveShipper-glow" cx="34%" cy="28%" r="74%">
+        <stop offset="0%" stop-color="#6ee7b7" stop-opacity="0.18" />
+        <stop offset="65%" stop-color="#10b981" stop-opacity="0.06" />
+        <stop offset="100%" stop-color="#047857" stop-opacity="0" />
+      </radialGradient>
+      <linearGradient id="crb-1kmfij-liveShipper-sheen" x1="0%" y1="0%" x2="0%" y2="100%">
+        <stop offset="0%" stop-color="#ffffff" stop-opacity="0.34" />
+        <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
+      </linearGradient>
+      <clipPath id="crb-1kmfij-liveShipper-clip">
+        <rect x="2" y="2" width="136" height="134" rx="34" />
+      </clipPath>
+      
+    <linearGradient id="crb-1kmfij-liveShipper-tbg" x1="8%" y1="4%" x2="92%" y2="96%">
+      <stop offset="0%" style="stop-color: var(--t-bronze-hi)" />
+      <stop offset="50%" style="stop-color: var(--t-bronze-mid)" />
+      <stop offset="100%" style="stop-color: var(--t-bronze-lo)" />
+    </linearGradient>
+    <radialGradient id="crb-1kmfij-liveShipper-trbg" cx="24%" cy="16%" r="90%">
+      <stop offset="0%" style="stop-color: var(--t-bronze-hi)" />
+      <stop offset="52%" style="stop-color: var(--t-bronze-mid)" />
+      <stop offset="100%" style="stop-color: var(--t-bronze-lo)" />
+    </radialGradient>
+    <linearGradient id="crb-1kmfij-liveShipper-tsheen" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.3" />
+      <stop offset="36%" stop-color="#ffffff" stop-opacity="0.04" />
+      <stop offset="64%" style="stop-color: var(--t-bronze-sheen-b)" stop-opacity="0.1" />
+      <stop offset="100%" style="stop-color: var(--t-bronze-deep)" stop-opacity="0.18" />
+    </linearGradient>
+    <linearGradient id="crb-1kmfij-liveShipper-tforge" x1="0%" y1="12%" x2="100%" y2="88%">
+      <stop offset="0%" style="stop-color: var(--t-bronze-sheen-a)" stop-opacity="0.28" />
+      <stop offset="34%" style="stop-color: var(--t-bronze-sheen-b)" stop-opacity="0.08" />
+      <stop offset="52%" style="stop-color: var(--t-bronze-deep)" stop-opacity="0.12" />
+      <stop offset="76%" style="stop-color: var(--t-bronze-sheen-a)" stop-opacity="0.18" />
+      <stop offset="100%" style="stop-color: var(--t-bronze-deep)" stop-opacity="0.22" />
+    </linearGradient>
+    <radialGradient id="crb-1kmfij-liveShipper-tpatina" cx="22%" cy="18%" r="76%">
+      <stop offset="0%" style="stop-color: var(--t-bronze-sheen-a)" stop-opacity="0.3" />
+      <stop offset="56%" style="stop-color: var(--t-bronze-sheen-b)" stop-opacity="0.06" />
+      <stop offset="100%" style="stop-color: var(--t-bronze-deep)" stop-opacity="0.18" />
+    </radialGradient>
+    <pattern id="crb-1kmfij-liveShipper-ttex" width="22" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(-8)">
+      <path d="M0 3 Q11 1.5 22 3" fill="none" style="stroke: var(--t-bronze-tex)" stroke-width="0.6" opacity="0.13" />
+      <path d="M0 7.5 Q11 9 22 7.5" fill="none" stroke="#ffffff" stroke-width="0.45" opacity="0.16" />
+    </pattern>
+      <linearGradient id="crb-1kmfij-liveShipper-win" x1="15%" y1="10%" x2="85%" y2="92%">
+    <stop offset="0%" stop-color="#ffffff" />
+    <stop offset="52%" stop-color="#e2e8f0" />
+    <stop offset="100%" stop-color="#94a3b8" />
+  </linearGradient><linearGradient id="crb-1kmfij-liveShipper-bar" x1="15%" y1="10%" x2="85%" y2="92%">
+    <stop offset="0%" stop-color="#34d399" />
+    <stop offset="52%" stop-color="#059669" />
+    <stop offset="100%" stop-color="#065f46" />
+  </linearGradient><radialGradient id="crb-1kmfij-liveShipper-dot" cx="32%" cy="26%" r="72%">
+    <stop offset="0%" stop-color="#bef264" />
+    <stop offset="55%" stop-color="#22c55e" />
+    <stop offset="100%" stop-color="#15803d" />
+  </radialGradient>
+    </defs>
+    <rect x="5" y="9" width="130" height="128" rx="34" fill="#090d16" opacity="0.14" />
+    <rect x="4" y="6" width="132" height="130" rx="34" fill="#090d16" opacity="0.16" />
+    <rect x="2" y="2" width="136" height="134" rx="34" fill="url(#crb-1kmfij-liveShipper-trbg)" />
+    
+    <g clip-path="url(#crb-1kmfij-liveShipper-clip)">
+      <rect x="0" y="0" width="140" height="140" fill="url(#crb-1kmfij-liveShipper-ttex)" />
+      <rect x="0" y="0" width="140" height="140" fill="url(#crb-1kmfij-liveShipper-tpatina)" />
+      <rect x="0" y="0" width="140" height="140" fill="url(#crb-1kmfij-liveShipper-tforge)" />
+      <path d="M-4,40 C34,20 74,10 128,4" fill="none" stroke="#ffffff" stroke-width="0.85" opacity="0.28" />
+      <path d="M14,136 C56,126 98,112 142,92" fill="none" style="stroke: var(--t-bronze-deep)" stroke-width="1.1" opacity="0.2" />
+    </g>
+    <rect x="2" y="2" width="136" height="134" rx="34" fill="url(#crb-1kmfij-liveShipper-glow)" />
+    <g clip-path="url(#crb-1kmfij-liveShipper-clip)">
+      <ellipse cx="52" cy="18" rx="44" ry="14" fill="url(#crb-1kmfij-liveShipper-sheen)" />
+      <rect x="0" y="0" width="140" height="138" rx="36" fill="none" stroke="#ffffff" stroke-width="14" opacity="0.09" transform="translate(5, 5)" />
+      <rect x="0" y="0" width="140" height="138" rx="36" fill="none" stroke="#ffffff" stroke-width="6" opacity="0.18" transform="translate(3, 3)" />
+      <rect x="0" y="0" width="140" height="138" rx="36" fill="none" stroke="#ffffff" stroke-width="2.5" opacity="0.34" transform="translate(2, 2)" />
+      <rect x="0" y="0" width="140" height="138" rx="36" fill="none" stroke="#090d16" stroke-width="16" opacity="0.07" transform="translate(-5, -6)" />
+      <rect x="0" y="0" width="140" height="138" rx="36" fill="none" stroke="#090d16" stroke-width="8" opacity="0.12" transform="translate(-3, -4)" />
+      <rect x="0" y="0" width="140" height="138" rx="36" fill="none" stroke="#090d16" stroke-width="3" opacity="0.18" transform="translate(-1, -2)" />
+    </g>
+    <rect x="2.5" y="2.5" width="135" height="133" rx="33.5" fill="none" style="stroke: var(--t-bronze-border)" stroke-width="1.6" opacity="0.72" />
+    <g transform="translate(25, 8) scale(1.12)"><rect x="12" y="18" width="56" height="44" rx="10" transform="translate(3,5)" fill="#090d16" opacity="0.26"/><rect x="12" y="18" width="56" height="44" rx="10" fill="url(#crb-1kmfij-liveShipper-win)"/><path d="M12 28a10 10 0 0 1 10-10h36a10 10 0 0 1 10 10v4H12Z" fill="url(#crb-1kmfij-liveShipper-bar)"/><circle cx="21" cy="25" r="2.6" fill="#fef08a"/><circle cx="29" cy="25" r="2.6" fill="#ffffff" opacity="0.8"/><circle cx="34" cy="46" r="8" fill="url(#crb-1kmfij-liveShipper-dot)"/><path d="M47 41h13M47 48h10" stroke="#0f766e" stroke-width="4" stroke-linecap="round"/><path d="M28 41c2-3 5-4 8-3" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" opacity="0.75"/></g>
+    <text x="70" y="120" text-anchor="middle" class="clay-title" style="fill: var(--t-bronze-text)">Live Shipper</text>
+      <text x="70" y="158" text-anchor="middle" class="badge-stat">14 live sites</text>
+    </g>
+    <g transform="translate(468, 180)" role="img" aria-labelledby="title-prolificBuilder desc-prolificBuilder">
+      <title id="title-prolificBuilder">Prolific Builder</title>
+      <desc id="desc-prolificBuilder">25+ original public repositories</desc>
+      
+    <defs>
+      <radialGradient id="crb-1kmfij-prolificBuilder-tile" cx="30%" cy="22%" r="85%">
+        <stop offset="0%" style="stop-color: var(--badge-surface)" />
+        <stop offset="58%" style="stop-color: var(--badge-bg)" />
+        <stop offset="100%" style="stop-color: var(--badge-locked-bg)" />
+      </radialGradient>
+      <radialGradient id="crb-1kmfij-prolificBuilder-glow" cx="34%" cy="28%" r="74%">
+        <stop offset="0%" stop-color="#5eead4" stop-opacity="0.18" />
+        <stop offset="65%" stop-color="#14b8a6" stop-opacity="0.06" />
+        <stop offset="100%" stop-color="#0f766e" stop-opacity="0" />
+      </radialGradient>
+      <linearGradient id="crb-1kmfij-prolificBuilder-sheen" x1="0%" y1="0%" x2="0%" y2="100%">
+        <stop offset="0%" stop-color="#ffffff" stop-opacity="0.34" />
+        <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
+      </linearGradient>
+      <clipPath id="crb-1kmfij-prolificBuilder-clip">
+        <rect x="2" y="2" width="136" height="134" rx="34" />
+      </clipPath>
+      
+    <linearGradient id="crb-1kmfij-prolificBuilder-tbg" x1="8%" y1="4%" x2="92%" y2="96%">
+      <stop offset="0%" style="stop-color: var(--t-bronze-hi)" />
+      <stop offset="50%" style="stop-color: var(--t-bronze-mid)" />
+      <stop offset="100%" style="stop-color: var(--t-bronze-lo)" />
+    </linearGradient>
+    <radialGradient id="crb-1kmfij-prolificBuilder-trbg" cx="24%" cy="16%" r="90%">
+      <stop offset="0%" style="stop-color: var(--t-bronze-hi)" />
+      <stop offset="52%" style="stop-color: var(--t-bronze-mid)" />
+      <stop offset="100%" style="stop-color: var(--t-bronze-lo)" />
+    </radialGradient>
+    <linearGradient id="crb-1kmfij-prolificBuilder-tsheen" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.3" />
+      <stop offset="36%" stop-color="#ffffff" stop-opacity="0.04" />
+      <stop offset="64%" style="stop-color: var(--t-bronze-sheen-b)" stop-opacity="0.1" />
+      <stop offset="100%" style="stop-color: var(--t-bronze-deep)" stop-opacity="0.18" />
+    </linearGradient>
+    <linearGradient id="crb-1kmfij-prolificBuilder-tforge" x1="0%" y1="12%" x2="100%" y2="88%">
+      <stop offset="0%" style="stop-color: var(--t-bronze-sheen-a)" stop-opacity="0.28" />
+      <stop offset="34%" style="stop-color: var(--t-bronze-sheen-b)" stop-opacity="0.08" />
+      <stop offset="52%" style="stop-color: var(--t-bronze-deep)" stop-opacity="0.12" />
+      <stop offset="76%" style="stop-color: var(--t-bronze-sheen-a)" stop-opacity="0.18" />
+      <stop offset="100%" style="stop-color: var(--t-bronze-deep)" stop-opacity="0.22" />
+    </linearGradient>
+    <radialGradient id="crb-1kmfij-prolificBuilder-tpatina" cx="22%" cy="18%" r="76%">
+      <stop offset="0%" style="stop-color: var(--t-bronze-sheen-a)" stop-opacity="0.3" />
+      <stop offset="56%" style="stop-color: var(--t-bronze-sheen-b)" stop-opacity="0.06" />
+      <stop offset="100%" style="stop-color: var(--t-bronze-deep)" stop-opacity="0.18" />
+    </radialGradient>
+    <pattern id="crb-1kmfij-prolificBuilder-ttex" width="22" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(-8)">
+      <path d="M0 3 Q11 1.5 22 3" fill="none" style="stroke: var(--t-bronze-tex)" stroke-width="0.6" opacity="0.13" />
+      <path d="M0 7.5 Q11 9 22 7.5" fill="none" stroke="#ffffff" stroke-width="0.45" opacity="0.16" />
+    </pattern>
+      <linearGradient id="crb-1kmfij-prolificBuilder-b1" x1="15%" y1="10%" x2="85%" y2="92%">
+    <stop offset="0%" stop-color="#fde68a" />
+    <stop offset="52%" stop-color="#f59e0b" />
+    <stop offset="100%" stop-color="#b45309" />
+  </linearGradient><linearGradient id="crb-1kmfij-prolificBuilder-b2" x1="15%" y1="10%" x2="85%" y2="92%">
+    <stop offset="0%" stop-color="#93c5fd" />
+    <stop offset="52%" stop-color="#3b82f6" />
+    <stop offset="100%" stop-color="#1d4ed8" />
+  </linearGradient><linearGradient id="crb-1kmfij-prolificBuilder-b3" x1="15%" y1="10%" x2="85%" y2="92%">
+    <stop offset="0%" stop-color="#6ee7b7" />
+    <stop offset="52%" stop-color="#10b981" />
+    <stop offset="100%" stop-color="#047857" />
+  </linearGradient>
+    </defs>
+    <rect x="5" y="9" width="130" height="128" rx="34" fill="#090d16" opacity="0.14" />
+    <rect x="4" y="6" width="132" height="130" rx="34" fill="#090d16" opacity="0.16" />
+    <rect x="2" y="2" width="136" height="134" rx="34" fill="url(#crb-1kmfij-prolificBuilder-trbg)" />
+    
+    <g clip-path="url(#crb-1kmfij-prolificBuilder-clip)">
+      <rect x="0" y="0" width="140" height="140" fill="url(#crb-1kmfij-prolificBuilder-ttex)" />
+      <rect x="0" y="0" width="140" height="140" fill="url(#crb-1kmfij-prolificBuilder-tpatina)" />
+      <rect x="0" y="0" width="140" height="140" fill="url(#crb-1kmfij-prolificBuilder-tforge)" />
+      <path d="M-4,40 C34,20 74,10 128,4" fill="none" stroke="#ffffff" stroke-width="0.85" opacity="0.28" />
+      <path d="M14,136 C56,126 98,112 142,92" fill="none" style="stroke: var(--t-bronze-deep)" stroke-width="1.1" opacity="0.2" />
+    </g>
+    <rect x="2" y="2" width="136" height="134" rx="34" fill="url(#crb-1kmfij-prolificBuilder-glow)" />
+    <g clip-path="url(#crb-1kmfij-prolificBuilder-clip)">
+      <ellipse cx="52" cy="18" rx="44" ry="14" fill="url(#crb-1kmfij-prolificBuilder-sheen)" />
+      <rect x="0" y="0" width="140" height="138" rx="36" fill="none" stroke="#ffffff" stroke-width="14" opacity="0.09" transform="translate(5, 5)" />
+      <rect x="0" y="0" width="140" height="138" rx="36" fill="none" stroke="#ffffff" stroke-width="6" opacity="0.18" transform="translate(3, 3)" />
+      <rect x="0" y="0" width="140" height="138" rx="36" fill="none" stroke="#ffffff" stroke-width="2.5" opacity="0.34" transform="translate(2, 2)" />
+      <rect x="0" y="0" width="140" height="138" rx="36" fill="none" stroke="#090d16" stroke-width="16" opacity="0.07" transform="translate(-5, -6)" />
+      <rect x="0" y="0" width="140" height="138" rx="36" fill="none" stroke="#090d16" stroke-width="8" opacity="0.12" transform="translate(-3, -4)" />
+      <rect x="0" y="0" width="140" height="138" rx="36" fill="none" stroke="#090d16" stroke-width="3" opacity="0.18" transform="translate(-1, -2)" />
+    </g>
+    <rect x="2.5" y="2.5" width="135" height="133" rx="33.5" fill="none" style="stroke: var(--t-bronze-border)" stroke-width="1.6" opacity="0.72" />
+    <g transform="translate(25, 8) scale(1.12)"><g transform="translate(3,5)" fill="#090d16" opacity="0.26"><rect x="13" y="42" width="25" height="22" rx="6"/><rect x="42" y="42" width="25" height="22" rx="6"/><rect x="27.5" y="16" width="25" height="22" rx="6"/></g><rect x="13" y="42" width="25" height="22" rx="6" fill="url(#crb-1kmfij-prolificBuilder-b1)"/><rect x="42" y="42" width="25" height="22" rx="6" fill="url(#crb-1kmfij-prolificBuilder-b2)"/><rect x="27.5" y="16" width="25" height="22" rx="6" fill="url(#crb-1kmfij-prolificBuilder-b3)"/><rect x="32.5" y="12" width="6" height="5" rx="2" fill="#6ee7b7"/><rect x="41.5" y="12" width="6" height="5" rx="2" fill="#6ee7b7"/><path d="M32 21h14M18 47h13M47 47h13" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round" opacity="0.6"/></g>
+    <text x="70" y="120" text-anchor="middle" class="clay-title" style="fill: var(--t-bronze-text)">Prolific Builder</text>
+      <text x="70" y="158" text-anchor="middle" class="badge-stat">51 public repos</text>
+    </g>
+    <g transform="translate(624, 180)" role="img" aria-labelledby="title-hawkEye desc-hawkEye">
+      <title id="title-hawkEye">Hawk Eye</title>
+      <desc id="desc-hawkEye">50+ PR Reviews</desc>
+      
+    <defs>
+      <radialGradient id="crb-1kmfij-hawkEye-tile" cx="30%" cy="22%" r="85%">
+        <stop offset="0%" style="stop-color: var(--badge-surface)" />
+        <stop offset="58%" style="stop-color: var(--badge-bg)" />
+        <stop offset="100%" style="stop-color: var(--badge-locked-bg)" />
+      </radialGradient>
+      <radialGradient id="crb-1kmfij-hawkEye-glow" cx="34%" cy="28%" r="74%">
+        <stop offset="0%" stop-color="#5eead4" stop-opacity="0.18" />
+        <stop offset="65%" stop-color="#14b8a6" stop-opacity="0.06" />
+        <stop offset="100%" stop-color="#0f766e" stop-opacity="0" />
+      </radialGradient>
+      <linearGradient id="crb-1kmfij-hawkEye-sheen" x1="0%" y1="0%" x2="0%" y2="100%">
+        <stop offset="0%" stop-color="#ffffff" stop-opacity="0.34" />
+        <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
+      </linearGradient>
+      <clipPath id="crb-1kmfij-hawkEye-clip">
+        <rect x="2" y="2" width="136" height="134" rx="34" />
+      </clipPath>
+      
+    <linearGradient id="crb-1kmfij-hawkEye-tbg" x1="8%" y1="4%" x2="92%" y2="96%">
+      <stop offset="0%" style="stop-color: var(--t-bronze-hi)" />
+      <stop offset="50%" style="stop-color: var(--t-bronze-mid)" />
+      <stop offset="100%" style="stop-color: var(--t-bronze-lo)" />
+    </linearGradient>
+    <radialGradient id="crb-1kmfij-hawkEye-trbg" cx="24%" cy="16%" r="90%">
+      <stop offset="0%" style="stop-color: var(--t-bronze-hi)" />
+      <stop offset="52%" style="stop-color: var(--t-bronze-mid)" />
+      <stop offset="100%" style="stop-color: var(--t-bronze-lo)" />
+    </radialGradient>
+    <linearGradient id="crb-1kmfij-hawkEye-tsheen" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.3" />
+      <stop offset="36%" stop-color="#ffffff" stop-opacity="0.04" />
+      <stop offset="64%" style="stop-color: var(--t-bronze-sheen-b)" stop-opacity="0.1" />
+      <stop offset="100%" style="stop-color: var(--t-bronze-deep)" stop-opacity="0.18" />
+    </linearGradient>
+    <linearGradient id="crb-1kmfij-hawkEye-tforge" x1="0%" y1="12%" x2="100%" y2="88%">
+      <stop offset="0%" style="stop-color: var(--t-bronze-sheen-a)" stop-opacity="0.28" />
+      <stop offset="34%" style="stop-color: var(--t-bronze-sheen-b)" stop-opacity="0.08" />
+      <stop offset="52%" style="stop-color: var(--t-bronze-deep)" stop-opacity="0.12" />
+      <stop offset="76%" style="stop-color: var(--t-bronze-sheen-a)" stop-opacity="0.18" />
+      <stop offset="100%" style="stop-color: var(--t-bronze-deep)" stop-opacity="0.22" />
+    </linearGradient>
+    <radialGradient id="crb-1kmfij-hawkEye-tpatina" cx="22%" cy="18%" r="76%">
+      <stop offset="0%" style="stop-color: var(--t-bronze-sheen-a)" stop-opacity="0.3" />
+      <stop offset="56%" style="stop-color: var(--t-bronze-sheen-b)" stop-opacity="0.06" />
+      <stop offset="100%" style="stop-color: var(--t-bronze-deep)" stop-opacity="0.18" />
+    </radialGradient>
+    <pattern id="crb-1kmfij-hawkEye-ttex" width="22" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(-8)">
+      <path d="M0 3 Q11 1.5 22 3" fill="none" style="stroke: var(--t-bronze-tex)" stroke-width="0.6" opacity="0.13" />
+      <path d="M0 7.5 Q11 9 22 7.5" fill="none" stroke="#ffffff" stroke-width="0.45" opacity="0.16" />
+    </pattern>
+      <linearGradient id="crb-1kmfij-hawkEye-rim" x1="15%" y1="10%" x2="85%" y2="92%">
+    <stop offset="0%" stop-color="#99f6e4" />
+    <stop offset="52%" stop-color="#0d9488" />
+    <stop offset="100%" stop-color="#134e4a" />
+  </linearGradient><linearGradient id="crb-1kmfij-hawkEye-sclera" x1="15%" y1="10%" x2="85%" y2="92%">
+    <stop offset="0%" stop-color="#ffffff" />
+    <stop offset="52%" stop-color="#e2ecf8" />
+    <stop offset="100%" stop-color="#9eb6cf" />
+  </linearGradient><radialGradient id="crb-1kmfij-hawkEye-iris" cx="32%" cy="26%" r="72%">
+    <stop offset="0%" stop-color="#99f6e4" />
+    <stop offset="55%" stop-color="#14b8a6" />
+    <stop offset="100%" stop-color="#115e59" />
+  </radialGradient>
+    </defs>
+    <rect x="5" y="9" width="130" height="128" rx="34" fill="#090d16" opacity="0.14" />
+    <rect x="4" y="6" width="132" height="130" rx="34" fill="#090d16" opacity="0.16" />
+    <rect x="2" y="2" width="136" height="134" rx="34" fill="url(#crb-1kmfij-hawkEye-trbg)" />
+    
+    <g clip-path="url(#crb-1kmfij-hawkEye-clip)">
+      <rect x="0" y="0" width="140" height="140" fill="url(#crb-1kmfij-hawkEye-ttex)" />
+      <rect x="0" y="0" width="140" height="140" fill="url(#crb-1kmfij-hawkEye-tpatina)" />
+      <rect x="0" y="0" width="140" height="140" fill="url(#crb-1kmfij-hawkEye-tforge)" />
+      <path d="M-4,40 C34,20 74,10 128,4" fill="none" stroke="#ffffff" stroke-width="0.85" opacity="0.28" />
+      <path d="M14,136 C56,126 98,112 142,92" fill="none" style="stroke: var(--t-bronze-deep)" stroke-width="1.1" opacity="0.2" />
+    </g>
+    <rect x="2" y="2" width="136" height="134" rx="34" fill="url(#crb-1kmfij-hawkEye-glow)" />
+    <g clip-path="url(#crb-1kmfij-hawkEye-clip)">
+      <ellipse cx="52" cy="18" rx="44" ry="14" fill="url(#crb-1kmfij-hawkEye-sheen)" />
+      <rect x="0" y="0" width="140" height="138" rx="36" fill="none" stroke="#ffffff" stroke-width="14" opacity="0.09" transform="translate(5, 5)" />
+      <rect x="0" y="0" width="140" height="138" rx="36" fill="none" stroke="#ffffff" stroke-width="6" opacity="0.18" transform="translate(3, 3)" />
+      <rect x="0" y="0" width="140" height="138" rx="36" fill="none" stroke="#ffffff" stroke-width="2.5" opacity="0.34" transform="translate(2, 2)" />
+      <rect x="0" y="0" width="140" height="138" rx="36" fill="none" stroke="#090d16" stroke-width="16" opacity="0.07" transform="translate(-5, -6)" />
+      <rect x="0" y="0" width="140" height="138" rx="36" fill="none" stroke="#090d16" stroke-width="8" opacity="0.12" transform="translate(-3, -4)" />
+      <rect x="0" y="0" width="140" height="138" rx="36" fill="none" stroke="#090d16" stroke-width="3" opacity="0.18" transform="translate(-1, -2)" />
+    </g>
+    <rect x="2.5" y="2.5" width="135" height="133" rx="33.5" fill="none" style="stroke: var(--t-bronze-border)" stroke-width="1.6" opacity="0.72" />
+    <g transform="translate(25, 8) scale(1.12)"><path d="M8 40C17 23 28 16 40 16s23 7 32 24c-9 17-20 24-32 24S17 57 8 40Z" transform="translate(3,5)" fill="#090d16" opacity="0.28"/><path d="M8 40C17 23 28 16 40 16s23 7 32 24c-9 17-20 24-32 24S17 57 8 40Z" fill="url(#crb-1kmfij-hawkEye-rim)"/><path d="M13 40C20 27 29 21 40 21s20 6 27 19c-7 13-16 19-27 19s-20-6-27-19Z" fill="url(#crb-1kmfij-hawkEye-sclera)"/><circle cx="40" cy="40" r="14" fill="url(#crb-1kmfij-hawkEye-iris)"/><circle cx="40" cy="40" r="7" fill="#0f172a"/><circle cx="43.5" cy="36" r="3.4" fill="#ffffff" opacity="0.92"/><circle cx="36.5" cy="43.5" r="1.4" fill="#ffffff" opacity="0.62"/></g>
+    <text x="70" y="120" text-anchor="middle" class="clay-title" style="fill: var(--t-bronze-text)">Hawk Eye</text>
+      <text x="70" y="158" text-anchor="middle" class="badge-stat">135 PR reviews</text>
     </g>
     <g transform="translate(780, 180)" role="img" aria-labelledby="title-polyglot desc-polyglot">
       <title id="title-polyglot">Polyglot</title>
       <desc id="desc-polyglot">Used 5+ languages &gt;1%</desc>
       
     <defs>
-      <radialGradient id="crb-c78xfv-polyglot-tile" cx="30%" cy="22%" r="85%">
+      <radialGradient id="crb-1kmfij-polyglot-tile" cx="30%" cy="22%" r="85%">
         <stop offset="0%" style="stop-color: var(--badge-surface)" />
         <stop offset="58%" style="stop-color: var(--badge-bg)" />
         <stop offset="100%" style="stop-color: var(--badge-locked-bg)" />
       </radialGradient>
-      <radialGradient id="crb-c78xfv-polyglot-glow" cx="34%" cy="28%" r="74%">
+      <radialGradient id="crb-1kmfij-polyglot-glow" cx="34%" cy="28%" r="74%">
         <stop offset="0%" stop-color="#5eead4" stop-opacity="0.28" />
         <stop offset="65%" stop-color="#14b8a6" stop-opacity="0.06" />
         <stop offset="100%" stop-color="#0f766e" stop-opacity="0" />
       </radialGradient>
-      <linearGradient id="crb-c78xfv-polyglot-sheen" x1="0%" y1="0%" x2="0%" y2="100%">
+      <linearGradient id="crb-1kmfij-polyglot-sheen" x1="0%" y1="0%" x2="0%" y2="100%">
         <stop offset="0%" stop-color="#ffffff" stop-opacity="0.34" />
         <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
       </linearGradient>
-      <clipPath id="crb-c78xfv-polyglot-clip">
+      <clipPath id="crb-1kmfij-polyglot-clip">
         <rect x="2" y="2" width="136" height="134" rx="34" />
       </clipPath>
       
-      <linearGradient id="crb-c78xfv-polyglot-left" x1="15%" y1="10%" x2="85%" y2="92%">
+      <linearGradient id="crb-1kmfij-polyglot-left" x1="15%" y1="10%" x2="85%" y2="92%">
     <stop offset="0%" stop-color="#99f6e4" />
     <stop offset="52%" stop-color="#14b8a6" />
     <stop offset="100%" stop-color="#0f766e" />
-  </linearGradient><linearGradient id="crb-c78xfv-polyglot-mid" x1="15%" y1="10%" x2="85%" y2="92%">
+  </linearGradient><linearGradient id="crb-1kmfij-polyglot-mid" x1="15%" y1="10%" x2="85%" y2="92%">
     <stop offset="0%" stop-color="#fef08a" />
     <stop offset="52%" stop-color="#f59e0b" />
     <stop offset="100%" stop-color="#b45309" />
-  </linearGradient><linearGradient id="crb-c78xfv-polyglot-right" x1="15%" y1="10%" x2="85%" y2="92%">
+  </linearGradient><linearGradient id="crb-1kmfij-polyglot-right" x1="15%" y1="10%" x2="85%" y2="92%">
     <stop offset="0%" stop-color="#bae6fd" />
     <stop offset="52%" stop-color="#38bdf8" />
     <stop offset="100%" stop-color="#0369a1" />
@@ -1129,11 +1168,11 @@
     </defs>
     <rect x="5" y="9" width="130" height="128" rx="34" fill="#090d16" opacity="0.14" />
     <rect x="4" y="6" width="132" height="130" rx="34" fill="#090d16" opacity="0.16" />
-    <rect x="2" y="2" width="136" height="134" rx="34" fill="url(#crb-c78xfv-polyglot-tile)" />
+    <rect x="2" y="2" width="136" height="134" rx="34" fill="url(#crb-1kmfij-polyglot-tile)" />
     
-    <rect x="2" y="2" width="136" height="134" rx="34" fill="url(#crb-c78xfv-polyglot-glow)" />
-    <g clip-path="url(#crb-c78xfv-polyglot-clip)">
-      <ellipse cx="52" cy="18" rx="44" ry="14" fill="url(#crb-c78xfv-polyglot-sheen)" />
+    <rect x="2" y="2" width="136" height="134" rx="34" fill="url(#crb-1kmfij-polyglot-glow)" />
+    <g clip-path="url(#crb-1kmfij-polyglot-clip)">
+      <ellipse cx="52" cy="18" rx="44" ry="14" fill="url(#crb-1kmfij-polyglot-sheen)" />
       <rect x="0" y="0" width="140" height="138" rx="36" fill="none" stroke="#ffffff" stroke-width="14" opacity="0.09" transform="translate(5, 5)" />
       <rect x="0" y="0" width="140" height="138" rx="36" fill="none" stroke="#ffffff" stroke-width="6" opacity="0.18" transform="translate(3, 3)" />
       <rect x="0" y="0" width="140" height="138" rx="36" fill="none" stroke="#ffffff" stroke-width="2.5" opacity="0.34" transform="translate(2, 2)" />
@@ -1142,7 +1181,7 @@
       <rect x="0" y="0" width="140" height="138" rx="36" fill="none" stroke="#090d16" stroke-width="3" opacity="0.18" transform="translate(-1, -2)" />
     </g>
     
-    <g transform="translate(25, 8) scale(1.12)"><g transform="translate(2,4)" opacity="0.25" fill="none" stroke="#090d16" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"><path d="M26 27L13 40l13 13"/><path d="M45 20l-10 40"/><path d="M54 27l13 13-13 13"/></g><path d="M26 27L13 40l13 13" fill="none" stroke="url(#crb-c78xfv-polyglot-left)" stroke-width="8.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M45 20l-10 40" fill="none" stroke="url(#crb-c78xfv-polyglot-mid)" stroke-width="8" stroke-linecap="round"/><path d="M54 27l13 13-13 13" fill="none" stroke="url(#crb-c78xfv-polyglot-right)" stroke-width="8.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M23 29l-7 7M44 23l-3 12M56 29l7 7" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" opacity="0.65"/></g>
+    <g transform="translate(25, 8) scale(1.12)"><g transform="translate(2,4)" opacity="0.25" fill="none" stroke="#090d16" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"><path d="M26 27L13 40l13 13"/><path d="M45 20l-10 40"/><path d="M54 27l13 13-13 13"/></g><path d="M26 27L13 40l13 13" fill="none" stroke="url(#crb-1kmfij-polyglot-left)" stroke-width="8.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M45 20l-10 40" fill="none" stroke="url(#crb-1kmfij-polyglot-mid)" stroke-width="8" stroke-linecap="round"/><path d="M54 27l13 13-13 13" fill="none" stroke="url(#crb-1kmfij-polyglot-right)" stroke-width="8.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M23 29l-7 7M44 23l-3 12M56 29l7 7" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" opacity="0.65"/></g>
     <text x="70" y="120" text-anchor="middle" class="clay-title">Polyglot</text>
       <text x="70" y="158" text-anchor="middle" class="badge-stat">5 languages</text>
     </g>
@@ -1151,25 +1190,25 @@
       <desc id="desc-sprinter">50+ contributions in a single day</desc>
       
     <defs>
-      <radialGradient id="crb-c78xfv-sprinter-tile" cx="30%" cy="22%" r="85%">
+      <radialGradient id="crb-1kmfij-sprinter-tile" cx="30%" cy="22%" r="85%">
         <stop offset="0%" style="stop-color: var(--badge-surface)" />
         <stop offset="58%" style="stop-color: var(--badge-bg)" />
         <stop offset="100%" style="stop-color: var(--badge-locked-bg)" />
       </radialGradient>
-      <radialGradient id="crb-c78xfv-sprinter-glow" cx="34%" cy="28%" r="74%">
+      <radialGradient id="crb-1kmfij-sprinter-glow" cx="34%" cy="28%" r="74%">
         <stop offset="0%" stop-color="#fde047" stop-opacity="0.28" />
         <stop offset="65%" stop-color="#eab308" stop-opacity="0.06" />
         <stop offset="100%" stop-color="#a16207" stop-opacity="0" />
       </radialGradient>
-      <linearGradient id="crb-c78xfv-sprinter-sheen" x1="0%" y1="0%" x2="0%" y2="100%">
+      <linearGradient id="crb-1kmfij-sprinter-sheen" x1="0%" y1="0%" x2="0%" y2="100%">
         <stop offset="0%" stop-color="#ffffff" stop-opacity="0.34" />
         <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
       </linearGradient>
-      <clipPath id="crb-c78xfv-sprinter-clip">
+      <clipPath id="crb-1kmfij-sprinter-clip">
         <rect x="2" y="2" width="136" height="134" rx="34" />
       </clipPath>
       
-      <linearGradient id="crb-c78xfv-sprinter-bolt" x1="15%" y1="10%" x2="85%" y2="92%">
+      <linearGradient id="crb-1kmfij-sprinter-bolt" x1="15%" y1="10%" x2="85%" y2="92%">
     <stop offset="0%" stop-color="#fef08a" />
     <stop offset="52%" stop-color="#f59e0b" />
     <stop offset="100%" stop-color="#b45309" />
@@ -1177,11 +1216,11 @@
     </defs>
     <rect x="5" y="9" width="130" height="128" rx="34" fill="#090d16" opacity="0.14" />
     <rect x="4" y="6" width="132" height="130" rx="34" fill="#090d16" opacity="0.16" />
-    <rect x="2" y="2" width="136" height="134" rx="34" fill="url(#crb-c78xfv-sprinter-tile)" />
+    <rect x="2" y="2" width="136" height="134" rx="34" fill="url(#crb-1kmfij-sprinter-tile)" />
     
-    <rect x="2" y="2" width="136" height="134" rx="34" fill="url(#crb-c78xfv-sprinter-glow)" />
-    <g clip-path="url(#crb-c78xfv-sprinter-clip)">
-      <ellipse cx="52" cy="18" rx="44" ry="14" fill="url(#crb-c78xfv-sprinter-sheen)" />
+    <rect x="2" y="2" width="136" height="134" rx="34" fill="url(#crb-1kmfij-sprinter-glow)" />
+    <g clip-path="url(#crb-1kmfij-sprinter-clip)">
+      <ellipse cx="52" cy="18" rx="44" ry="14" fill="url(#crb-1kmfij-sprinter-sheen)" />
       <rect x="0" y="0" width="140" height="138" rx="36" fill="none" stroke="#ffffff" stroke-width="14" opacity="0.09" transform="translate(5, 5)" />
       <rect x="0" y="0" width="140" height="138" rx="36" fill="none" stroke="#ffffff" stroke-width="6" opacity="0.18" transform="translate(3, 3)" />
       <rect x="0" y="0" width="140" height="138" rx="36" fill="none" stroke="#ffffff" stroke-width="2.5" opacity="0.34" transform="translate(2, 2)" />
@@ -1190,7 +1229,7 @@
       <rect x="0" y="0" width="140" height="138" rx="36" fill="none" stroke="#090d16" stroke-width="3" opacity="0.18" transform="translate(-1, -2)" />
     </g>
     
-    <g transform="translate(25, 8) scale(1.12)"><path d="M45 12L21 43h17l-5 25 26-34H42l3-22Z" transform="translate(3,5)" fill="#090d16" opacity="0.28"/><path d="M45 12L21 43h17l-5 25 26-34H42l3-22Z" fill="url(#crb-c78xfv-sprinter-bolt)" stroke="url(#crb-c78xfv-sprinter-bolt)" stroke-width="8" stroke-linejoin="round"/><path d="M41 19L28 36" fill="none" stroke="#ffffff" stroke-width="3.6" stroke-linecap="round" opacity="0.72"/></g>
+    <g transform="translate(25, 8) scale(1.12)"><path d="M45 12L21 43h17l-5 25 26-34H42l3-22Z" transform="translate(3,5)" fill="#090d16" opacity="0.28"/><path d="M45 12L21 43h17l-5 25 26-34H42l3-22Z" fill="url(#crb-1kmfij-sprinter-bolt)" stroke="url(#crb-1kmfij-sprinter-bolt)" stroke-width="8" stroke-linejoin="round"/><path d="M41 19L28 36" fill="none" stroke="#ffffff" stroke-width="3.6" stroke-linecap="round" opacity="0.72"/></g>
     <text x="70" y="120" text-anchor="middle" class="clay-title">Sprinter</text>
       <text x="70" y="158" text-anchor="middle" class="badge-stat">51/day peak</text>
     </g>
@@ -1199,25 +1238,25 @@
       <desc id="desc-starMagnet">Over 100 total stars</desc>
       
     <defs>
-      <radialGradient id="crb-c78xfv-starMagnet-tile" cx="30%" cy="22%" r="85%">
+      <radialGradient id="crb-1kmfij-starMagnet-tile" cx="30%" cy="22%" r="85%">
         <stop offset="0%" style="stop-color: var(--badge-surface)" />
         <stop offset="58%" style="stop-color: var(--badge-bg)" />
         <stop offset="100%" style="stop-color: var(--badge-locked-bg)" />
       </radialGradient>
-      <radialGradient id="crb-c78xfv-starMagnet-glow" cx="34%" cy="28%" r="74%">
+      <radialGradient id="crb-1kmfij-starMagnet-glow" cx="34%" cy="28%" r="74%">
         <stop offset="0%" stop-color="#fde047" stop-opacity="0.28" />
         <stop offset="65%" stop-color="#f59e0b" stop-opacity="0.06" />
         <stop offset="100%" stop-color="#b45309" stop-opacity="0" />
       </radialGradient>
-      <linearGradient id="crb-c78xfv-starMagnet-sheen" x1="0%" y1="0%" x2="0%" y2="100%">
+      <linearGradient id="crb-1kmfij-starMagnet-sheen" x1="0%" y1="0%" x2="0%" y2="100%">
         <stop offset="0%" stop-color="#ffffff" stop-opacity="0.34" />
         <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
       </linearGradient>
-      <clipPath id="crb-c78xfv-starMagnet-clip">
+      <clipPath id="crb-1kmfij-starMagnet-clip">
         <rect x="2" y="2" width="136" height="134" rx="34" />
       </clipPath>
       
-      <radialGradient id="crb-c78xfv-starMagnet-star" cx="32%" cy="26%" r="72%">
+      <radialGradient id="crb-1kmfij-starMagnet-star" cx="32%" cy="26%" r="72%">
     <stop offset="0%" stop-color="#fef9c3" />
     <stop offset="55%" stop-color="#facc15" />
     <stop offset="100%" stop-color="#b45309" />
@@ -1225,11 +1264,11 @@
     </defs>
     <rect x="5" y="9" width="130" height="128" rx="34" fill="#090d16" opacity="0.14" />
     <rect x="4" y="6" width="132" height="130" rx="34" fill="#090d16" opacity="0.16" />
-    <rect x="2" y="2" width="136" height="134" rx="34" fill="url(#crb-c78xfv-starMagnet-tile)" />
+    <rect x="2" y="2" width="136" height="134" rx="34" fill="url(#crb-1kmfij-starMagnet-tile)" />
     
-    <rect x="2" y="2" width="136" height="134" rx="34" fill="url(#crb-c78xfv-starMagnet-glow)" />
-    <g clip-path="url(#crb-c78xfv-starMagnet-clip)">
-      <ellipse cx="52" cy="18" rx="44" ry="14" fill="url(#crb-c78xfv-starMagnet-sheen)" />
+    <rect x="2" y="2" width="136" height="134" rx="34" fill="url(#crb-1kmfij-starMagnet-glow)" />
+    <g clip-path="url(#crb-1kmfij-starMagnet-clip)">
+      <ellipse cx="52" cy="18" rx="44" ry="14" fill="url(#crb-1kmfij-starMagnet-sheen)" />
       <rect x="0" y="0" width="140" height="138" rx="36" fill="none" stroke="#ffffff" stroke-width="14" opacity="0.09" transform="translate(5, 5)" />
       <rect x="0" y="0" width="140" height="138" rx="36" fill="none" stroke="#ffffff" stroke-width="6" opacity="0.18" transform="translate(3, 3)" />
       <rect x="0" y="0" width="140" height="138" rx="36" fill="none" stroke="#ffffff" stroke-width="2.5" opacity="0.34" transform="translate(2, 2)" />
@@ -1238,7 +1277,7 @@
       <rect x="0" y="0" width="140" height="138" rx="36" fill="none" stroke="#090d16" stroke-width="3" opacity="0.18" transform="translate(-1, -2)" />
     </g>
     
-    <g transform="translate(25, 8) scale(1.12)"><path d="M40 12l8.5 17.5 19.3 2.8-14 13.6 3.3 19.2L40 56l-17.1 9.1 3.3-19.2-14-13.6 19.3-2.8L40 12Z" transform="translate(3,5)" fill="#090d16" opacity="0.28"/><path d="M40 12l8.5 17.5 19.3 2.8-14 13.6 3.3 19.2L40 56l-17.1 9.1 3.3-19.2-14-13.6 19.3-2.8L40 12Z" fill="url(#crb-c78xfv-starMagnet-star)" stroke="url(#crb-c78xfv-starMagnet-star)" stroke-width="5" stroke-linejoin="round"/><ellipse cx="35" cy="30" rx="5.5" ry="2.8" transform="rotate(-35 35 30)" fill="#ffffff" opacity="0.68"/></g>
+    <g transform="translate(25, 8) scale(1.12)"><path d="M40 12l8.5 17.5 19.3 2.8-14 13.6 3.3 19.2L40 56l-17.1 9.1 3.3-19.2-14-13.6 19.3-2.8L40 12Z" transform="translate(3,5)" fill="#090d16" opacity="0.28"/><path d="M40 12l8.5 17.5 19.3 2.8-14 13.6 3.3 19.2L40 56l-17.1 9.1 3.3-19.2-14-13.6 19.3-2.8L40 12Z" fill="url(#crb-1kmfij-starMagnet-star)" stroke="url(#crb-1kmfij-starMagnet-star)" stroke-width="5" stroke-linejoin="round"/><ellipse cx="35" cy="30" rx="5.5" ry="2.8" transform="rotate(-35 35 30)" fill="#ffffff" opacity="0.68"/></g>
     <text x="70" y="120" text-anchor="middle" class="clay-title">Star Magnet</text>
       <text x="70" y="158" text-anchor="middle" class="badge-stat">111 total stars</text>
     </g>
