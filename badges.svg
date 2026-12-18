@@ -945,7 +945,7 @@
     <rect x="2.5" y="2.5" width="135" height="133" rx="33.5" fill="none" style="stroke: var(--t-bronze-border)" stroke-width="1.6" opacity="0.72" />
     <g transform="translate(25, 8) scale(1.12)"><path d="M8 40C17 23 28 16 40 16s23 7 32 24c-9 17-20 24-32 24S17 57 8 40Z" transform="translate(3,5)" fill="#090d16" opacity="0.28"/><path d="M8 40C17 23 28 16 40 16s23 7 32 24c-9 17-20 24-32 24S17 57 8 40Z" fill="url(#crb-1fmtdiz-hawkEye-rim)"/><path d="M13 40C20 27 29 21 40 21s20 6 27 19c-7 13-16 19-27 19s-20-6-27-19Z" fill="url(#crb-1fmtdiz-hawkEye-sclera)"/><circle cx="40" cy="40" r="14" fill="url(#crb-1fmtdiz-hawkEye-iris)"/><circle cx="40" cy="40" r="7" fill="#0f172a"/><circle cx="43.5" cy="36" r="3.4" fill="#ffffff" opacity="0.92"/><circle cx="36.5" cy="43.5" r="1.4" fill="#ffffff" opacity="0.62"/></g>
     <text x="70" y="120" text-anchor="middle" class="clay-title" style="fill: var(--t-bronze-text)">Hawk Eye</text>
-      <text x="70" y="158" text-anchor="middle" class="badge-stat">141 PR reviews</text>
+      <text x="70" y="158" text-anchor="middle" class="badge-stat">144 PR reviews</text>
     </g>
     <g transform="translate(546, 180)" role="img" aria-labelledby="title-polyglot desc-polyglot">
       <title id="title-polyglot">Polyglot</title>
