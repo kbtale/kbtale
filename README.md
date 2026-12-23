@@ -39,7 +39,6 @@ Outside of code, I run [La Bestia en la Cueva](https://labestiaenlacueva.com), a
 - 🎨 **[GitStamp](https://gitstamp.carlosblog.com)** - Stamp logos, text, or presets onto your contribution graph
 - ⚔️ **[Repogee](https://repogee.com)** - Turn merged pull requests into RPG XP, feats, and titles
 - 🌳 **[Git: The Biggest Project in History](https://git-the-biggest-project-in-history.vercel.app)** - Interactive story to learn Git
-- ⚡ **[PowerShell Scripts](https://powershell.carlosblog.com)** - Searchable directory of 2,260+ PowerShell scripts
 - 🧠 **[Useless Polymath](https://useless-polymath.carlosblog.com)** - Trainer for niche skills like binary, subnetting, and Morse
 - 🕹️ **[FindThaGame](https://findthagame.com)** - Find forgotten video games from partial memories
 - 🌎 **[Awesome Venezuela](https://awesome-venezuela.carlosblog.com)** - Curated directory of projects by Venezuelan devs
