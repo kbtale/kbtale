@@ -35,7 +35,7 @@ Outside of code, I run [La Bestia en la Cueva](https://labestiaenlacueva.com), a
 
 ## Current Projects
 
-- 🐧 **[Linux Anything](https://linux-anything.carlosblog.com)** - Port Windows apps to native Linux with automated behavior verification
+- 🐧 **[Linux Anything](https://linux-anything.carlosblog.com)** - Port Windows apps to native Linux using your coding agent
 - 🌎 **[Awesome Venezuela](https://awesome-venezuela.carlosblog.com)** - Curated directory of projects by Venezuelan devs
 - 🕹️ **[FindThaGame](https://findthagame.com)** - Find forgotten video games from partial memories
 - 🧠 **[Useless Polymath](https://useless-polymath.carlosblog.com)** - Trainer for 24 niche skills like binary, ciphers, and Morse
